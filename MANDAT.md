@@ -13,14 +13,15 @@ Toute modification est proposée par l'IA dans un bilan et **validée par Quenti
 - Pas de limite de temps : la patience est un avantage, pas un problème.
 - **L'IA conseille, Quentin décide et exécute** dans l'app. Le but du jeu est de suivre les conseils : chaque conseil doit donc être exécutable tel quel, sans interprétation.
 - Achat au comptant uniquement : pas de vente à découvert, pas de levier (sauf confirmation contraire de Quentin).
-- L'app permet les ordres **stop-loss** et **take-profit**. Les ordres d'achat à cours limité ne sont pas confirmés : tant qu'ils ne le sont pas, une entrée « en attente d'un niveau » se fait au marché quand l'alarme de niveau sonne.
+- L'app permet les ordres **stop-loss** et **take-profit**, et probablement les **ordres d'achat à cours limité** (selon Quentin, à confirmer à la première utilisation). Une entrée sur un niveau se propose donc d'abord en ordre limite ; si Quentin signale que l'app ne le permet pas, elle se fait au marché quand l'alarme sonne.
+- **Frais de l'app** : aucune commission ; un spread de 0,04 % de chaque côté est inclus dans le prix affiché (0,08 % aller-retour).
 
 ## 2. Gestion du risque — règles non négociables
 
 Définitions :
 - **Plancher** P = 970 $. **Marge de sécurité** M = 5 $ (glissement des stops, frais imprévus).
 - **Risque d'une position** = montant × (entrée − stop) / entrée + frais aller-retour estimés.
-  Frais estimés : 0,5 % du montant tant que les frais réels de l'app ne sont pas connus.
+  Frais retenus : **0,1 %** du montant aller-retour (spread de l'app de 0,08 % + petite marge pour le glissement).
   Une position dont le stop est au prix d'entrée ou au-dessus ne risque plus que les frais.
 - **Budget de risque disponible** B = solde − P − M − somme des risques des positions ouvertes.
 
@@ -59,7 +60,7 @@ Règles :
 |---|---|
 | Action | Acheter · Ajuster le stop · Ajuster l'objectif · Fermer · Attendre |
 | Crypto | symbole |
-| Ordre | au marché maintenant · au marché si le prix atteint X (alarme) |
+| Ordre | au marché maintenant · ordre limite à X · au marché si le prix atteint X (alarme) |
 | Entrée | prix de référence (et zone acceptable : au-delà, ne pas entrer) |
 | Montant | en $, arrondi |
 | Stop-loss | prix, et pourquoi ce niveau |
