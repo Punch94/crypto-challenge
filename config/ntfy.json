@@ -1,7 +1,6 @@
 {
-  "_note": "Canal de notification ntfy (app ntfy sur le téléphone, s'abonner à ce nom).",
+  "_note": "Le nom du canal ntfy est dans le secret GitHub NTFY_TOPIC (jamais dans le dépôt, qui est public).",
   "serveur": "https://ntfy.sh",
-  "canal": "qb-crypto-60165b940bc2",
   "mouvement_brusque_pct_1h": 4.0,
   "mouvement_brusque_pct_4h": 7.0,
   "proximite_pct": 1.0

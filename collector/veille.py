@@ -1,0 +1,134 @@
+"""Veille rapide des alarmes de prix (toutes les ~5 min via GitHub Actions).
+
+Sans dépendance externe (bibliothèque standard uniquement) pour démarrer en
+quelques secondes. Ne fait qu'une chose : vérifier les niveaux de
+config/alerts.json avec les bougies 1 min de Kraken depuis le dernier contrôle,
+et notifier via ntfy. L'état est partagé avec le collecteur complet
+(data/alerts_state.json) pour ne jamais notifier deux fois la même alarme.
+"""
+from __future__ import annotations
+
+import json
+import os
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+NOW = time.time()
+UA = {"User-Agent": "crypto-challenge veille (github.com/Punch94)"}
+KRAKEN = "https://api.kraken.com/0/public"
+
+
+def iso(ts: float) -> str:
+    return datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def load(p: Path, default):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def get_json(url: str, params: dict | None = None):
+    if params:
+        url += "?" + urllib.parse.urlencode(params)
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
+                return json.loads(r.read())
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2)
+
+
+def notify(title: str, message: str, priority: int, tags: list[str]) -> None:
+    topic = os.environ.get("NTFY_TOPIC")
+    if not topic:
+        print(f"[pas de canal NTFY_TOPIC] {title} | {message}")
+        return
+    body = json.dumps({"topic": topic, "title": title, "message": message, "priority": priority, "tags": tags}).encode()
+    req = urllib.request.Request("https://ntfy.sh", data=body, headers={**UA, "Content-Type": "application/json"})
+    urllib.request.urlopen(req, timeout=15).read()
+
+
+def main() -> None:
+    alerts = [a for a in load(ROOT / "config/alerts.json", {}).get("alertes", []) if a.get("active", True)]
+    state = load(ROOT / "data/alerts_state.json", {})
+    for k in ("declenchees", "proximite", "mouvements", "news_notifiees"):
+        state.setdefault(k, {})
+    alive = []
+    for a in alerts:
+        exp = a.get("expire_utc")
+        if exp and datetime.fromisoformat(exp.replace("Z", "+00:00")).timestamp() < NOW:
+            continue
+        aid = a.get("id") or f"{a['symbole']}-{a['condition']}-{a['niveau']}"
+        if aid not in state["declenchees"]:
+            alive.append({**a, "id": aid})
+    if not alive:
+        print("Aucune alarme active.")
+        return
+
+    pairs = load(ROOT / "data/paires_kraken.json", {})
+    prox = load(ROOT / "config/ntfy.json", {}).get("proximite_pct", 1.0)
+    since = state.get("veille_dernier_controle") or state.get("dernier_controle") or NOW - 900
+    since = max(since, NOW - 3600) - 60
+    changed = False
+    cache: dict[str, tuple[float, float, float]] = {}
+
+    for a in alive:
+        sym = a["symbole"]
+        if sym not in cache:
+            pair = pairs.get(sym)
+            if not pair:
+                print(f"{sym} : paire Kraken inconnue, vérifiée par le collecteur complet seulement.")
+                continue
+            try:
+                res = get_json(f"{KRAKEN}/OHLC", {"pair": pair, "interval": 1, "since": int(since)})
+                rows = next(v for k, v in res["result"].items() if k != "last")
+                if not rows:
+                    continue
+                lo = min(float(r[3]) for r in rows)
+                hi = max(float(r[2]) for r in rows)
+                cache[sym] = (lo, hi, float(rows[-1][4]))
+            except Exception as exc:
+                print(f"{sym} : erreur Kraken {exc}")
+                continue
+            time.sleep(1)
+        if sym not in cache:
+            continue
+        lo, hi, last = cache[sym]
+        lvl = float(a["niveau"])
+        hit = lo <= lvl if a["condition"] == "sous" else hi >= lvl
+        kind = a.get("type", "info")
+        label = {"stop": "STOP", "objectif": "OBJECTIF", "entree": "ENTRÉE", "info": "NIVEAU"}.get(kind, "NIVEAU")
+        if hit:
+            notify(f"{label} {sym} touché", f"{sym} a touché {lvl:g} $ (prix actuel {last:g} $). {a.get('message', '')}".strip(),
+                   5 if kind == "stop" else 4, ["rotating_light" if kind == "stop" else "dart"])
+            state["declenchees"][a["id"]] = iso(NOW)
+            changed = True
+            print(f"ALARME {a['id']} déclenchée ({last})")
+            continue
+        dist = abs(last / lvl - 1) * 100
+        if dist <= prox and a["id"] not in state["proximite"]:
+            notify(f"{sym} approche {label.lower()} ({lvl:g} $)",
+                   f"Prix {last:g} $, à {dist:.1f} % du niveau. {a.get('message', '')}".strip(), 3, ["eyes"])
+            state["proximite"][a["id"]] = iso(NOW)
+            changed = True
+
+    state["veille_dernier_controle"] = NOW
+    (ROOT / "data/alerts_state.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Veille OK — {len(alive)} alarme(s) vérifiée(s), {'changement' if changed else 'rien de nouveau'}.")
+    # Signale au workflow s'il faut enregistrer l'état (seulement en cas de notification)
+    gh_out = os.environ.get("GITHUB_OUTPUT")
+    if gh_out:
+        with open(gh_out, "a") as f:
+            f.write(f"changed={'true' if changed else 'false'}\n")
+
+
+if __name__ == "__main__":
+    main()

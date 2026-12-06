@@ -130,6 +130,8 @@ def collect_market(universe: list[dict], alert_symbols: set[str]) -> tuple[dict,
         pairs = {}
 
     wanted = {a["symbole"]: pairs.get(a.get("kraken", a["symbole"])) for a in universe}
+    if pairs:
+        save(DATA / "paires_kraken.json", {k: v for k, v in wanted.items() if v})
     tick = {}
     kp = [p for p in wanted.values() if p]
     for i in range(0, len(kp), 10):
@@ -318,7 +320,7 @@ def collect_calendar() -> list[dict]:
 # ---------------------------------------------------------------- Notifications
 
 def notify(cfg: dict, title: str, message: str, priority: int = 4, tags: list[str] | None = None) -> None:
-    topic = os.environ.get("NTFY_TOPIC") or cfg.get("canal")
+    topic = os.environ.get("NTFY_TOPIC")  # secret GitHub (dépôt public : le canal n'est jamais écrit dans le code)
     if not topic or os.environ.get("NO_NOTIFY"):
         print(f"[notif simulée] {title} | {message}")
         return

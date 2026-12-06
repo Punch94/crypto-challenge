@@ -7,7 +7,8 @@ Une IA (Claude) conseille Quentin sur un challenge crypto de 1 000 $ fictifs (é
 | Couche | Où | Quand | Rôle |
 |---|---|---|---|
 | Collecteur | GitHub Actions (`collector/`) | toutes les 30 min, 24 h/24 | Prix, bougies 1h/4h/1j, indicateurs (EMA, RSI, MACD, ATR, volumes, pivots), dérivés (funding, open interest), Fear & Greed, dominance, agenda macro, actualités (15 flux) → `data/` |
-| Alarmes | même collecteur | toutes les 30 min | Notification ntfy si un niveau de `config/alerts.json` est touché ou approché, mouvement brutal, ou info urgente |
+| Veille des alarmes | GitHub Actions (`collector/veille.py`) | toutes les 5 min (souvent 5 à 15 min en réalité) | Bougies 1 min Kraken : notification ntfy si un niveau de `config/alerts.json` est touché ou approché |
+| Alertes de marché | collecteur complet | toutes les 30 min | Mouvement brutal (±4 % en 1h, ±7 % en 4h), info urgente, alarmes en secours |
 | Cerveau | tâches planifiées Claude | 7h47, 12h47, 18h47, 22h47 (Bruxelles) | Lit `MANDAT.md`, `data/brief.md`, le tableau de bord ; conseille ; met à jour les alarmes |
 | Journal | tableau de bord (artifact Claude) | à la demande | Décisions de Quentin, solde, positions, historique des conseils |
 
@@ -20,4 +21,4 @@ Une IA (Claude) conseille Quentin sur un challenge crypto de 1 000 $ fictifs (é
 
 ## Notifications
 
-App **ntfy** sur le téléphone → s'abonner au canal indiqué dans `config/ntfy.json` (serveur ntfy.sh).
+App **ntfy** sur le téléphone, abonnée au canal dont le nom est stocké dans le secret GitHub `NTFY_TOPIC` (jamais écrit dans ce dépôt public).
