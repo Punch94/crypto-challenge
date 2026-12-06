@@ -319,6 +319,24 @@ def collect_calendar() -> list[dict]:
 
 # ---------------------------------------------------------------- Notifications
 
+def alert_text(a: dict, sym: str, lvl: float, last: float) -> tuple[str, str]:
+    """Titre et message explicites : la crypto et l'action à faire en premier."""
+    kind = a.get("type", "info")
+    sens = "sous" if a.get("condition") == "sous" else "au-dessus de"
+    extra = (" " + a["message"]) if a.get("message") else ""
+    if kind == "stop":
+        return (f"🚨 STOP {sym} : vends ton {sym}",
+                f"{sym} est passé {sens} ton stop de {lvl:g} $ (prix actuel {last:g} $). Vends ton {sym} au marché maintenant, puis clique « Fermée » dans le tableau de bord.{extra}")
+    if kind == "objectif":
+        return (f"🎯 OBJECTIF {sym} atteint : vends ton {sym}",
+                f"{sym} a atteint ton objectif de {lvl:g} $ (prix actuel {last:g} $). Vends ton {sym} au marché pour encaisser le gain, puis clique « Fermée ».{extra}")
+    if kind == "entree":
+        return (f"🟢 ENTRÉE {sym} : niveau {lvl:g} $ atteint",
+                f"{sym} est {sens} {lvl:g} $ (prix actuel {last:g} $), le niveau d'entrée du conseil.{extra or ' Vérifie le conseil dans le tableau de bord avant d’acheter.'}")
+    return (f"ℹ️ {sym} : niveau {lvl:g} $ franchi",
+            f"{sym} est passé {sens} {lvl:g} $ (prix actuel {last:g} $).{extra}")
+
+
 def notify(cfg: dict, title: str, message: str, priority: int = 4, tags: list[str] | None = None) -> None:
     topic = os.environ.get("NTFY_TOPIC")  # secret GitHub (dépôt public : le canal n'est jamais écrit dans le code)
     if not topic or os.environ.get("NO_NOTIFY"):
@@ -361,15 +379,14 @@ def check_alerts(cfg: dict, alerts: list[dict], assets: dict, candles: dict, sta
         kind = al.get("type", "info")
         label = {"stop": "STOP", "objectif": "OBJECTIF", "entree": "ENTRÉE", "info": "NIVEAU"}.get(kind, "NIVEAU")
         if hit:
-            msg = f"{sym} a touché {lvl:g} $ (prix actuel {a['prix']:g} $). {al.get('message', '')}".strip()
-            notify(cfg, f"{label} {sym} touché", msg, priority=5 if kind == "stop" else 4,
-                   tags=["rotating_light" if kind == "stop" else "dart"])
+            t, msg = alert_text(al, sym, lvl, a["prix"])
+            notify(cfg, t, msg, priority=5 if kind == "stop" else 4, tags=[])
             state["declenchees"][aid] = iso(NOW)
             fired_now.append({**al, "id": aid, "declenchee": iso(NOW), "prix": a["prix"]})
             continue
         dist = abs(a["prix"] / lvl - 1) * 100
         if dist <= cfg.get("proximite_pct", 1.0) and aid not in state["proximite"]:
-            notify(cfg, f"{sym} approche {label.lower()} ({lvl:g} $)",
+            notify(cfg, f"⚠️ {sym} approche ton {label.lower()} ({lvl:g} $)",
                    f"Prix {a['prix']:g} $, à {dist:.1f} % du niveau. {al.get('message', '')}".strip(),
                    priority=3, tags=["eyes"])
             state["proximite"][aid] = iso(NOW)

@@ -46,6 +46,24 @@ def get_json(url: str, params: dict | None = None):
             time.sleep(2)
 
 
+def alert_text(a: dict, sym: str, lvl: float, last: float) -> tuple[str, str]:
+    """Titre et message explicites : la crypto et l'action à faire en premier."""
+    kind = a.get("type", "info")
+    sens = "sous" if a.get("condition") == "sous" else "au-dessus de"
+    extra = (" " + a["message"]) if a.get("message") else ""
+    if kind == "stop":
+        return (f"🚨 STOP {sym} : vends ton {sym}",
+                f"{sym} est passé {sens} ton stop de {lvl:g} $ (prix actuel {last:g} $). Vends ton {sym} au marché maintenant, puis clique « Fermée » dans le tableau de bord.{extra}")
+    if kind == "objectif":
+        return (f"🎯 OBJECTIF {sym} atteint : vends ton {sym}",
+                f"{sym} a atteint ton objectif de {lvl:g} $ (prix actuel {last:g} $). Vends ton {sym} au marché pour encaisser le gain, puis clique « Fermée ».{extra}")
+    if kind == "entree":
+        return (f"🟢 ENTRÉE {sym} : niveau {lvl:g} $ atteint",
+                f"{sym} est {sens} {lvl:g} $ (prix actuel {last:g} $), le niveau d'entrée du conseil.{extra or ' Vérifie le conseil dans le tableau de bord avant d’acheter.'}")
+    return (f"ℹ️ {sym} : niveau {lvl:g} $ franchi",
+            f"{sym} est passé {sens} {lvl:g} $ (prix actuel {last:g} $).{extra}")
+
+
 def notify(title: str, message: str, priority: int, tags: list[str]) -> None:
     topic = os.environ.get("NTFY_TOPIC")
     if not topic:
@@ -108,15 +126,15 @@ def main() -> None:
         kind = a.get("type", "info")
         label = {"stop": "STOP", "objectif": "OBJECTIF", "entree": "ENTRÉE", "info": "NIVEAU"}.get(kind, "NIVEAU")
         if hit:
-            notify(f"{label} {sym} touché", f"{sym} a touché {lvl:g} $ (prix actuel {last:g} $). {a.get('message', '')}".strip(),
-                   5 if kind == "stop" else 4, ["rotating_light" if kind == "stop" else "dart"])
+            t, msg = alert_text(a, sym, lvl, last)
+            notify(t, msg, 5 if kind == "stop" else 4, [])
             state["declenchees"][a["id"]] = iso(NOW)
             changed = True
             print(f"ALARME {a['id']} déclenchée ({last})")
             continue
         dist = abs(last / lvl - 1) * 100
         if dist <= prox and a["id"] not in state["proximite"]:
-            notify(f"{sym} approche {label.lower()} ({lvl:g} $)",
+            notify(f"⚠️ {sym} approche ton {label.lower()} ({lvl:g} $)",
                    f"Prix {last:g} $, à {dist:.1f} % du niveau. {a.get('message', '')}".strip(), 3, ["eyes"])
             state["proximite"][a["id"]] = iso(NOW)
             changed = True
