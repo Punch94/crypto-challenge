@@ -32,6 +32,8 @@ jobs:
       - run: pip install -r collector/requirements.txt
       - name: Collecter
         run: python collector/collect.py
+        env:
+          CRYPTOPANIC_TOKEN: ${{ secrets.CRYPTOPANIC_TOKEN }}
       - name: Enregistrer les données
         run: |
           git config user.name "collecteur"

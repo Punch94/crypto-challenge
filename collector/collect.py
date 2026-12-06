@@ -486,7 +486,9 @@ def build_brief(snapshot: dict, news_items: list[dict]) -> str:
     for n in news_items[:30]:
         cats = ", ".join(n["categories"]) or "général"
         cr = ", ".join(n["cryptos"]) or "—"
-        L.append(f"- [{n['score']}] il y a {n['age_heures']} h · {cats} · {cr} · **{n['titre']}** "
+        sc = n.get("sentiment_communaute")
+        vote = f" · votes CryptoPanic +{sc['haussier']}/-{sc['baissier']}/!{sc['important']}" if sc else ""
+        L.append(f"- [{n['score']}] il y a {n['age_heures']} h · {cats} · {cr}{vote} · **{n['titre']}** "
                  f"({', '.join(n['sources'][:4])}{' +' + str(len(n['sources']) - 4) if len(n['sources']) > 4 else ''}) {n['lien']}")
     L.append("\nDétails complets : data/latest.json, data/news.json, data/candles/<CRYPTO>.json")
     return "\n".join(L) + "\n"
@@ -509,7 +511,11 @@ def main() -> None:
     senti = collect_sentiment()
     cal = collect_calendar()
 
-    raw = nw.fetch_feeds(sources, lambda url, headers, timeout: http_get(url, headers=headers, timeout=timeout), ERRORS)
+    getter = lambda url, headers, timeout: http_get(url, headers=headers, timeout=timeout)
+    raw = nw.fetch_feeds(sources, getter, ERRORS)
+    cp_token = os.environ.get("CRYPTOPANIC_TOKEN") or load(CFG / "cles.json", {}).get("cryptopanic")
+    if cp_token:
+        raw += nw.fetch_cryptopanic(cp_token, getter, ERRORS)
     news_items = nw.score_and_dedupe(raw, NOW)
     urgent = [n for n in nw.breaking(news_items) if n["id"] not in state["news_notifiees"]]
     for n in urgent[:3]:

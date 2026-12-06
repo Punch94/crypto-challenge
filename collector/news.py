@@ -104,6 +104,43 @@ def fetch_feeds(sources: list[dict], http_get, errors: list[str]) -> list[dict]:
     return items
 
 
+def fetch_cryptopanic(token: str, http_get, errors: list[str]) -> list[dict]:
+    """CryptoPanic (agrégateur + votes de la communauté). Optionnel : nécessite un jeton gratuit."""
+    import json as _json
+    urls = [
+        f"https://cryptopanic.com/api/developer/v2/posts/?auth_token={token}&public=true",
+        f"https://cryptopanic.com/api/v1/posts/?auth_token={token}&public=true",
+    ]
+    last = None
+    for url in urls:
+        try:
+            data = _json.loads(http_get(url, headers={"User-Agent": UA}, timeout=20))
+            out = []
+            for p in data.get("results", []):
+                ts = None
+                if p.get("published_at"):
+                    from datetime import datetime as _dt
+                    ts = _dt.fromisoformat(p["published_at"].replace("Z", "+00:00")).timestamp()
+                votes = p.get("votes") or {}
+                src = p.get("source") or {}
+                out.append({
+                    "titre": _clean(p.get("title", ""), 220),
+                    "resume": _clean(p.get("description", "") or ""),
+                    "lien": p.get("original_url") or p.get("url") or "",
+                    "source": src.get("title") or src.get("domain") or "CryptoPanic",
+                    "flux": "CryptoPanic",
+                    "type_source": "media",
+                    "publie": ts,
+                    "votes": {k: votes.get(k, 0) for k in ("positive", "negative", "important", "toxic")},
+                    "cryptos_cp": [c.get("code") for c in (p.get("currencies") or []) if c.get("code")],
+                })
+            return out
+        except Exception as exc:
+            last = exc
+    errors.append(f"news CryptoPanic: {type(last).__name__}: {str(last).replace(token, '***')[:120]}")
+    return []
+
+
 def score_and_dedupe(items: list[dict], now: float, window_h: int = 72) -> list[dict]:
     cutoff = now - window_h * 3600
     fresh = [i for i in items if i["publie"] is None or i["publie"] >= cutoff]
@@ -129,20 +166,29 @@ def score_and_dedupe(items: list[dict], now: float, window_h: int = 72) -> list[
                 match["resume"] = it["resume"]
             if it["type_source"] == "officiel":
                 match["type_source"] = "officiel"
+            if it.get("votes"):
+                match["votes"] = it["votes"]
+                match["cryptos_cp"] = it.get("cryptos_cp", [])
             continue
         clusters.append({**it, "sources": [it["source"]], "_tok": toks})
 
     out = []
     for cl in clusters:
         text = f"{cl['titre']} {cl['resume']}".lower()
-        assets = [a for a, p in ASSET_PATTERNS.items() if re.search(p, text)]
+        assets = sorted(set([a for a, p in ASSET_PATTERNS.items() if re.search(p, text)] + [c for c in cl.get("cryptos_cp", []) if c in ASSET_PATTERNS]))
         cats = [c for c, (_, p) in CATEGORIES.items() if re.search(p, text)]
         weight = max([CATEGORIES[c][0] for c in cats], default=1)
         coverage = len(cl["sources"])
         age_h = (now - cl["publie"]) / 3600 if cl["publie"] else 24
         recency = 2.0 if age_h < 2 else 1.5 if age_h < 6 else 1.0 if age_h < 24 else 0.6
         official = 1.5 if cl["type_source"] == "officiel" else 1.0
-        score = round(weight * (1 + 0.5 * (coverage - 1)) * recency * official, 2)
+        v = cl.get("votes") or {}
+        community = 1 + min(1.0, v.get("important", 0) / 10)
+        score = round(weight * (1 + 0.5 * (coverage - 1)) * recency * official * community, 2)
+        if v:
+            cl["sentiment_communaute"] = {"haussier": v.get("positive", 0), "baissier": v.get("negative", 0), "important": v.get("important", 0)}
+        cl.pop("votes", None)
+        cl.pop("cryptos_cp", None)
         cl.pop("_tok", None)
         cl.update({
             "id": hashlib.sha1(cl["titre"].lower().encode()).hexdigest()[:12],
