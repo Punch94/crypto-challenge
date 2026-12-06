@@ -1,0 +1,27 @@
+{
+  "_note": "Cryptos suivies. 'kraken' = nom de la base chez Kraken si différent. Les memecoins sont exclus volontairement (mandat).",
+  "devise": "USD",
+  "cryptos": [
+    {"symbole": "BTC", "kraken": "XBT"},
+    {"symbole": "ETH"},
+    {"symbole": "SOL"},
+    {"symbole": "XRP"},
+    {"symbole": "BNB"},
+    {"symbole": "LINK"},
+    {"symbole": "AVAX"},
+    {"symbole": "ADA"},
+    {"symbole": "DOT"},
+    {"symbole": "BCH"},
+    {"symbole": "AAVE"},
+    {"symbole": "LTC"},
+    {"symbole": "INJ"},
+    {"symbole": "ARB"},
+    {"symbole": "OP"},
+    {"symbole": "TAO"},
+    {"symbole": "HBAR"},
+    {"symbole": "XLM"},
+    {"symbole": "APT"},
+    {"symbole": "SUI"},
+    {"symbole": "LDO"}
+  ]
+}

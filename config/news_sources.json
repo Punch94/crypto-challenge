@@ -1,0 +1,24 @@
+{
+  "_note": "Flux d'actualité. type: media | officiel | agregateur. Ajoute ou retire des sources ici.",
+  "sources": [
+    {"nom": "CoinDesk", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+    {"nom": "Cointelegraph", "url": "https://cointelegraph.com/rss"},
+    {"nom": "The Block", "url": "https://www.theblock.co/rss.xml"},
+    {"nom": "Decrypt", "url": "https://decrypt.co/feed"},
+    {"nom": "Blockworks", "url": "https://blockworks.co/feed"},
+    {"nom": "Bitcoin Magazine", "url": "https://bitcoinmagazine.com/.rss/full/"},
+    {"nom": "CryptoSlate", "url": "https://cryptoslate.com/feed/"},
+    {"nom": "The Defiant", "url": "https://thedefiant.io/api/feed"},
+    {"nom": "Google News crypto", "agregateur": true, "type": "agregateur", "max": 60,
+     "url": "https://news.google.com/rss/search?q=(bitcoin%20OR%20ethereum%20OR%20crypto)%20when:1d&hl=en-US&gl=US&ceid=US:en"},
+    {"nom": "Google News sécurité", "agregateur": true, "type": "agregateur",
+     "url": "https://news.google.com/rss/search?q=crypto%20(hack%20OR%20exploit%20OR%20drained%20OR%20insolvency)%20when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"nom": "Google News régulation", "agregateur": true, "type": "agregateur",
+     "url": "https://news.google.com/rss/search?q=crypto%20(SEC%20OR%20CFTC%20OR%20regulation%20OR%20ETF)%20when:2d&hl=en-US&gl=US&ceid=US:en"},
+    {"nom": "Google News macro", "agregateur": true, "type": "agregateur",
+     "url": "https://news.google.com/rss/search?q=(Federal%20Reserve%20OR%20FOMC%20OR%20CPI%20OR%20inflation%20OR%20payrolls)%20markets%20when:1d&hl=en-US&gl=US&ceid=US:en"},
+    {"nom": "Réserve fédérale (Fed)", "type": "officiel", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
+    {"nom": "SEC", "type": "officiel", "url": "https://www.sec.gov/news/pressreleases.rss"},
+    {"nom": "BCE", "type": "officiel", "url": "https://www.ecb.europa.eu/rss/press.html"}
+  ]
+}
