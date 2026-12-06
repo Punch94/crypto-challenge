@@ -22,6 +22,17 @@
       "active": true,
       "cree_ts": 1796589950,
       "expire_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "id": "TEST-notification-1",
+      "symbole": "BTC",
+      "condition": "au-dessus",
+      "niveau": 1000,
+      "type": "info",
+      "message": "Ceci est un test : tes notifications fonctionnent, rien à faire.",
+      "active": true,
+      "cree_ts": 1796591719,
+      "expire_utc": "2026-12-07T06:00:00Z"
     }
   ]
 }
