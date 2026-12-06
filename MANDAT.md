@@ -39,7 +39,8 @@ Règles :
 ## 3. Univers autorisé
 
 - Les cryptos de `config/universe.json`, si elles existent dans l'app (liste de l'app incomplète : Quentin signale celles qui manquent).
-- Exclus : memecoins (DOGE, SHIB, PEPE, BONK, FLOKI, FARTCOIN, POPCAT, MOODENG…), cryptos dont le volume 24 h < 20 M$ ou le spread > 0,3 %.
+- Exclus : memecoins (DOGE, SHIB, PEPE, BONK, FLOKI, FARTCOIN, POPCAT, MOODENG…), cryptos dont le spread Kraken > 0,3 % ou le volume 24 h Kraken < 2 M$ (le brief ne montre que le volume Kraken, bien inférieur au volume mondial).
+- Les prix du brief (Kraken) se sont révélés très proches de ceux de l'app (BTC 46 742 $ contre 46 747 $ le 6/12). Pour un ordre au marché, Quentin vérifie quand même le prix affiché dans l'app.
 - Pas d'actions, même si l'app en propose.
 
 ## 4. Méthode à chaque passage

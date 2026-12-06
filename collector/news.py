@@ -204,7 +204,7 @@ def score_and_dedupe(items: list[dict], now: float, window_h: int = 72) -> list[
     return out
 
 
-def breaking(items: list[dict], max_age_h: float = 1.0, min_score: float = 10.0) -> list[dict]:
+def breaking(items: list[dict], max_age_h: float = 1.0, min_score: float = 12.0) -> list[dict]:
     """Infos récentes et à fort impact qui justifient une notification immédiate."""
     return [
         i for i in items
