@@ -24,14 +24,14 @@
       "expire_utc": "2026-12-08T20:00:00Z"
     },
     {
-      "id": "TEST-notification-1",
+      "id": "TEST-notification-2",
       "symbole": "BTC",
       "condition": "au-dessus",
       "niveau": 1000,
       "type": "info",
-      "message": "Ceci est un test : tes notifications fonctionnent, rien à faire.",
+      "message": "Test n°2 via GitHub : tes alarmes fonctionnent, rien à faire.",
       "active": true,
-      "cree_ts": 1796591719,
+      "cree_ts": 1796591977,
       "expire_utc": "2026-12-07T06:00:00Z"
     }
   ]

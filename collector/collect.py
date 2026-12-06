@@ -323,12 +323,15 @@ def notify(cfg: dict, title: str, message: str, priority: int = 4, tags: list[st
     topic = os.environ.get("NTFY_TOPIC")  # secret GitHub (dépôt public : le canal n'est jamais écrit dans le code)
     if not topic or os.environ.get("NO_NOTIFY"):
         print(f"[notif simulée] {title} | {message}")
+        if not topic:
+            ERRORS.append("ntfy: secret NTFY_TOPIC absent, notification non envoyée")
         return
     try:
         requests.post(cfg.get("serveur", "https://ntfy.sh"), json={
             "topic": topic, "title": title, "message": message,
             "priority": priority, "tags": tags or [],
         }, timeout=15).raise_for_status()
+        print(f"[notif envoyée] {title}")
     except Exception as exc:
         ERRORS.append(f"ntfy: {exc}")
 

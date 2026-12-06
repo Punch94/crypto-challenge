@@ -54,6 +54,7 @@ def notify(title: str, message: str, priority: int, tags: list[str]) -> None:
     body = json.dumps({"topic": topic, "title": title, "message": message, "priority": priority, "tags": tags}).encode()
     req = urllib.request.Request("https://ntfy.sh", data=body, headers={**UA, "Content-Type": "application/json"})
     urllib.request.urlopen(req, timeout=15).read()
+    print(f"[notif envoyée] {title}")
 
 
 def main() -> None:
