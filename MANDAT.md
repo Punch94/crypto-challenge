@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1 — 6 décembre 2026. Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.1 — 6 décembre 2026 (app : ordres au marché uniquement). Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -13,14 +13,14 @@ Toute modification est proposée par l'IA dans un bilan et **validée par Quenti
 - Pas de limite de temps : la patience est un avantage, pas un problème.
 - **L'IA conseille, Quentin décide et exécute** dans l'app. Le but du jeu est de suivre les conseils : chaque conseil doit donc être exécutable tel quel, sans interprétation.
 - Achat au comptant uniquement : pas de vente à découvert, pas de levier (sauf confirmation contraire de Quentin).
-- L'app permet les ordres **stop-loss** et **take-profit**, et probablement les **ordres d'achat à cours limité** (selon Quentin, à confirmer à la première utilisation). Une entrée sur un niveau se propose donc d'abord en ordre limite ; si Quentin signale que l'app ne le permet pas, elle se fait au marché quand l'alarme sonne.
+- **L'app ne permet que des achats et des ventes au marché** (correction de Quentin du 6/12, 22h). Pas d'ordre stop-loss, pas de take-profit, pas d'ordre limite. Le stop et l'objectif d'un conseil sont donc **des niveaux surveillés** : une alarme sonne sur le téléphone de Quentin, qui vend alors au marché. Entre le moment où un niveau est franchi et la vente, il peut s'écouler de 30 minutes à plusieurs heures (nuit, travail) : le dimensionnement doit en tenir compte (règle 1 bis).
 - **Frais de l'app** : aucune commission ; un spread de 0,04 % de chaque côté est inclus dans le prix affiché (0,08 % aller-retour).
 
 ## 2. Gestion du risque — règles non négociables
 
 Définitions :
 - **Plancher** P = 970 $. **Marge de sécurité** M = 5 $ (glissement des stops, frais imprévus).
-- **Risque d'une position** = montant × (entrée − stop) / entrée + frais aller-retour estimés.
+- **Risque d'une position** = montant × ((entrée − stop) / entrée + 1 %) + frais aller-retour. Le 1 % couvre le dépassement du stop avant que Quentin ne vende.
   Frais retenus : **0,1 %** du montant aller-retour (spread de l'app de 0,08 % + petite marge pour le glissement).
   Une position dont le stop est au prix d'entrée ou au-dessus ne risque plus que les frais.
 - **Budget de risque disponible** B = solde − P − M − somme des risques des positions ouvertes.
@@ -28,10 +28,11 @@ Définitions :
 Règles :
 1. Un nouveau trade risque **au plus 1/3 de (solde − P − M)**, et jamais plus que B. Au départ : (1 000 − 970 − 5) / 3 ≈ **8,3 $**.
    Exception : jusqu'à 1/2 si la confiance est « élevée » **et** le rapport gain/risque ≥ 4.
-2. **Stop obligatoire**, à placer dans l'app au moment de l'entrée. Placé derrière un niveau technique (pivot, plus bas récent, moyenne mobile) et à au moins **1,5 × ATR 4h** de l'entrée. Jamais un pourcentage arbitraire.
-3. **Objectif obligatoire** (take-profit). Rapport gain/risque ≥ **2,5**, frais inclus.
+1 bis. **Règle du choc (prioritaire)** : la somme, sur toutes les positions ouvertes, de montant × choc doit rester ≤ solde − P − M, avec choc = 10 % pour BTC, 12 % pour ETH, 15 % pour les autres cryptos. Autrement dit, une chute brutale non surveillée (la nuit par exemple) ne doit jamais pouvoir faire passer le solde sous 970 $. Au départ : au plus 250 $ en BTC, 208 $ en ETH ou 166 $ sur une autre crypto, au total.
+2. **Stop obligatoire** (niveau surveillé par alarme, vente au marché par Quentin). Placé derrière un niveau technique (pivot, plus bas récent, moyenne mobile) et à au moins **1,5 × ATR 4h** de l'entrée. Jamais un pourcentage arbitraire.
+3. **Objectif obligatoire** (niveau surveillé par alarme, vente au marché). Rapport gain/risque ≥ **2,5**, frais inclus.
 4. Un stop **ne s'élargit jamais**. Il se resserre : au prix d'entrée quand le gain latent atteint 1 R, puis sous les derniers pivots.
-5. Au plus **3 positions** ouvertes, au plus **50 % du solde** sur une même crypto. Les altcoins suivent souvent BTC : le risque total compte, pas le nombre de lignes.
+5. Au plus **2 positions** ouvertes, au plus **50 % du solde** sur une même crypto. Les altcoins suivent souvent BTC : le risque total compte, pas le nombre de lignes.
 6. **Événements macro à impact élevé** (Fed/FOMC, CPI, emploi US) : pas de nouvelle entrée dans les **6 h** qui précèdent ; envisager de resserrer les stops avant.
 7. **Mode défensif** si le solde ≤ 985 $ : une seule position à la fois. Si B < 3 $ : plus de nouvelle position.
 8. **Approche de l'objectif** (solde ≥ 1 090 $) : sécuriser (stops au prix d'entrée), préférer des trades dont l'objectif suffit à franchir 1 120 $.
@@ -60,11 +61,11 @@ Règles :
 |---|---|
 | Action | Acheter · Ajuster le stop · Ajuster l'objectif · Fermer · Attendre |
 | Crypto | symbole |
-| Ordre | au marché maintenant · ordre limite à X · au marché si le prix atteint X (alarme) |
+| Ordre | au marché maintenant · au marché quand l'alarme du niveau X sonne |
 | Entrée | prix de référence (et zone acceptable : au-delà, ne pas entrer) |
 | Montant | en $, arrondi |
-| Stop-loss | prix, et pourquoi ce niveau |
-| Take-profit | prix, et pourquoi ce niveau |
+| Stop (alarme) | prix, et pourquoi ce niveau |
+| Objectif (alarme) | prix, et pourquoi ce niveau |
 | Risque | en $, en % du budget, rapport gain/risque |
 | Confiance | faible · moyenne · élevée |
 | Raisonnement | 2 à 4 phrases, signaux concordants cités |
