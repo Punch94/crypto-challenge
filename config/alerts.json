@@ -1,4 +1,27 @@
 {
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
-  "alertes": []
+  "alertes": [
+    {
+      "id": "BTC-info-sous-42500",
+      "symbole": "BTC",
+      "condition": "sous",
+      "niveau": 42500,
+      "type": "info",
+      "message": "Retour vers les plus bas de la semaine : pas d'achat, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1796589950,
+      "expire_utc": "2026-12-08T20:00:00Z"
+    },
+    {
+      "id": "BTC-info-dessus-48000",
+      "symbole": "BTC",
+      "condition": "au-dessus",
+      "niveau": 48000,
+      "type": "info",
+      "message": "Cassure du haut du rebond : pas d'achat sans conseil, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1796589950,
+      "expire_utc": "2026-12-08T20:00:00Z"
+    }
+  ]
 }
