@@ -2,37 +2,26 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-sous-42500",
+      "id": "BTC-info-dessus-50200-0712",
+      "symbole": "BTC",
+      "condition": "au-dessus",
+      "niveau": 50200,
+      "type": "info",
+      "message": "BTC au-dessus de 50 200 $ (mi-chemin du krach) : rien à acheter sans conseil, l'IA réévalue au prochain passage.",
+      "active": true,
+      "cree_ts": 1796626445,
+      "expire_utc": "2026-12-09T13:00:00Z"
+    },
+    {
+      "id": "BTC-info-sous-45500-0712",
       "symbole": "BTC",
       "condition": "sous",
-      "niveau": 42500,
+      "niveau": 45500,
       "type": "info",
-      "message": "Retour vers les plus bas de la semaine : pas d'achat, l'IA réévalue.",
+      "message": "BTC repasse sous 45 500 $ : le rebond échoue, rien à faire, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1796589950,
-      "expire_utc": "2026-12-08T20:00:00Z"
-    },
-    {
-      "id": "BTC-info-dessus-48000",
-      "symbole": "BTC",
-      "condition": "au-dessus",
-      "niveau": 48000,
-      "type": "info",
-      "message": "Cassure du haut du rebond : pas d'achat sans conseil, l'IA réévalue.",
-      "active": true,
-      "cree_ts": 1796589950,
-      "expire_utc": "2026-12-08T20:00:00Z"
-    },
-    {
-      "id": "TEST-notification-2",
-      "symbole": "BTC",
-      "condition": "au-dessus",
-      "niveau": 1000,
-      "type": "info",
-      "message": "Test n°2 via GitHub : tes alarmes fonctionnent, rien à faire.",
-      "active": true,
-      "cree_ts": 1796591977,
-      "expire_utc": "2026-12-07T06:00:00Z"
+      "cree_ts": 1796626445,
+      "expire_utc": "2026-12-09T13:00:00Z"
     }
   ]
 }
