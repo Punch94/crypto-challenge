@@ -1,6 +1,28 @@
 {
- "genere_le": "2026-12-08T11:48:28Z",
+ "genere_le": "2026-12-08T12:54:45Z",
  "articles": [
+  {
+   "titre": "EU weighs KuCoin transaction ban in new Russia sanctions package",
+   "resume": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
+   "lien": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "flux": "Cointelegraph",
+   "type_source": "media",
+   "publie": 1796731866.0,
+   "sources": [
+    "Cointelegraph",
+    "Decrypt"
+   ],
+   "id": "6409c822a161",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 2,
+   "age_heures": 0.7,
+   "score": 12.0,
+   "publie_iso": "2026-12-08T12:11:06Z"
+  },
   {
    "titre": "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY",
    "resume": "US Dollar faces downside risks from hawkish Federal Reserve pricing - BNY www.tmgm.com",
@@ -20,59 +42,123 @@
     "tresorerie"
    ],
    "couverture": 2,
-   "age_heures": 0.5,
+   "age_heures": 1.6,
    "score": 12.0,
    "publie_iso": "2026-12-08T11:19:57Z"
   },
   {
-   "titre": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-   "resume": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
-   "lien": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "flux": "Cointelegraph",
-   "type_source": "media",
-   "publie": 1796709430.0,
-   "sources": [
-    "Cointelegraph",
-    "TradingView"
-   ],
-   "id": "0f00d9783fd3",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite",
-    "etf",
-    "listing"
-   ],
-   "couverture": 2,
-   "age_heures": 5.9,
-   "score": 11.25,
-   "publie_iso": "2026-12-08T05:57:10Z"
-  },
-  {
-   "titre": "Bitcoin Rebounds Amid Quantum Fears, Fed Watch",
-   "resume": "Bitcoin Rebounds Amid Quantum Fears, Fed Watch Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT2VCcWdieldZSml0RWhUREcwTFd6NkJscE1CRUZzM3ZmalBDNkItQXFTS0laQWlud2ExckJvLWtFTnVRNVJVdkdWQ2o0SUwzVzRWbG1wTlBlVzRGSENCc1JOWktjYzllVWUweHFBRGpsZzRLMThON1doUkZfZEZWaDE4OTdaUTJjaHJ6SkxNcmZydw?oc=5",
-   "source": "Briefs Finance",
+   "titre": "Inside Bitcoin developers' plan to make BTC safer from AI and quantum attacks",
+   "resume": "Inside Bitcoin developers' plan to make BTC safer from AI and quantum attacks CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUTdCdnBoUXgyeUNvMHZNRE1ydm4xaVdMdk9obWZZVllNNmFEaTFCMmlDWFBNS3ZRbnYxeUpIbEZVeE5rdU1qUjY2QngxS1NQVWNoa0sxQnQ0ckhZN0dTa08wcEVXbDFxU29ZOXpuMXdNSW44dXVRY3RMbG5oUk5VTnNPQXVYdGdfcFZUUGNkWTVGZGZmc1ZQN01mYUNLWVVkdDR6M0YxM3BTdG9qM0duc1BDSVhIam0xdl9r?oc=5",
+   "source": "CoinDesk",
    "flux": "Google News crypto",
    "type_source": "agregateur",
-   "publie": 1796728800.0,
+   "publie": 1796734156.0,
    "sources": [
-    "Briefs Finance"
+    "CoinDesk"
    ],
-   "id": "8a4b379e93b3",
+   "id": "22f5ed692d8b",
    "cryptos": [
     "BTC"
    ],
    "categories": [
-    "securite",
-    "macro"
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 0.1,
+   "score": 10.0,
+   "publie_iso": "2026-12-08T12:49:16Z"
+  },
+  {
+   "titre": "D-Wave Agrees to Buy Defense Contractor Davidson Technologies",
+   "resume": "The quantum computing company expects the deal to close in the first quarter of 2027. It did not disclose the purchase price.",
+   "lien": "https://thedefiant.io/frontier/technology/d-wave-agrees-to-buy-defense-contractor-davidson-technologies",
+   "source": "The Defiant",
+   "flux": "The Defiant",
+   "type_source": "media",
+   "publie": 1796732790.0,
+   "sources": [
+    "The Defiant"
+   ],
+   "id": "b52cc502a167",
+   "cryptos": [],
+   "categories": [
+    "securite"
    ],
    "couverture": 1,
    "age_heures": 0.5,
    "score": 10.0,
-   "publie_iso": "2026-12-08T11:20:00Z"
+   "publie_iso": "2026-12-08T12:26:30Z"
+  },
+  {
+   "titre": "Ethereum Launches Larger Post-Quantum Validator Test",
+   "resume": "The test network’s explorer showed 65,536 active validators on launch day. Developers plan to compare three ways of sharing proofs that bundle the new signatures.",
+   "lien": "https://thedefiant.io/news/blockchains/ethereum-launches-larger-post-quantum-validator-test",
+   "source": "The Defiant",
+   "flux": "The Defiant",
+   "type_source": "media",
+   "publie": 1796732488.0,
+   "sources": [
+    "The Defiant"
+   ],
+   "id": "00807da646e7",
+   "cryptos": [
+    "ETH"
+   ],
+   "categories": [
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 0.6,
+   "score": 10.0,
+   "publie_iso": "2026-12-08T12:21:28Z"
+  },
+  {
+   "titre": "Bitcoin Defenders Back Protections Against Post-Quantum AI",
+   "resume": "Bitcoin Defenders Back Protections Against Post-Quantum AI PYMNTS.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTDQ5dVFlb3ZDYmlfdFFSWjA1X1RkZkEyX3BJdG5rUDE2ZlF3ZXJwTDQtUUtLazlfT0xJZW9MNUZfWmlCNGZxN2hfdTNYSVhmOG94TTFxZVlYdlBsVTZYZTNTdUp5U1R1b2RGQ3Y1T2ctd3MxMjh2QktoS3ZrZ3JLZk8yem9wWTE2OWhiWHNqUFdUOVc2T2RFUkRmSHhSVjhnMmtz?oc=5",
+   "source": "PYMNTS.com",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796730786.0,
+   "sources": [
+    "PYMNTS.com"
+   ],
+   "id": "8bd028ba9b2a",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 1.0,
+   "score": 10.0,
+   "publie_iso": "2026-12-08T11:53:06Z"
+  },
+  {
+   "titre": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan",
+   "resume": "BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQjZsSXpfbHpEVHkxM2FIWVZ2OEJ4dDdRUkZWZndvSkJuMVVTSUZoSy1CdGV5ZE9PTDlPQjZFR3VkaExfbktmeFVDczdvM1BoTzN2WnNmZEFLTl9Pbkk5QzFHVGtZZzhyamFvV19lbWJJUm56bkRpUDE5eTNaUEdELTJYWnNGMnhibEVCZVJYZzgxd0t4MUlvN1dnb3BCUkJfMHIw?oc=5",
+   "source": "Yahoo Finance",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796728554.0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "id": "01f335bc1951",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "securite",
+    "etf"
+   ],
+   "couverture": 1,
+   "age_heures": 1.6,
+   "score": 10.0,
+   "publie_iso": "2026-12-08T11:15:54Z"
   },
   {
    "titre": "Bitcoin’s quantum upgrade takes shape as banks lag on migration",
@@ -94,9 +180,33 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 0.6,
+   "age_heures": 1.7,
    "score": 10.0,
    "publie_iso": "2026-12-08T11:15:07Z"
+  },
+  {
+   "titre": "Bitcoin Quantum-Resistant Shift May Disrupt ETF In-Kind Redemptions as Custodians Lack Plan",
+   "resume": "Bitcoin Quantum-Resistant Shift May Disrupt ETF In-Kind Redemptions as Custodians Lack Plan bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QYWZEN1Q5MWVEcFJGLXcyVEdUR19UQTdhWUJ3RkZqN0VEUUhBZDM2RW5DMmFsaFk5V1A4QzR0SDFHcVBObHY2anpLUEFjSFpVb1lGOA?oc=5",
+   "source": "bloomingbit",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796727884.0,
+   "sources": [
+    "bloomingbit"
+   ],
+   "id": "2e0c4fbe21d1",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "securite",
+    "etf"
+   ],
+   "couverture": 1,
+   "age_heures": 1.8,
+   "score": 10.0,
+   "publie_iso": "2026-12-08T11:04:44Z"
   },
   {
    "titre": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
@@ -115,207 +225,47 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 0.8,
+   "age_heures": 1.9,
    "score": 10.0,
    "publie_iso": "2026-12-08T11:00:47Z"
   },
   {
-   "titre": "Bram Cohen Design Shrinks Post-Quantum Bitcoin Signatures by 41%",
-   "resume": "Bram Cohen Design Shrinks Post-Quantum Bitcoin Signatures by 41% Bitbo",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLczd2d1U2Y0xRODVGckV3YUY4cjlmdWdDUEFXZUdWR1VzNHBVYThaY3dSZHNNYW5uLWpjNml1Y0M0ckxaRlR5RWx1LXIxUV9tbmdQSmctUmtBMm1DWV9hZ293?oc=5",
-   "source": "Bitbo",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796727600.0,
-   "sources": [
-    "Bitbo"
-   ],
-   "id": "2f70a8e39756",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 0.8,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T11:00:00Z"
-  },
-  {
-   "titre": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-   "resume": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
-   "lien": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-   "source": "Decrypt",
-   "flux": "Decrypt",
+   "titre": "Qivalis Opens Euro Stablecoin Rollout to Select Partners",
+   "resume": "The 37-bank venture will test issuance and redemption on Ethereum, with public listings planned for early 2027.",
+   "lien": "https://thedefiant.io/converge/tradfi-and-fintech/qivalis-opens-euro-stablecoin-rollout-to-select-partners",
+   "source": "The Defiant",
+   "flux": "The Defiant",
    "type_source": "media",
-   "publie": 1796727136.0,
+   "publie": 1796734431.0,
    "sources": [
-    "Decrypt"
-   ],
-   "id": "7e442d5a2a03",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 0.9,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T10:52:16Z"
-  },
-  {
-   "titre": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-   "resume": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-   "lien": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-   "source": "Decrypt",
-   "flux": "Decrypt",
-   "type_source": "media",
-   "publie": 1796724777.0,
-   "sources": [
-    "Decrypt"
-   ],
-   "id": "30fee1564e0b",
-   "cryptos": [],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 1.6,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T10:12:57Z"
-  },
-  {
-   "titre": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
-   "resume": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR19zNjZLY2l6R0VoUmZfYVFzZ0FjSGoycThXVTBHQlI1czFOdTBmSURBS0dPMU5uLXNGeE1PeGNkOXVUbG1YVkpwdlNzSjg0a3VMcS1IbDIycDZrSWxSSUlTWGFBVjJWMjhZclUzZXV1ZE9WbVVham1rbUdOVFJhVjN0SnlMbFBjMHFRTzdCNmRIdG53VHMtTWppeUZoZ2lKTmVxSWFMRXhxdlBOZ1owRXNseExfWkpQdmN6YUFB?oc=5",
-   "source": "Nasdaq",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796724600.0,
-   "sources": [
-    "Nasdaq"
-   ],
-   "id": "3a7061b61621",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 1.6,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T10:10:00Z"
-  },
-  {
-   "titre": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report",
-   "resume": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWG5oLWw3T0toM2tVTUdkM3VLdXQtRVlXLTB5VDZJNUV0UnhiS2FwRE4zTVJuMkMyMFZEeVdrSjBwdFhaNDRmZlZNYmNIMGwxWUxGNGk5MVljQ2V5T0dHRk9wbGt2S2l0YjRKdHNEN1ZEMmpyQlBQaG5uNllvdWw0eEFHS0RuRDUxQ1dSTWJHZmxWdy1pV1M5UDdaTGYtWWY0?oc=5",
-   "source": "Yahoo Finance",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796724514.0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "id": "516cb4475418",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 1.7,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T10:08:34Z"
-  },
-  {
-   "titre": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-   "resume": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
-   "lien": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "flux": "Cointelegraph",
-   "type_source": "media",
-   "publie": 1796724186.0,
-   "sources": [
+    "The Defiant",
     "Cointelegraph"
    ],
-   "id": "f33cfdb75090",
+   "id": "ccb5b9aa26fa",
    "cryptos": [
-    "BTC"
+    "ETH"
    ],
    "categories": [
-    "securite"
+    "stablecoin"
    ],
-   "couverture": 1,
-   "age_heures": 1.8,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T10:03:06Z"
+   "couverture": 2,
+   "age_heures": 0.0,
+   "score": 9.0,
+   "publie_iso": "2026-12-08T12:53:51Z"
   },
   {
-   "titre": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
-   "resume": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
-   "lien": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
-   "source": "The Block",
-   "flux": "The Block",
-   "type_source": "media",
-   "publie": 1796723332.0,
-   "sources": [
-    "The Block"
-   ],
-   "id": "0dc938150f1c",
-   "cryptos": [],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 2.0,
-   "score": 10.0,
-   "publie_iso": "2026-12-08T09:48:52Z"
-  },
-  {
-   "titre": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
-   "resume": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
-   "lien": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
-   "source": "The Block",
-   "flux": "The Block",
-   "type_source": "media",
-   "publie": 1796660274.0,
-   "sources": [
-    "The Block",
-    "The Defiant",
-    "Bitcoin Magazine"
-   ],
-   "id": "547d53162481",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite",
-    "etf",
-    "tresorerie"
-   ],
-   "couverture": 3,
-   "age_heures": 19.5,
-   "score": 10.0,
-   "publie_iso": "2026-12-07T16:17:54Z"
-  },
-  {
-   "titre": "Bitcoin Price Forecast: ETF inflows and Strategy buying drive further BTC recovery",
-   "resume": "Bitcoin Price Forecast: ETF inflows and Strategy buying drive further BTC recovery www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUnZmT09ZLTRCcjU3em1FbFFXbWpfcmZUQ0tNRXlZNVladmg5UGxibERyZUJIRVY2dk9KZTgyWUZaLUNpYmlBdEpPUzJFZl9DcDh2aU1tV1JoZ3ZJcnc2V2J0eVdmdkRCVG9PdDJUVmxDcnNlSVRPeVR6WmM4NFV5blNOQk96bEJVczgzUXdBQjVWMUhzS1dVQzFEUVh3Y3l6dzUyVVF4UlR2RXFtOG9TQk9DbWRaZnluaHhnUGZyMWczRDh6Nm9YN2hQOW1PS3cyM3d3YVg3V2k0cDl6MGc?oc=5",
-   "source": "www.tmgm.com",
+   "titre": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying",
+   "resume": "Bitcoin Price Forecast: BTC extends recovery on ETF inflows and Strategy buying Mitrade",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbzZYQmxxN0pBVlJBOGNnX080dThiR2NacVQzLVlheGt4Qkt4WmM3dUhYX01IajNHOGpjUEhvRzhQUXhldXNrcXMybUFHOVBJa1o3b0JJOEs1M1FUQkgyaWxTLXRFdzJNRXhjdUt4VDRpQldxdVFveHp3MDhJNXp6Q3Z0Qlg1S1M5V1N3VzZlSW9NbmVnUUE?oc=5",
+   "source": "Mitrade",
    "flux": "Google News régulation",
    "type_source": "agregateur",
-   "publie": 1796725184.0,
+   "publie": 1796727546.0,
    "sources": [
-    "www.tmgm.com",
-    "FXStreet"
+    "Mitrade",
+    "www.tmgm.com"
    ],
-   "id": "212e7c4c25db",
+   "id": "139c02aacf21",
    "cryptos": [
     "BTC"
    ],
@@ -324,9 +274,95 @@
     "tresorerie"
    ],
    "couverture": 2,
-   "age_heures": 1.5,
+   "age_heures": 1.9,
    "score": 9.0,
-   "publie_iso": "2026-12-08T10:19:44Z"
+   "publie_iso": "2026-12-08T10:59:06Z"
+  },
+  {
+   "titre": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
+   "resume": "EU eyes ban on crypto exchange KuCoin in Russia sanctions package, document shows Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+   "source": "Reuters",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796733472.0,
+   "sources": [
+    "Reuters"
+   ],
+   "id": "da8dbde3a83b",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 0.3,
+   "score": 8.0,
+   "publie_iso": "2026-12-08T12:37:52Z"
+  },
+  {
+   "titre": "Gold steady ahead of Fed rate call, US inflation data",
+   "resume": "Gold steady ahead of Fed rate call, US inflation data Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+   "source": "Reuters",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796733396.0,
+   "sources": [
+    "Reuters"
+   ],
+   "id": "59dea5ac2226",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 0.3,
+   "score": 8.0,
+   "publie_iso": "2026-12-08T12:36:36Z"
+  },
+  {
+   "titre": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks",
+   "resume": "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDFnWjBGS2U5VzA3a2VYMWZYWXFCNXNnanRVamdHM1pQNnNWUGMyVS1kbzQ5OWdVVUhCaEFPSG1KUDJzNjFvVmRWSFE0OGM0N3Q5QjdqZG5EMUtfeVlyaWJhS3hNdUwzU05Rald2MzJiMkRIQmNiSTJ2QlpZMVZIRjdienp2YTBvT29rRnFWNDcwZm1sR25oMHlOVzJyNWVLcWRnY0g0bjM1T015cndBMzhtNmVENG9VdkNPcQ?oc=5",
+   "source": "CoinDesk",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796732100.0,
+   "sources": [
+    "CoinDesk"
+   ],
+   "id": "db15c8413b67",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 0.7,
+   "score": 8.0,
+   "publie_iso": "2026-12-08T12:15:00Z"
+  },
+  {
+   "titre": "Senate Clears Path for Four SEC and CFTC Nominees as Crypto Rules Await New Votes",
+   "resume": "Senate Clears Path for Four SEC and CFTC Nominees as Crypto Rules Await New Votes Disruption Banking",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkFsMzE0UWNVclRZU3pVckNVUXE0Y24zODlYTmtMNEVkeExDNFRJc1drM2RNRHM2cUpxdlQ4b1BfSVBPSVlSc1h2YVVlMlF2VEhXc2U5bG1BWFh6ejRTY3YyQ2dQdUViNU5iT0NGOGpWN3c2Q0x5VXk4bE9UU2JfNlZMX1FBaEhFbmR6TW1VTC10a01zNms1Y1dyaEs0STlmb3dYZUZkTUg1S19KZEtsSTdOTkd0VEU1X2QwTGNKUWhMTTQ5d3c?oc=5",
+   "source": "Disruption Banking",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796731536.0,
+   "sources": [
+    "Disruption Banking"
+   ],
+   "id": "54810fbbc2e1",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 0.8,
+   "score": 8.0,
+   "publie_iso": "2026-12-08T12:05:36Z"
   },
   {
    "titre": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
@@ -348,7 +384,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 0.2,
+   "age_heures": 1.3,
    "score": 8.0,
    "publie_iso": "2026-12-08T11:37:00Z"
   },
@@ -369,119 +405,189 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 0.3,
+   "age_heures": 1.4,
    "score": 8.0,
    "publie_iso": "2026-12-08T11:30:54Z"
   },
   {
-   "titre": "Fed preview: Will bitcoin (BTC) slide deeper on Dec Fed rate hike?",
-   "resume": "Fed preview: Will bitcoin (BTC) slide deeper on Dec Fed rate hike? CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTQ2ZDlndWh2RExLem8zS3dGT3g3dkJ3TXhSRjBPc1pwT3JQMWtyX1IxUWlRRndZQ3RHS0UxeFJMRHJXNENrQ1FBbTlUcGM5RExYejZNaHU3eGNtLWhYanpGaXBmTXVSTW1od0tEX1dUMXN5eWJHMGtuX3hXdjMyblpCTHZhUDRLVFZKTVY2eTZTSXc3emRGQXJiZHdjV3g0cHdna0pXaDNTaGNuLWpjbE8ta2VvUjlrNDh2Qg?oc=5",
-   "source": "CoinDesk",
-   "flux": "Google News crypto",
+   "titre": "The Fed is poised to raise rates again. What comes next could be key.",
+   "resume": "The Fed is poised to raise rates again. What comes next could be key. Fox Business",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN0E3RFpOSVZrbWNuLWlJYU9Hank0VG1RYlNHWUV2dE0tM3Y1WGNia3hvZFlhR3lsd3BxYVJnLW1FRDlaTUwtdjVndnZLMHpsQ29XMklnc2JxbFBFRGpJZk5fS1ZfLTdtTlMxaXRVNjU1NXdqbDBId0dOUFRsajloT1l6TjRYMTk1Qk1MeU9PYjBWMHBE0gGaAUFVX3lxTE5nY3A3M1B6V2JDckFLY3RqanF3dEhzeG9XbnhCN2FhbVJZT0s1Y0tSWXItTVpkbHkzd0VSVTRlQXBJR3pmdVVwVDY0SU0wYVppNTVka3VINkxXX0RkeG5FWHVMbFlDYUltRVVLSG5LenMxTGdTTWF6ZV85S2JDMmR4WTZSSFFWYjVQZkZOdHBBT3FKOHhqZXprNXc?oc=5",
+   "source": "Fox Business",
+   "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796727152.0,
+   "publie": 1796727600.0,
    "sources": [
-    "CoinDesk"
+    "Fox Business"
    ],
-   "id": "94f8adce7144",
-   "cryptos": [
-    "BTC"
-   ],
+   "id": "0869a7766104",
+   "cryptos": [],
    "categories": [
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 0.9,
+   "age_heures": 1.9,
    "score": 8.0,
-   "publie_iso": "2026-12-08T10:52:32Z"
+   "publie_iso": "2026-12-08T11:00:00Z"
   },
   {
-   "titre": "US dollar strengthens ahead of Federal Reserve policy decision",
-   "resume": "US dollar strengthens ahead of Federal Reserve policy decision Economies.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1ZfenY3SFJDSzdxU1BMYTdJSTRLR05vbWJqbjBrNktQZmM4VEhvdWdWOUpITlFGN25iU1Y0NzFZYzNKUW02RDNFNDJUMkE2UXBoR1owamdvLWF3M1dlWFB4dXNUSGRJS3d5UzlPZ0oxZEhJdlBaTFhyRmFwaVExTU5zYXNaM1FPMkJIckxKX2NDNVBDTlYxZHM0X1RmdFdGd2pkclp5dGpkYUlJdWRpa1lpSzc?oc=5",
-   "source": "Economies.com",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796726520.0,
+   "titre": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+   "resume": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
+   "lien": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+   "source": "Decrypt",
+   "flux": "Decrypt",
+   "type_source": "media",
+   "publie": 1796727136.0,
    "sources": [
-    "Economies.com"
+    "Decrypt"
    ],
-   "id": "af77bce2a47a",
-   "cryptos": [],
+   "id": "7e442d5a2a03",
+   "cryptos": [
+    "BTC"
+   ],
    "categories": [
-    "macro",
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 2.0,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:52:16Z"
+  },
+  {
+   "titre": "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here's What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ET…",
+   "resume": "'At $50,000, Miners Would Go Bankrupt and Be Forced to Sell Their BTC Reserves,' Michael Burry Warned in February. Bitcoin Is Now Below That Price. Here's What the Fall Has Cost a 62-Year-Old With $80,000 in a Bitcoin ETF 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNM09sWEdYRXRpZlo1SW5uX25vVkVKM3NpaUY4ODIwNkxpU1FDNkw4RjJIcEhEN2RKdjdKNUtXcmRmSWk1QzZoZldlSlZXM3J2NlVBbWZ5dGczZkp1bmZwZjI5cmxYZDlMOEpxS0phRUJnUnZWWUI1c3RuU1hWRE1FSWg1YTJiRTROUTF3TERQRkpSeVZYRGJTWHhjUV9rRHZKUGl1dDZiVXh2a3paMmRXd0RGLTJpcHJSLV9CVHRSVkx3ekRBVGdFRXFLbi0xVmUxMnFfSTdKa2JBQVVaUVZjSHF3ZXJZbUUyMElyOEVkRlZsckFTRUxmcXJLWmR6MzJKUlE5T2Q3eDZkWkZ5SC1Dd3ZGVXNyM0luUXBSMUl5RXFLbjF1cFlrTzFGZWZ5cGc2WGF3cTFpRUpydk9PQzZ5cXFVcFljRW8wSWNxMDBDd04?oc=5",
+   "source": "Google News régulation",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796726580.0,
+   "sources": [
+    "Google News régulation"
+   ],
+   "id": "e60301fd5ea1",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "faillite",
+    "etf",
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 1.1,
-   "score": 8.0,
-   "publie_iso": "2026-12-08T10:42:00Z"
+   "age_heures": 2.2,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:43:00Z"
   },
   {
-   "titre": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
-   "resume": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
-   "lien": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
-   "source": "The Block",
-   "flux": "The Block",
+   "titre": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+   "resume": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+   "lien": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+   "source": "Decrypt",
+   "flux": "Decrypt",
    "type_source": "media",
-   "publie": 1796725912.0,
+   "publie": 1796724777.0,
    "sources": [
-    "The Block"
+    "Decrypt"
    ],
-   "id": "6dcf8f57ab6e",
+   "id": "30fee1564e0b",
+   "cryptos": [],
+   "categories": [
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 2.7,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:12:57Z"
+  },
+  {
+   "titre": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now.",
+   "resume": "Bitcoin Just Fell to a 35-Month Low on Quantum and AI Security Fears. Here's the Contrarian Case for Buying Now. Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS1BnejRoRFhobGVMSUtlYzRpcDN3MWhvZ2NPSFJteVE0SDNDVW4tREJlcFpLNXFacFFVYno0d2JBVEQxSUZCOXhOdVZGdlVZOFR6OFgzNDhtSzNTR0RsbVctV2VfcmozWTZxM2RaQi1pbmRxU2MzUk9NYXB5VnNFdUtTSDNZVTNmSEYwQk5oNlFIeW1MNlE?oc=5",
+   "source": "Yahoo Finance",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796724601.0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "id": "3a7061b61621",
    "cryptos": [
     "BTC"
    ],
    "categories": [
-    "regulation"
+    "securite"
    ],
    "couverture": 1,
-   "age_heures": 1.3,
-   "score": 8.0,
-   "publie_iso": "2026-12-08T10:31:52Z"
+   "age_heures": 2.7,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:10:01Z"
   },
   {
-   "titre": "Gold steady ahead of Fed rate call, US inflation data",
-   "resume": "Gold steady ahead of Fed rate call, US inflation data Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-   "source": "Reuters",
-   "flux": "Google News macro",
+   "titre": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report",
+   "resume": "Deutsche Bank Calls AI An 'Existential Threat' To Bitcoin, Says Quantum Fears Are Testing Its Core Promise: Report Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWG5oLWw3T0toM2tVTUdkM3VLdXQtRVlXLTB5VDZJNUV0UnhiS2FwRE4zTVJuMkMyMFZEeVdrSjBwdFhaNDRmZlZNYmNIMGwxWUxGNGk5MVljQ2V5T0dHRk9wbGt2S2l0YjRKdHNEN1ZEMmpyQlBQaG5uNllvdWw0eEFHS0RuRDUxQ1dSTWJHZmxWdy1pV1M5UDdaTGYtWWY0?oc=5",
+   "source": "Yahoo Finance",
+   "flux": "Google News crypto",
    "type_source": "agregateur",
-   "publie": 1796725761.0,
+   "publie": 1796724514.0,
    "sources": [
-    "Reuters"
+    "Yahoo Finance"
    ],
-   "id": "59dea5ac2226",
-   "cryptos": [],
+   "id": "516cb4475418",
+   "cryptos": [
+    "BTC"
+   ],
    "categories": [
-    "macro"
+    "securite"
    ],
    "couverture": 1,
-   "age_heures": 1.3,
-   "score": 8.0,
-   "publie_iso": "2026-12-08T10:29:21Z"
+   "age_heures": 2.8,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:08:34Z"
   },
   {
-   "titre": "EU Proposal Targets KuCoin; Austria Bars EU Unit From Operating",
-   "resume": "The proposed transaction ban, reported by Reuters, needs unanimous backing from EU member states. Austria’s separate order took immediate effect.",
-   "lien": "https://thedefiant.io/news/regulation/eu-proposal-targets-kucoin-austria-bars-eu-unit-from-operating",
-   "source": "The Defiant",
-   "flux": "The Defiant",
+   "titre": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+   "resume": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
+   "lien": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "flux": "Cointelegraph",
    "type_source": "media",
-   "publie": 1796724197.0,
+   "publie": 1796724186.0,
    "sources": [
-    "The Defiant"
+    "Cointelegraph"
    ],
-   "id": "23d04c43fa8c",
-   "cryptos": [],
+   "id": "f33cfdb75090",
+   "cryptos": [
+    "BTC"
+   ],
    "categories": [
-    "regulation"
+    "securite"
    ],
    "couverture": 1,
-   "age_heures": 1.8,
-   "score": 8.0,
-   "publie_iso": "2026-12-08T10:03:17Z"
+   "age_heures": 2.9,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T10:03:06Z"
+  },
+  {
+   "titre": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+   "resume": "Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027, the team said.",
+   "lien": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+   "source": "The Block",
+   "flux": "The Block",
+   "type_source": "media",
+   "publie": 1796723332.0,
+   "sources": [
+    "The Block"
+   ],
+   "id": "0dc938150f1c",
+   "cryptos": [],
+   "categories": [
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 3.1,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T09:48:52Z"
   },
   {
    "titre": "Yuga Labs plans ApeChain restart after yield exploit",
@@ -501,7 +607,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 2.2,
+   "age_heures": 3.3,
    "score": 7.5,
    "publie_iso": "2026-12-08T09:34:49Z"
   },
@@ -525,7 +631,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 2.7,
+   "age_heures": 3.8,
    "score": 7.5,
    "publie_iso": "2026-12-08T09:09:04Z"
   },
@@ -549,7 +655,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 3.4,
+   "age_heures": 4.5,
    "score": 7.5,
    "publie_iso": "2026-12-08T08:25:05Z"
   },
@@ -573,7 +679,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 3.8,
+   "age_heures": 4.9,
    "score": 7.5,
    "publie_iso": "2026-12-08T08:02:02Z"
   },
@@ -597,7 +703,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 4.2,
+   "age_heures": 5.3,
    "score": 7.5,
    "publie_iso": "2026-12-08T07:38:25Z"
   },
@@ -620,7 +726,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 4.2,
+   "age_heures": 5.3,
    "score": 7.5,
    "publie_iso": "2026-12-08T07:36:05Z"
   },
@@ -641,7 +747,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 4.4,
+   "age_heures": 5.5,
    "score": 7.5,
    "publie_iso": "2026-12-08T07:23:08Z"
   },
@@ -665,7 +771,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 4.7,
+   "age_heures": 5.8,
    "score": 7.5,
    "publie_iso": "2026-12-08T07:05:00Z"
   },
@@ -687,9 +793,497 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 4.8,
+   "age_heures": 5.9,
    "score": 7.5,
    "publie_iso": "2026-12-08T07:00:00Z"
+  },
+  {
+   "titre": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+   "resume": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses.",
+   "lien": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "flux": "Cointelegraph",
+   "type_source": "media",
+   "publie": 1796709430.0,
+   "sources": [
+    "Cointelegraph",
+    "TradingView"
+   ],
+   "id": "0f00d9783fd3",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "securite",
+    "etf",
+    "listing"
+   ],
+   "couverture": 2,
+   "age_heures": 7.0,
+   "score": 7.5,
+   "publie_iso": "2026-12-08T05:57:10Z"
+  },
+  {
+   "titre": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+   "resume": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
+   "lien": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+   "source": "The Block",
+   "flux": "The Block",
+   "type_source": "media",
+   "publie": 1796660274.0,
+   "sources": [
+    "The Block",
+    "Bitcoin Magazine"
+   ],
+   "id": "547d53162481",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "securite",
+    "etf",
+    "tresorerie"
+   ],
+   "couverture": 2,
+   "age_heures": 20.6,
+   "score": 7.5,
+   "publie_iso": "2026-12-07T16:17:54Z"
+  },
+  {
+   "titre": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing.",
+   "resume": "Jensen Huang's Return to Nvidia Sparked the Crypto Market. Here's Why Bitcoin Is Crashing. The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX3JXZ1ZHODN4T2thZWJQaE83U3dhTmFIdG9xS1RsWWJUcmtCLVFzV05BNWNzTUJiMnJ6MTl3dVd6eVo0SzNJeU41NjlyQ0NDY21oZHJtWlV3NjYtVTZvdU1zT2FKSVlPckMzV2hjcnJRZmZ2cjhNWW1tdmZfanc4TU5qajVZZjUtTlVOYktIemVCa3hqcDEtSVloU3ZEdG9HQWJMekNvTXBkX1gyZmVPOGFrckppR0lKanl5b0plZmpQRWxZNERmRmtBRQ?oc=5",
+   "source": "The Motley Fool",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796734201.0,
+   "sources": [
+    "The Motley Fool"
+   ],
+   "id": "e56721f63e81",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "flux_marche"
+   ],
+   "couverture": 1,
+   "age_heures": 0.1,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T12:50:01Z"
+  },
+  {
+   "titre": "Opinion | The Trump Crypto Crash",
+   "resume": "Opinion | The Trump Crypto Crash WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
+   "source": "WSJ",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796733659.0,
+   "sources": [
+    "WSJ"
+   ],
+   "id": "8fe001fcf0a4",
+   "cryptos": [],
+   "categories": [
+    "flux_marche"
+   ],
+   "couverture": 1,
+   "age_heures": 0.2,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T12:40:59Z"
+  },
+  {
+   "titre": "Tornado Cash Sees $51 Million Net Outflow After BN254 Warning",
+   "resume": "The Ethereum Foundation urged Tornado Cash users to withdraw over the coming weeks, but said Ethereum’s base network and funds in ordinary wallets were unaffected.",
+   "lien": "https://thedefiant.io/news/security/tornado-cash-sees-51-million-net-outflow-after-bn254-warning",
+   "source": "The Defiant",
+   "flux": "The Defiant",
+   "type_source": "media",
+   "publie": 1796733345.0,
+   "sources": [
+    "The Defiant"
+   ],
+   "id": "a1a4eeb7e578",
+   "cryptos": [
+    "ETH"
+   ],
+   "categories": [
+    "etf"
+   ],
+   "couverture": 1,
+   "age_heures": 0.3,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T12:35:45Z"
+  },
+  {
+   "titre": "ICE Futures US will let brokers accept USDC as margin for crypto futures starting Dec. 21",
+   "resume": "ICE Futures US will let brokers accept USDC as margin for crypto futures starting Dec. 21 Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWldfaUZHQURiZllrdGtpOGhtd05INnJLb05qQnZTMG9qRmN3TEJfZ09YaElGVGFRSzNGNDEwWXpkazBKZERpSUc0ZjZKNDR2TUFsNy1hdHNwR2o5OUF4ZmNNWkQ4aEQ3czhTcUxaSTNCdlZNSFVCeQ?oc=5",
+   "source": "Crypto Briefing",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796730814.0,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "id": "e6ced790dde5",
+   "cryptos": [],
+   "categories": [
+    "stablecoin"
+   ],
+   "couverture": 1,
+   "age_heures": 1.0,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T11:53:34Z"
+  },
+  {
+   "titre": "iShares Future AI & Tech ETF Tokenized bStocks price today, ARTYB to USD chart, marketcap and volume",
+   "resume": "iShares Future AI & Tech ETF Tokenized bStocks price today, ARTYB to USD chart, marketcap and volume CryptoSlate",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLWV4NTZ6NWh5QmtUTGlnXzdqazd5Z29aTncwY1cwbUp2NjlWR3JoMXRTOHVJLUNsanFLdFhUU0ZGSWNhR256ZHBGVnI1YkxKTTFwLUd3TTdUVUt4aGljLVo5WHBWZzFNZ29WMllWcjdkSVEwbGs5WWhXN05Md2JIbQ?oc=5",
+   "source": "CryptoSlate",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796730468.0,
+   "sources": [
+    "CryptoSlate"
+   ],
+   "id": "1eb8fcb27c29",
+   "cryptos": [],
+   "categories": [
+    "etf"
+   ],
+   "couverture": 1,
+   "age_heures": 1.1,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T11:47:48Z"
+  },
+  {
+   "titre": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M",
+   "resume": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
+   "source": "Bitcoin Foundation",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796730094.0,
+   "sources": [
+    "Bitcoin Foundation"
+   ],
+   "id": "8fd4780e170b",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "etf"
+   ],
+   "couverture": 1,
+   "age_heures": 1.2,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T11:41:34Z"
+  },
+  {
+   "titre": "Fed preview: Will bitcoin (BTC) slide deeper on Dec Fed rate hike?",
+   "resume": "Fed preview: Will bitcoin (BTC) slide deeper on Dec Fed rate hike? CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTQ2ZDlndWh2RExLem8zS3dGT3g3dkJ3TXhSRjBPc1pwT3JQMWtyX1IxUWlRRndZQ3RHS0UxeFJMRHJXNENrQ1FBbTlUcGM5RExYejZNaHU3eGNtLWhYanpGaXBmTXVSTW1od0tEX1dUMXN5eWJHMGtuX3hXdjMyblpCTHZhUDRLVFZKTVY2eTZTSXc3emRGQXJiZHdjV3g0cHdna0pXaDNTaGNuLWpjbE8ta2VvUjlrNDh2Qg?oc=5",
+   "source": "CoinDesk",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796727152.0,
+   "sources": [
+    "CoinDesk"
+   ],
+   "id": "94f8adce7144",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 2.0,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T10:52:32Z"
+  },
+  {
+   "titre": "US dollar strengthens ahead of Federal Reserve policy decision",
+   "resume": "US dollar strengthens ahead of Federal Reserve policy decision Economies.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1ZfenY3SFJDSzdxU1BMYTdJSTRLR05vbWJqbjBrNktQZmM4VEhvdWdWOUpITlFGN25iU1Y0NzFZYzNKUW02RDNFNDJUMkE2UXBoR1owamdvLWF3M1dlWFB4dXNUSGRJS3d5UzlPZ0oxZEhJdlBaTFhyRmFwaVExTU5zYXNaM1FPMkJIckxKX2NDNVBDTlYxZHM0X1RmdFdGd2pkclp5dGpkYUlJdWRpa1lpSzc?oc=5",
+   "source": "Economies.com",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796726520.0,
+   "sources": [
+    "Economies.com"
+   ],
+   "id": "af77bce2a47a",
+   "cryptos": [],
+   "categories": [
+    "macro",
+    "tresorerie"
+   ],
+   "couverture": 1,
+   "age_heures": 2.2,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T10:42:00Z"
+  },
+  {
+   "titre": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+   "resume": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+   "lien": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+   "source": "The Block",
+   "flux": "The Block",
+   "type_source": "media",
+   "publie": 1796725912.0,
+   "sources": [
+    "The Block"
+   ],
+   "id": "6dcf8f57ab6e",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 2.4,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T10:31:52Z"
+  },
+  {
+   "titre": "EU Proposal Targets KuCoin; Austria Bars EU Unit From Operating",
+   "resume": "The proposed transaction ban, reported by Reuters, needs unanimous backing from EU member states. Austria’s separate order took immediate effect.",
+   "lien": "https://thedefiant.io/news/regulation/eu-proposal-targets-kucoin-austria-bars-eu-unit-from-operating",
+   "source": "The Defiant",
+   "flux": "The Defiant",
+   "type_source": "media",
+   "publie": 1796724197.0,
+   "sources": [
+    "The Defiant"
+   ],
+   "id": "23d04c43fa8c",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 2.9,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T10:03:17Z"
+  },
+  {
+   "titre": "Fed Set To Hike Interest Rates Despite Trump's Call for a 'Giant' Cut",
+   "resume": "Fed Set To Hike Interest Rates Despite Trump's Call for a 'Giant' Cut Realtor.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVUVvUTdCc0VpVWxBeUktNG1VSktJNnNwMExWdjlHRTh6S25iSWNBdVdIdHdTUzI4RTdjeXJfVWwxUk9MZlZ3NzVKZldsc2pIajdIWFpRbG1iZlVRdFIwLVNDeUhZZDFPUEFzQ2hna1NEOS1RNkVrU2xCdFM5c0RxRm1sUmo4V2hxeGRHaTE1RERuVTNxS1UwV3pXOU9yUEhBTUE?oc=5",
+   "source": "Realtor.com",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796724000.0,
+   "sources": [
+    "Realtor.com"
+   ],
+   "id": "c7ae134cf5e0",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 2.9,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T10:00:00Z"
+  },
+  {
+   "titre": "SEC crypto custody rule comment deadline",
+   "resume": "SEC crypto custody rule comment deadline Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93ek5jLUFVRUQ4bl9VM1ZvcEs5R3JodWJwQTlyTmp5S0thcDdiY3BjcGI2bHpTMmIyajA5YnQzTGkydmVraTlUU2FkVEx2NGNlTVc2aEVPb0h1ck9sM0RhMEVhUWtJMjV2T1VMdnljcllSUDRYRVF5YjRrOXM?oc=5",
+   "source": "Startup Fortune",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796720577.0,
+   "sources": [
+    "Startup Fortune"
+   ],
+   "id": "c741ada324ee",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 3.9,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T09:02:57Z"
+  },
+  {
+   "titre": "Fed set to raise interest rates again as inflation concerns intensify",
+   "resume": "Fed set to raise interest rates again as inflation concerns intensify The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQajB0dThNODFSclpmcW5FNkxCSWxjT1JQSnFLWGh0ZVJlbjAzRmFQbUdFcEFTR05nRU5hc0doTzRXc0NJUmxmdkxJMWxyODh1TlNEb21lV29leGhWaXRTbEJHbDliY1luc1lxNjJBU25FbUJHdFprSy1faW5RcVhmdy01Z2hmZFFITWd3SlEyZmVWU2FNU2VnTkNJTldzUnoxemo2QUloejZMNXM5MUlKWmE0QnBsdkQ3SFBDZU8zTmE5bDVtTlVoZmJrc1lUd2RtbkVaTk0yLW4tbUhoWnlTNFYya2NHUHZUbXI40gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5",
+   "source": "The Economic Times",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796720437.0,
+   "sources": [
+    "The Economic Times"
+   ],
+   "id": "d122206558a6",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 3.9,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T09:00:37Z"
+  },
+  {
+   "titre": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions",
+   "resume": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTA4b2NCY1g3QURPRHh2Uy1xamtteExZMV96TC1Db2pQdlF6a1BJTDdNREFmT1dmaEwxNGVHMzlNaExUZGZaYUtWcUExeDRSWmlOWkJGU2dpaFdlSWdmR3NqZlJzLVFYd3NaTUdsRHJ3cEhHMl8xQXFwN0l2SG5mOHN3?oc=5",
+   "source": "Crypto News",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796718600.0,
+   "sources": [
+    "Crypto News"
+   ],
+   "id": "dd0e4d4e83f2",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 4.4,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T08:30:00Z"
+  },
+  {
+   "titre": "FOMC Meeting Today: FED Expected to Raise Interest Rates by 25 BPS",
+   "resume": "FOMC Meeting Today: FED Expected to Raise Interest Rates by 25 BPS TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQy1GWlBBblE5NjdyY1ZLb213VlQtUWVzaEt6elBJRmR6VTh6ZklWM2V2WmREM0V5MENWYU80UUk2cHBMbzFDVEpKeXd4VXRsblUzeXA4eEV6MjVqX0JiOFBMMFQzMm1XdFoxUTFEMERmVEQ2NnR3QWhacWI4TGVLOHBranVOXzZBbXZLMVBBRFo0ZmtlaGpRV25vUW9NLXlPei1PeEhrbUlCOUlPVDFFWHV2Z1RQU3hENXJGclFldXJ4T2s?oc=5",
+   "source": "TradingView",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796715120.0,
+   "sources": [
+    "TradingView"
+   ],
+   "id": "ae53edf74dd8",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 5.4,
+   "score": 6.0,
+   "publie_iso": "2026-12-08T07:32:00Z"
+  },
+  {
+   "titre": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained.",
+   "resume": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained. Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVLWmtEaUt0U3dJSElvazNGQ2xfc1FnM3dFbHVQeS1rdkxFNTZ3TWIzTTdDSmlhNEpRdzVReU9leW14N240c1ctR05QaHVzQTlIN2stOUl6NnV2YjZvYTlsY3ZDWlRuY2tLbWxDZC1VX1NFLXlzNGtoREM0UFJwTEd4Y0FSbHpZSWZ4NlZpRzlmakpuZmVaWjJwU2VXQ0djdW9fSw?oc=5",
+   "source": "Moomoo",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796687428.0,
+   "sources": [
+    "Moomoo",
+    "富途牛牛"
+   ],
+   "id": "19f7057f55c3",
+   "cryptos": [],
+   "categories": [
+    "macro",
+    "tresorerie"
+   ],
+   "couverture": 2,
+   "age_heures": 13.1,
+   "score": 6.0,
+   "publie_iso": "2026-12-07T23:50:28Z"
+  },
+  {
+   "titre": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act",
+   "resume": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ3Vaalh5REtkUXdDcFhrT056OXFtNjlTd3BoanR2a1NOVC01OWhHWGRrYVd5UDZybHBVWkdoZFVibmVad1J1WnRSUk9RUFZodnN6OTVndUVxa285SUlWVE5EWnBjT0w3dXhtT0FET1k3M0Zwdm1QaEpNUW5RN2RscWtYdmlDTzNpenl2Rlg5NnIyWnM0d1BhZHVZUzVwQkd6ZWNvd1hkcTRJUlFiOGNqRGNSUThVZXRkMmh1REtYblVmSklBYVlXQk1kT3RUSnZMckE?oc=5",
+   "source": "TradingView",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796676721.0,
+   "sources": [
+    "TradingView",
+    "The Block"
+   ],
+   "id": "819d815ecef2",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 2,
+   "age_heures": 16.0,
+   "score": 6.0,
+   "publie_iso": "2026-12-07T20:52:01Z"
+  },
+  {
+   "titre": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "resume": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+   "lien": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "source": "SEC",
+   "flux": "SEC",
+   "type_source": "officiel",
+   "publie": 1796666280.0,
+   "sources": [
+    "SEC"
+   ],
+   "id": "5dbb059d52a4",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 18.9,
+   "score": 6.0,
+   "publie_iso": "2026-12-07T17:58:00Z"
+  },
+  {
+   "titre": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "resume": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
+   "lien": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "source": "SEC",
+   "flux": "SEC",
+   "type_source": "officiel",
+   "publie": 1796663340.0,
+   "sources": [
+    "SEC"
+   ],
+   "id": "1bcdd7c98891",
+   "cryptos": [],
+   "categories": [
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 19.8,
+   "score": 6.0,
+   "publie_iso": "2026-12-07T17:09:00Z"
+  },
+  {
+   "titre": "Blockaid flags $2.6M flash loan exploit on BNB Chain’s MSTFinance",
+   "resume": "Blockaid flags $2.6M flash loan exploit on BNB Chain’s MSTFinance Cryptopolitan",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MdXV0YXhPNE5RN3NwOGhJb05PdzVSaEJ6enFrcDUzVkV6b21ZWC14Z2kyYlYtT2VMWFE5Sm9kdmFSV2NhZ1BzdkhXX3ZURkQwRVBGbDNYX01FdFA0QTRISFN4TXpPYXl3c0trWGJsSG1EUk5LbEhBbg?oc=5",
+   "source": "Cryptopolitan",
+   "flux": "Google News sécurité",
+   "type_source": "agregateur",
+   "publie": 1796712444.0,
+   "sources": [
+    "Cryptopolitan"
+   ],
+   "id": "0df5d155c155",
+   "cryptos": [
+    "BNB"
+   ],
+   "categories": [
+    "securite"
+   ],
+   "couverture": 1,
+   "age_heures": 6.1,
+   "score": 5.0,
+   "publie_iso": "2026-12-08T06:47:24Z"
   },
   {
    "titre": "Binance co-CEO dismisses quantum risk fears, says bitcoin 'near the bottom'",
@@ -710,8 +1304,8 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.1,
-   "score": 7.5,
+   "age_heures": 6.2,
+   "score": 5.0,
    "publie_iso": "2026-12-08T06:44:12Z"
   },
   {
@@ -733,8 +1327,8 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.3,
-   "score": 7.5,
+   "age_heures": 6.4,
+   "score": 5.0,
    "publie_iso": "2026-12-08T06:30:54Z"
   },
   {
@@ -757,317 +1351,9 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 5.6,
-   "score": 7.5,
+   "age_heures": 6.7,
+   "score": 5.0,
    "publie_iso": "2026-12-08T06:10:00Z"
-  },
-  {
-   "titre": "Abu Dhabi Regulator Reviews Binance Governance After $6.3B Crypto Hack",
-   "resume": "Abu Dhabi Regulator Reviews Binance Governance After $6.3B Crypto Hack The Crypto Times",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHo3MndPSEZEMklDMXRDWlVQaVNmWkdRQURmUFNERVItdHdONXNNUVBBRTRKTXRVaWZ1b2d4RGg1SXVqYm1lM0RFTHhkMVdWWmN0OEMydTFSSm9USGZxa01TcG5NWU5jd0VNYUVRejJMbmdMODZTOVk0cno2WEZrd2Q1aVNWSzBzTnFGTlVjSnlJZTVmVU1oTHVlYXdMSFJMbjU2MmVlWEs0Q3Zy?oc=5",
-   "source": "The Crypto Times",
-   "flux": "Google News sécurité",
-   "type_source": "agregateur",
-   "publie": 1796666848.0,
-   "sources": [
-    "The Crypto Times",
-    "BigGo Finance"
-   ],
-   "id": "b98cf547699a",
-   "cryptos": [],
-   "categories": [
-    "securite",
-    "regulation"
-   ],
-   "couverture": 2,
-   "age_heures": 17.7,
-   "score": 7.5,
-   "publie_iso": "2026-12-07T18:07:28Z"
-  },
-  {
-   "titre": "BlackRock to Support Bitcoin 📈 Cryptocurrency Rises for Third Consecutive Session",
-   "resume": "BlackRock to Support Bitcoin 📈 Cryptocurrency Rises for Third Consecutive Session XTB.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY2VQVVM5S2hpalFPaFM4dUw3YzVvTWZiR3pydDFvdlotaTRVSUtPYmhZTFJyYU5fdzZiWkZRQVdWdmdqTUpkV3JmaE9QUGpsaVFpWFdKcjJHd29jcjNnLUFnZ0hSbjlBWndTR1UtUVBGYmdVSGs4MmxfRnhiTHNWelRfaTA5NXhfS1lpb0pZcmMxNW1xQ3pOd2cxVUNVa1FOcXVkNlgxdHRSOU9WLXZRTHZlcDBpNE9YVlpfSDJwT1VCM3k0aDdYZGstVkFnTzYyVmZF?oc=5",
-   "source": "XTB.com",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796730497.0,
-   "sources": [
-    "XTB.com"
-   ],
-   "id": "94162816b127",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 0.0,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T11:48:17Z"
-  },
-  {
-   "titre": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M",
-   "resume": "Bitcoin Recovery Stalls Below $48K as Fidelity Draws $340M Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmc5RVMxa3lZMU94Tkh4clVKaVAtanpad0ptRE1WOERwSW9NSGlydnBtcFZpX3oxUnI2cDVuam5hckZnckYxWGN5YVJ0NkhmdUFuX2J4UmNkVDdWM2NfQVlnSG5EWUdYNXZ1OHJXbDY0ZTI2VlV1TUxuYlhUbHRlVnM1cVFKVFBOekVlRTZpYXA3YmJYdTNqcHJxM2h2djY3Wm5MbmxzTHBrMTBmWmJ4QTUtaHA3QjByX29QSzdB?oc=5",
-   "source": "Bitcoin Foundation",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796730100.0,
-   "sources": [
-    "Bitcoin Foundation"
-   ],
-   "id": "8fd4780e170b",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 0.1,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T11:41:40Z"
-  },
-  {
-   "titre": "ARK Invest Crypto Purchases Hit $37M Amid Selloff",
-   "resume": "ARK Invest Crypto Purchases Hit $37M Amid Selloff Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmYtQWpmNEV0aG1MbmpEaFYwVlJSZTIzbW1tRUk5QUhHSTVIcFhDX0hYSEZ2Q25EakZUR0s3VzlRTEdOeGZuZmRoRUF6WEZxbTFvS08xb19UTnozOG9JSlZwQTZ6Zm9JeVRsRDhVSjZ6VHl1SGN0TnY2VncwVHlvX1RFY1l1aVlQc3Y2QnBYTmlCRFNFby1vaVRoVTdyYUVyT0c1RVM0V0dsVnNNUWhN?oc=5",
-   "source": "Bitcoin Foundation",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796724321.0,
-   "sources": [
-    "Bitcoin Foundation"
-   ],
-   "id": "70912ae694f2",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "flux_marche"
-   ],
-   "couverture": 1,
-   "age_heures": 1.7,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T10:05:21Z"
-  },
-  {
-   "titre": "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows",
-   "resume": "Commission proposes transaction ban on KuCoin in 22nd package of Russia sanctions, document shows Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
-   "source": "Reuters",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796721708.0,
-   "sources": [
-    "Reuters"
-   ],
-   "id": "96b4b4efe6cd",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 2.4,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T09:21:48Z"
-  },
-  {
-   "titre": "SEC crypto custody rule comment deadline",
-   "resume": "SEC crypto custody rule comment deadline Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93ek5jLUFVRUQ4bl9VM1ZvcEs5R3JodWJwQTlyTmp5S0thcDdiY3BjcGI2bHpTMmIyajA5YnQzTGkydmVraTlUU2FkVEx2NGNlTVc2aEVPb0h1ck9sM0RhMEVhUWtJMjV2T1VMdnljcllSUDRYRVF5YjRrOXM?oc=5",
-   "source": "Startup Fortune",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796720577.0,
-   "sources": [
-    "Startup Fortune"
-   ],
-   "id": "c741ada324ee",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 2.8,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T09:02:57Z"
-  },
-  {
-   "titre": "Fed set to raise interest rates again as inflation concerns intensify",
-   "resume": "Fed set to raise interest rates again as inflation concerns intensify The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVGY3U0NYbXZDOWV3c1pEQW80N19lb1VtUG53UUI0Q0FNclNocnI4ODUyam1HMGxvQnNsRmkwTDZIT0tnRk9IbVo3d1V1Q0tOM05IRHdBUkQ0M0IxdXppdUMtQU05T2VURWd4WlVwOEtuYmljREwyRlBZaFNiZENLUzl6UVpLT0hIMExkaFZLQ1lrOUJoSG5OSXVjSWNNWGt5cnZlNmlvOGhJZTI1X2tmbkNxV1drbnROTWdiSVo3dlNRZUZqQnpPQ25lRWRTUmZ6UXFHUVJEN2hoaHA4V1Z30gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5",
-   "source": "The Economic Times",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796720437.0,
-   "sources": [
-    "The Economic Times"
-   ],
-   "id": "d122206558a6",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 2.8,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T09:00:37Z"
-  },
-  {
-   "titre": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions",
-   "resume": "US Senate advances four SEC, CFTC nominees ahead of key crypto regulatory decisions Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQTA4b2NCY1g3QURPRHh2Uy1xamtteExZMV96TC1Db2pQdlF6a1BJTDdNREFmT1dmaEwxNGVHMzlNaExUZGZaYUtWcUExeDRSWmlOWkJGU2dpaFdlSWdmR3NqZlJzLVFYd3NaTUdsRHJ3cEhHMl8xQXFwN0l2SG5mOHN3?oc=5",
-   "source": "Crypto News",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796718600.0,
-   "sources": [
-    "Crypto News"
-   ],
-   "id": "dd0e4d4e83f2",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 3.3,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T08:30:00Z"
-  },
-  {
-   "titre": "Fed Week and CPI: How Market News Can Move Your Trades",
-   "resume": "Fed Week and CPI: How Market News Can Move Your Trades Vocal",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVrbGJual9taEZsUDJkME5kSzItT1ZJQWtjQ2thanZJR3lhR0xOdVROZWpsUkpLTTFDZEZ2V19Gb0dYdElESXFwSGZTeGZWYTVFVUV5VXFNWGxlX0dZb2d1SmN0Zl9VTWZYcm1JeEhSdTYzVWgwLTJBRjNBVnZaOGdzbHlIeEU?oc=5",
-   "source": "Vocal",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796711466.0,
-   "sources": [
-    "Vocal"
-   ],
-   "id": "4557632a8cfa",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 5.3,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T06:31:06Z"
-  },
-  {
-   "titre": "Here’s what happened in crypto today",
-   "resume": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "lien": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source": "Cointelegraph",
-   "flux": "Cointelegraph",
-   "type_source": "media",
-   "publie": 1796709600.0,
-   "sources": [
-    "Cointelegraph"
-   ],
-   "id": "0e72068e30d3",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 5.8,
-   "score": 6.0,
-   "publie_iso": "2026-12-08T06:00:00Z"
-  },
-  {
-   "titre": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained.",
-   "resume": "The Federal Reserve's interest rate decision is imminent! A December rate hike is all but certain, with market focus shifting to how long elevated rates will be maintained. Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXVLWmtEaUt0U3dJSElvazNGQ2xfc1FnM3dFbHVQeS1rdkxFNTZ3TWIzTTdDSmlhNEpRdzVReU9leW14N240c1ctR05QaHVzQTlIN2stOUl6NnV2YjZvYTlsY3ZDWlRuY2tLbWxDZC1VX1NFLXlzNGtoREM0UFJwTEd4Y0FSbHpZSWZ4NlZpRzlmakpuZmVaWjJwU2VXQ0djdW9fSw?oc=5",
-   "source": "Moomoo",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796687428.0,
-   "sources": [
-    "Moomoo",
-    "富途牛牛"
-   ],
-   "id": "19f7057f55c3",
-   "cryptos": [],
-   "categories": [
-    "macro",
-    "tresorerie"
-   ],
-   "couverture": 2,
-   "age_heures": 12.0,
-   "score": 6.0,
-   "publie_iso": "2026-12-07T23:50:28Z"
-  },
-  {
-   "titre": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
-   "resume": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
-   "lien": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
-   "source": "SEC",
-   "flux": "SEC",
-   "type_source": "officiel",
-   "publie": 1796666280.0,
-   "sources": [
-    "SEC"
-   ],
-   "id": "5dbb059d52a4",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 17.8,
-   "score": 6.0,
-   "publie_iso": "2026-12-07T17:58:00Z"
-  },
-  {
-   "titre": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
-   "resume": "The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…",
-   "lien": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
-   "source": "SEC",
-   "flux": "SEC",
-   "type_source": "officiel",
-   "publie": 1796663340.0,
-   "sources": [
-    "SEC"
-   ],
-   "id": "1bcdd7c98891",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 18.7,
-   "score": 6.0,
-   "publie_iso": "2026-12-07T17:09:00Z"
-  },
-  {
-   "titre": "ICE Futures US asks CFTC to let brokers accept USDC as collateral",
-   "resume": "ICE Futures US asks CFTC to let brokers accept USDC as collateral PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZnBpT0YyczBfNHlHWmN4d3k4dDlEVWdMUUtpZ0l1d1RVczBMeGtXX053aVNiSTQ5cThuNG5ib1JpM1VCTTkwWjZXV0czZjNKeEdJLXI3cE53U2lUYUJUOUxTYXdCekNicUZPUWN5ekJHY000QkZNNktkLWNMSmxHekNlU0VKaTJaMWN3bGFuTU5vUWhWemlN?oc=5",
-   "source": "PrimeXBT",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796655782.0,
-   "sources": [
-    "PrimeXBT",
-    "Crypto Briefing"
-   ],
-   "id": "897d08bd929a",
-   "cryptos": [],
-   "categories": [
-    "regulation",
-    "stablecoin"
-   ],
-   "couverture": 2,
-   "age_heures": 20.8,
-   "score": 6.0,
-   "publie_iso": "2026-12-07T15:03:02Z"
   },
   {
    "titre": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
@@ -1090,7 +1376,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 6.1,
+   "age_heures": 7.2,
    "score": 5.0,
    "publie_iso": "2026-12-08T05:40:00Z"
   },
@@ -1114,32 +1400,9 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 6.6,
+   "age_heures": 7.7,
    "score": 5.0,
    "publie_iso": "2026-12-08T05:11:37Z"
-  },
-  {
-   "titre": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk",
-   "resume": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWUlHVjRwbWlzRmYycFIydUF3bEc2Rnh5U2lDcmVSSmEyend6eUtXR1AyeW9mcl9iMHlKazhXUEh3ZmtLSFNPcmt0bE5QOHlKQndvdVhmVlVVdUMxS3M1Uml1NVM5ZVJ3WGZ0TWxsckYzZFNTTlp4TA?oc=5",
-   "source": "BeInCrypto",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796706072.0,
-   "sources": [
-    "BeInCrypto"
-   ],
-   "id": "b4433617903b",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 6.8,
-   "score": 5.0,
-   "publie_iso": "2026-12-08T05:01:12Z"
   },
   {
    "titre": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
@@ -1159,7 +1422,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 8.4,
+   "age_heures": 9.5,
    "score": 5.0,
    "publie_iso": "2026-12-08T03:22:43Z"
   },
@@ -1180,7 +1443,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 8.5,
+   "age_heures": 9.6,
    "score": 5.0,
    "publie_iso": "2026-12-08T03:16:00Z"
   },
@@ -1204,32 +1467,9 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 9.6,
+   "age_heures": 10.7,
    "score": 5.0,
    "publie_iso": "2026-12-08T02:14:00Z"
-  },
-  {
-   "titre": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom",
-   "resume": "Bitcoin Faces Worse Volatility Than FTX Collapse as Quantum Threats Loom PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamRBWGQ2ZFU3Q0JwbTJWTDBlRkZKclhmQnRpUFpaaVF2elZDTWZhRHdxVGJ6Yno3QWM1QmlCRF9wY3FhZ0hIcFV0cm12NlZKX21wWW5EcTJzR0VWck84MXdNUUdaNzRVVTdSU3RLMmFwV3dRUzAzWktnX1Z5TklQQ3NOZ29jbUo2RHhDZldNQ3dPcF94TE1QVmNQR1IyZ2Z0SFdiQUNma3V1RmFGdVpJeUFVV2ozVmM?oc=5",
-   "source": "PYMNTS.com",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796694453.0,
-   "sources": [
-    "PYMNTS.com"
-   ],
-   "id": "8bcce0695a20",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 10.0,
-   "score": 5.0,
-   "publie_iso": "2026-12-08T01:47:33Z"
   },
   {
    "titre": "Chainlink Targets 2027 for Post-Quantum Security Rollout",
@@ -1250,9 +1490,31 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 10.1,
+   "age_heures": 11.2,
    "score": 5.0,
    "publie_iso": "2026-12-08T01:45:02Z"
+  },
+  {
+   "titre": "Circle Says It Froze About $1.1B in USDC Tied to Binance Hack",
+   "resume": "Circle Says It Froze About $1.1B in USDC Tied to Binance Hack CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHhPRjZPVnZIRXZTbXYwWEYxRFN2ODFtcUZDd0NqU1VsbmNjeDh5NkVINmZhdU9oLW1rLU44VWhlMWN0WkJrdWQ2cjd2eVJtX3ZVbmpwd2xpeTlTS2JMTlJCTGV6OGJBeVNHMW1nNmZ1ZExfUDBoNXRKNlUycEFUUw?oc=5",
+   "source": "CoinMarketCap",
+   "flux": "Google News sécurité",
+   "type_source": "agregateur",
+   "publie": 1796688489.0,
+   "sources": [
+    "CoinMarketCap"
+   ],
+   "id": "7835443a5a16",
+   "cryptos": [],
+   "categories": [
+    "securite",
+    "stablecoin"
+   ],
+   "couverture": 1,
+   "age_heures": 12.8,
+   "score": 5.0,
+   "publie_iso": "2026-12-08T00:08:09Z"
   },
   {
    "titre": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
@@ -1272,7 +1534,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 11.8,
+   "age_heures": 12.9,
    "score": 5.0,
    "publie_iso": "2026-12-08T00:02:14Z"
   },
@@ -1296,7 +1558,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 12.5,
+   "age_heures": 13.6,
    "score": 5.0,
    "publie_iso": "2026-12-07T23:21:19Z"
   },
@@ -1317,7 +1579,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 12.6,
+   "age_heures": 13.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T23:14:20Z"
   },
@@ -1340,7 +1602,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 13.3,
+   "age_heures": 14.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T22:30:35Z"
   },
@@ -1366,7 +1628,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 14.3,
+   "age_heures": 15.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T21:30:23Z"
   },
@@ -1391,7 +1653,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 14.4,
+   "age_heures": 15.5,
    "score": 5.0,
    "publie_iso": "2026-12-07T21:21:48Z"
   },
@@ -1414,7 +1676,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 14.6,
+   "age_heures": 15.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T21:10:16Z"
   },
@@ -1437,7 +1699,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 15.2,
+   "age_heures": 16.3,
    "score": 5.0,
    "publie_iso": "2026-12-07T20:34:07Z"
   },
@@ -1460,7 +1722,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 15.2,
+   "age_heures": 16.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T20:33:41Z"
   },
@@ -1484,7 +1746,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 15.6,
+   "age_heures": 16.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T20:15:01Z"
   },
@@ -1506,7 +1768,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 15.6,
+   "age_heures": 16.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T20:10:28Z"
   },
@@ -1530,7 +1792,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 15.9,
+   "age_heures": 17.0,
    "score": 5.0,
    "publie_iso": "2026-12-07T19:56:18Z"
   },
@@ -1553,7 +1815,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 16.2,
+   "age_heures": 17.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T19:33:43Z"
   },
@@ -1577,7 +1839,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 16.2,
+   "age_heures": 17.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T19:33:30Z"
   },
@@ -1598,7 +1860,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 16.7,
+   "age_heures": 17.8,
    "score": 5.0,
    "publie_iso": "2026-12-07T19:05:33Z"
   },
@@ -1621,7 +1883,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 16.8,
+   "age_heures": 17.9,
    "score": 5.0,
    "publie_iso": "2026-12-07T19:02:50Z"
   },
@@ -1643,7 +1905,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 17.0,
+   "age_heures": 18.1,
    "score": 5.0,
    "publie_iso": "2026-12-07T18:48:18Z"
   },
@@ -1666,7 +1928,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 17.2,
+   "age_heures": 18.3,
    "score": 5.0,
    "publie_iso": "2026-12-07T18:37:32Z"
   },
@@ -1687,7 +1949,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 17.3,
+   "age_heures": 18.4,
    "score": 5.0,
    "publie_iso": "2026-12-07T18:29:37Z"
   },
@@ -1710,7 +1972,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 17.4,
+   "age_heures": 18.5,
    "score": 5.0,
    "publie_iso": "2026-12-07T18:23:11Z"
   },
@@ -1733,7 +1995,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 17.6,
+   "age_heures": 18.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T18:12:18Z"
   },
@@ -1756,7 +2018,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 18.0,
+   "age_heures": 19.1,
    "score": 5.0,
    "publie_iso": "2026-12-07T17:50:19Z"
   },
@@ -1780,9 +2042,31 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 18.0,
+   "age_heures": 19.1,
    "score": 5.0,
    "publie_iso": "2026-12-07T17:46:04Z"
+  },
+  {
+   "titre": "Abu Dhabi Regulator Probes Binance Governance, Vendor Oversight After $6.3 Billion Hack",
+   "resume": "Abu Dhabi Regulator Probes Binance Governance, Vendor Oversight After $6.3 Billion Hack BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40MjJSRm5SU3U1Rm9wc0h2SHJGLS0wSTAySU5WaS1Pc2poYzVYcHNCaTVnUkNsWENDNmpEZVVkZU1SLVY5cUh5RDBiQW45VzhUTDJrQTJRZXlodElkZ3hNOTF6UzhRQnRBTlZXU0QxX0h5NXlFMWc?oc=5",
+   "source": "BigGo Finance",
+   "flux": "Google News sécurité",
+   "type_source": "agregateur",
+   "publie": 1796663100.0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "id": "932af85dfc89",
+   "cryptos": [],
+   "categories": [
+    "securite",
+    "regulation"
+   ],
+   "couverture": 1,
+   "age_heures": 19.8,
+   "score": 5.0,
+   "publie_iso": "2026-12-07T17:05:00Z"
   },
   {
    "titre": "A reported MSTFinance exploit drained about $1....",
@@ -1801,7 +2085,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 19.0,
+   "age_heures": 20.2,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:45:45Z"
   },
@@ -1824,7 +2108,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 19.2,
+   "age_heures": 20.3,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:35:00Z"
   },
@@ -1848,7 +2132,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 19.4,
+   "age_heures": 20.5,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:25:06Z"
   },
@@ -1870,7 +2154,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 19.4,
+   "age_heures": 20.5,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:24:43Z"
   },
@@ -1893,7 +2177,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 19.4,
+   "age_heures": 20.5,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:24:03Z"
   },
@@ -1914,7 +2198,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 19.6,
+   "age_heures": 20.7,
    "score": 5.0,
    "publie_iso": "2026-12-07T16:13:26Z"
   },
@@ -1939,7 +2223,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 20.9,
+   "age_heures": 22.0,
    "score": 5.0,
    "publie_iso": "2026-12-07T14:56:59Z"
   },
@@ -1961,7 +2245,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 21.9,
+   "age_heures": 23.0,
    "score": 5.0,
    "publie_iso": "2026-12-07T13:52:31Z"
   },
@@ -1984,7 +2268,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 22.2,
+   "age_heures": 23.3,
    "score": 5.0,
    "publie_iso": "2026-12-07T13:35:48Z"
   },
@@ -2007,7 +2291,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 22.7,
+   "age_heures": 23.8,
    "score": 5.0,
    "publie_iso": "2026-12-07T13:08:46Z"
   },
@@ -2028,9 +2312,32 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 22.8,
+   "age_heures": 23.9,
    "score": 5.0,
    "publie_iso": "2026-12-07T13:00:19Z"
+  },
+  {
+   "titre": "ARK Invest Crypto Purchases Hit $37M Amid Selloff",
+   "resume": "ARK Invest Crypto Purchases Hit $37M Amid Selloff Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbmYtQWpmNEV0aG1MbmpEaFYwVlJSZTIzbW1tRUk5QUhHSTVIcFhDX0hYSEZ2Q25EakZUR0s3VzlRTEdOeGZuZmRoRUF6WEZxbTFvS08xb19UTnozOG9JSlZwQTZ6Zm9JeVRsRDhVSjZ6VHl1SGN0TnY2VncwVHlvX1RFY1l1aVlQc3Y2QnBYTmlCRFNFby1vaVRoVTdyYUVyT0c1RVM0V0dsVnNNUWhN?oc=5",
+   "source": "Bitcoin Foundation",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1796724321.0,
+   "sources": [
+    "Bitcoin Foundation"
+   ],
+   "id": "70912ae694f2",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "flux_marche"
+   ],
+   "couverture": 1,
+   "age_heures": 2.8,
+   "score": 4.5,
+   "publie_iso": "2026-12-08T10:05:21Z"
   },
   {
    "titre": "Bitcoin ETFs See $214 Million Rebound, but BlackRock Investors Keep Selling",
@@ -2051,7 +2358,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 2.4,
+   "age_heures": 3.5,
    "score": 4.5,
    "publie_iso": "2026-12-08T09:22:46Z"
   },
@@ -2074,7 +2381,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 2.6,
+   "age_heures": 3.7,
    "score": 4.5,
    "publie_iso": "2026-12-08T09:10:01Z"
   },
@@ -2097,7 +2404,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 3.3,
+   "age_heures": 4.4,
    "score": 4.5,
    "publie_iso": "2026-12-08T08:31:57Z"
   },
@@ -2120,54 +2427,32 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 3.9,
+   "age_heures": 5.0,
    "score": 4.5,
    "publie_iso": "2026-12-08T07:57:00Z"
   },
   {
-   "titre": "Investors In Top Crypto ETFs Took A $21.7 Billion ‘Bath’ Chasing Returns And Now ‘It's Gotten Even Worse’, Morningstar Says",
-   "resume": "Investors In Top Crypto ETFs Took A $21.7 Billion ‘Bath’ Chasing Returns And Now ‘It's Gotten Even Worse’, Morningstar Says TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUWpMTTFMMGV3Y2UxU3VITl8xU3hNTlNIQVdqTDladjNld0hRYmllSHRKQjQ3elBDcUJheXBfYkJRWW9SZDQ2OG9TVUNOOXdwU3dsS2t1NFk5NUVMQVNja0VYalR1UDJUOHZWX1JKWW8zc21FM3VEcF80OFYxOWNwWkxCWHlFclZMd19TSzJVemh2Rjl5NnFwN2ZLSkIzd2R1cWMydGpwa1A5WTZVeVp6TmtoQVFud09KcEM1YVkwQ3BpVkZNZU5BV3BiUC1yVG1TNWpaOVhfQmFDdXVXelZGOFdPUmlGX3RUVGVUSXZ1UnFWRkNPMU0tOEdvQ3E5a1lfTkstalpHTTRYUQ?oc=5",
-   "source": "TradingView",
-   "flux": "Google News régulation",
+   "titre": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030",
+   "resume": "Prediction: Bitcoin Will Be Worth $2 Trillion by 2030 Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzU0Wi13WGE3b281enU4NWhmWTEzNUNBcFQ1RS14bVNGb3dTWTNGOUJEU2F5QmVxS2p4VGY2aU50SWRQQk44WTNfbnRGQ0NzdW51QkFyckFlQnFzSFdBWVZRMzM2T25Fb1N1MU0tTXBiNGVkem5jbmpSbTRsQktRYWxITDJnZ21NUGs0YlRkZ3ZwZVNCVTdwMWZQZTUycGc4dWc?oc=5",
+   "source": "Yahoo Finance",
+   "flux": "Google News crypto",
    "type_source": "agregateur",
-   "publie": 1796710620.0,
+   "publie": 1796730602.0,
    "sources": [
-    "TradingView"
+    "Yahoo Finance",
+    "Nasdaq",
+    "The Motley Fool"
    ],
-   "id": "9f52e62f06a0",
-   "cryptos": [],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 5.5,
-   "score": 4.5,
-   "publie_iso": "2026-12-08T06:17:00Z"
-  },
-  {
-   "titre": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming?",
-   "resume": "Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming? TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRkVNUmdJSDhxYmdkc3ZlaEVhclQ4SEtqVFA4ZnRkU0FYYzdVWnpZZTlkYjZEMVpVTUNoYzVfMV91cXVMbnM1R2oxNGdieUpXTWF5QjdaRGVVRzk5Q2J1bHl3TWtpQWhpcnU3SHZGSXR5WTQ4UlhQLTJyZEFpN0J3ZTg0ZV9GWmpiRXVqMWplVVpWVGNpYW9WNXphS19JU2k4ZzlpRjN2eTNlSDhSZVVVQURMdlhqemdQRGJPRFFYamxha3Q5OTd5TmZYZG54Wkw5Y1pQUlQwdFM0dw?oc=5",
-   "source": "TradingView",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796710440.0,
-   "sources": [
-    "TradingView"
-   ],
-   "id": "3e296ced6ab4",
+   "id": "1d3c6236bf19",
    "cryptos": [
     "BTC"
    ],
-   "categories": [
-    "flux_marche",
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 5.6,
-   "score": 4.5,
-   "publie_iso": "2026-12-08T06:14:00Z"
+   "categories": [],
+   "couverture": 3,
+   "age_heures": 1.1,
+   "score": 4.0,
+   "publie_iso": "2026-12-08T11:50:02Z"
   },
   {
    "titre": "Strategy is more than $20 billion underwater on bitcoin: Chart of the Day",
@@ -2188,74 +2473,53 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 0.8,
+   "age_heures": 1.9,
    "score": 4.0,
    "publie_iso": "2026-12-08T11:00:00Z"
   },
   {
-   "titre": "Gold Prices Mixed Ahead of Federal Reserve Rate Decision as Investors Assess Monetary Policy Outlook",
-   "resume": "Gold Prices Mixed Ahead of Federal Reserve Rate Decision as Investors Assess Monetary Policy Outlook Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEMxYkRiOExPelhRS1dEemVoQjZ5OXRkTDJSWm0zaUZ2YnU1dDNQU1FYUUkzTGJQelhWaHpCdG1iNF80MjE5RzNxcjNKUTQ4MjhmdWRzLV94RVFxMmpkbkZ5bzB0SVVoZWpPTmlNaE1iV3RkS2ktM1ZLWlpGa1IzejdtcXV0dEJCTDN6ZEpHbmdDLUFHQ3Vzajh5Z0NYVGNmRTNJ?oc=5",
-   "source": "Yahoo Finance",
+   "titre": "Fed Week and CPI: How Market News Can Move Your Trades",
+   "resume": "Fed Week and CPI: How Market News Can Move Your Trades Vocal",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZTVrbGJual9taEZsUDJkME5kSzItT1ZJQWtjQ2thanZJR3lhR0xOdVROZWpsUkpLTTFDZEZ2V19Gb0dYdElESXFwSGZTeGZWYTVFVUV5VXFNWGxlX0dZb2d1SmN0Zl9VTWZYcm1JeEhSdTYzVWgwLTJBRjNBVnZaOGdzbHlIeEU?oc=5",
+   "source": "Vocal",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796725109.0,
+   "publie": 1796711466.0,
    "sources": [
-    "Yahoo Finance"
+    "Vocal"
    ],
-   "id": "9482f71856a8",
+   "id": "4557632a8cfa",
    "cryptos": [],
    "categories": [
-    "tresorerie"
+    "macro"
    ],
    "couverture": 1,
-   "age_heures": 1.5,
+   "age_heures": 6.4,
    "score": 4.0,
-   "publie_iso": "2026-12-08T10:18:29Z"
+   "publie_iso": "2026-12-08T06:31:06Z"
   },
   {
-   "titre": "Bitcoin Devs Bet on SHRINCS in Signature Upgrade Plan, Drop secp256k1",
-   "resume": "Bitcoin Devs Bet on SHRINCS in Signature Upgrade Plan, Drop secp256k1 unchainedcrypto.com",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQjJkY0RKb2d2TEhja0JLcTNXR05sU3RDaXJPQmcxbG5ENWhaMGpyYUkwVlpZWWxpeUNkSmJOWTJqNTNUSXR3Mk5nNWltVmdsa1EyeUxGaUFtRzBESE1laTEzYzNDMjgxRG5SczlhbUVyckVxcXJoYzlUQ1VUS3huNGhEeGU4UF9BQ2FEWEk2MktvS04xOEJrZ3VQUjg2UQ?oc=5",
-   "source": "unchainedcrypto.com",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796724900.0,
+   "titre": "Here’s what happened in crypto today",
+   "resume": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "lien": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source": "Cointelegraph",
+   "flux": "Cointelegraph",
+   "type_source": "media",
+   "publie": 1796709600.0,
    "sources": [
-    "unchainedcrypto.com"
+    "Cointelegraph"
    ],
-   "id": "df638d1a8dc3",
+   "id": "0e72068e30d3",
    "cryptos": [
     "BTC"
    ],
    "categories": [
-    "listing"
+    "regulation"
    ],
    "couverture": 1,
-   "age_heures": 1.6,
+   "age_heures": 6.9,
    "score": 4.0,
-   "publie_iso": "2026-12-08T10:15:00Z"
-  },
-  {
-   "titre": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
-   "resume": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
-   "source": "Yahoo Finance",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796724706.0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "id": "c7666afa951f",
-   "cryptos": [],
-   "categories": [
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 1.6,
-   "score": 4.0,
-   "publie_iso": "2026-12-08T10:11:46Z"
+   "publie_iso": "2026-12-08T06:00:00Z"
   },
   {
    "titre": "Gold holds steady as markets await Fed decision",
@@ -2274,7 +2538,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 6.0,
+   "age_heures": 7.1,
    "score": 4.0,
    "publie_iso": "2026-12-08T05:46:53Z"
   },
@@ -2295,7 +2559,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 6.2,
+   "age_heures": 7.3,
    "score": 4.0,
    "publie_iso": "2026-12-08T05:39:14Z"
   },
@@ -2316,7 +2580,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 6.4,
+   "age_heures": 7.5,
    "score": 4.0,
    "publie_iso": "2026-12-08T05:22:08Z"
   },
@@ -2337,7 +2601,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 7.2,
+   "age_heures": 8.3,
    "score": 4.0,
    "publie_iso": "2026-12-08T04:36:54Z"
   },
@@ -2358,9 +2622,30 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 9.2,
+   "age_heures": 10.3,
    "score": 4.0,
    "publie_iso": "2026-12-08T02:38:39Z"
+  },
+  {
+   "titre": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday",
+   "resume": "Gold Holds Near $3,790 as Fed Rate Call Looms, CPI Data Due Thursday BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBES25Mc0pVS2FJaVhxZHVNTjJBVm9sLTZpUEFfQmtlUlhxa0JYa2dSUG5KbHhackV3UFdtUlJQVTBCYWdUQ1RGUnVxNjJwVHZna2ZicFlEM3ZzSjdVdkZIT09DckN3TktVbDRHM0RtamVMZkxPenc?oc=5",
+   "source": "BigGo Finance",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1796696700.0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "id": "5d0e6c1246b5",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 10.5,
+   "score": 4.0,
+   "publie_iso": "2026-12-08T02:25:00Z"
   },
   {
    "titre": "ICE asks CFTC to clear USDC margin for crypto futures, eyes December 21 start",
@@ -2380,7 +2665,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 10.2,
+   "age_heures": 11.3,
    "score": 4.0,
    "publie_iso": "2026-12-08T01:37:22Z"
   },
@@ -2404,30 +2689,9 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 10.8,
+   "age_heures": 12.0,
    "score": 4.0,
    "publie_iso": "2026-12-08T00:57:41Z"
-  },
-  {
-   "titre": "Ohio lawmakers consider bill regulating crypto ATMs, but AG wants them banned",
-   "resume": "Ohio lawmakers consider bill regulating crypto ATMs, but AG wants them banned Ideastream",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNel8xd2ota3RUOE5YRGc1Y2JNbkcyQUxYSWpuVGlLd01kZGhuQzA2R2xOZWxJWjJtSEY3V3BFSE5nMWx4NlNXZkRzUTcxWkJycF95dXExbGllbDFFSWZ6YmQxLWJQOWJtaTBaQ3ZoY0ItMGFVMnQ5WDV1TUJMSFNRUnM0YjJFYURlMGozekpvVTVtRXlMTXNlY1RHbHFvZDdVcmN4NnlNWTlQRC1rS0JLSHlyajA?oc=5",
-   "source": "Ideastream",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796688420.0,
-   "sources": [
-    "Ideastream"
-   ],
-   "id": "4d8dfe76b099",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 11.7,
-   "score": 4.0,
-   "publie_iso": "2026-12-08T00:07:00Z"
   },
   {
    "titre": "U.S. Senate Confirms 4 New SEC, CFTC Commissioners, Shifting Crypto Regulation to 'Two-Party Era'",
@@ -2446,7 +2710,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 11.9,
+   "age_heures": 13.0,
    "score": 4.0,
    "publie_iso": "2026-12-07T23:55:00Z"
   },
@@ -2469,7 +2733,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 12.3,
+   "age_heures": 13.4,
    "score": 4.0,
    "publie_iso": "2026-12-07T23:30:08Z"
   },
@@ -2491,7 +2755,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 13.1,
+   "age_heures": 14.2,
    "score": 4.0,
    "publie_iso": "2026-12-07T22:45:27Z"
   },
@@ -2515,7 +2779,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 13.5,
+   "age_heures": 14.6,
    "score": 4.0,
    "publie_iso": "2026-12-07T22:18:21Z"
   },
@@ -2536,7 +2800,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 13.8,
+   "age_heures": 14.9,
    "score": 4.0,
    "publie_iso": "2026-12-07T22:00:23Z"
   },
@@ -2557,7 +2821,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 14.3,
+   "age_heures": 15.4,
    "score": 4.0,
    "publie_iso": "2026-12-07T21:32:44Z"
   },
@@ -2578,7 +2842,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 14.6,
+   "age_heures": 15.7,
    "score": 4.0,
    "publie_iso": "2026-12-07T21:11:57Z"
   },
@@ -2599,7 +2863,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 14.8,
+   "age_heures": 15.9,
    "score": 4.0,
    "publie_iso": "2026-12-07T21:01:03Z"
   },
@@ -2620,30 +2884,9 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 15.1,
+   "age_heures": 16.2,
    "score": 4.0,
    "publie_iso": "2026-12-07T20:42:19Z"
-  },
-  {
-   "titre": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
-   "resume": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
-   "lien": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
-   "source": "The Block",
-   "flux": "The Block",
-   "type_source": "media",
-   "publie": 1796676062.0,
-   "sources": [
-    "The Block"
-   ],
-   "id": "81278ccc2a14",
-   "cryptos": [],
-   "categories": [
-    "regulation"
-   ],
-   "couverture": 1,
-   "age_heures": 15.1,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T20:41:02Z"
   },
   {
    "titre": "Kalshi asks Supreme Court to hold off on sports betting case",
@@ -2662,7 +2905,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 15.5,
+   "age_heures": 16.6,
    "score": 4.0,
    "publie_iso": "2026-12-07T20:21:25Z"
   },
@@ -2683,7 +2926,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 15.8,
+   "age_heures": 16.9,
    "score": 4.0,
    "publie_iso": "2026-12-07T19:59:23Z"
   },
@@ -2705,7 +2948,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 15.9,
+   "age_heures": 17.0,
    "score": 4.0,
    "publie_iso": "2026-12-07T19:55:25Z"
   },
@@ -2728,7 +2971,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 16.3,
+   "age_heures": 17.4,
    "score": 4.0,
    "publie_iso": "2026-12-07T19:33:03Z"
   },
@@ -2749,7 +2992,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 16.6,
+   "age_heures": 17.7,
    "score": 4.0,
    "publie_iso": "2026-12-07T19:12:22Z"
   },
@@ -2771,7 +3014,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 16.8,
+   "age_heures": 17.9,
    "score": 4.0,
    "publie_iso": "2026-12-07T19:02:09Z"
   },
@@ -2792,30 +3035,30 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 17.0,
+   "age_heures": 18.1,
    "score": 4.0,
    "publie_iso": "2026-12-07T18:46:17Z"
   },
   {
-   "titre": "Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts",
-   "resume": "Trump Says the Housing Market Is ‘Dead’ Because of the Fed as He Calls for Rate Cuts Realtor.com",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmt4Nl8wcENoSnhjX3dNT3BjUW5ZQWg4RkY0c3VqdXBhX3BxcGVfdUhhMlI4OVZTWjBETlF2MEp0MC1rbmRGRVZ0VEYyR19TR05qeGVSc2NZaF9mUndzeC1EQ1BwclNwTkxMR1hBd04xN0V1a080T0xyNnYtMEQyVXoyS3BudXM3MFdZVUdRNENPQVRZWE1USlFyYw?oc=5",
-   "source": "Realtor.com",
+   "titre": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+   "resume": "Bond investors brace for Fed hike, but some wonder if it's warranted Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb1BsWjczajBuazdKdXJUNmlYYk9hOVhVdnFJMmpWWE95WXR6akpieWoyNmh2d0tBQjcyaFVuSHRHQ2NDamEwOFJMVlNJZENNT3lKWnJSX0pScTRPQ2paVEFaaFF4TWI3TGZvZFFmNHRUTlRpVU5ycG1iMG5ISGlhSFIxdGZoNXh5RE5sQkotSkJKMGM2dGc5ZlI1dTNucERkSEt4NFF3?oc=5",
+   "source": "Reuters",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796666269.0,
+   "publie": 1796667829.0,
    "sources": [
-    "Realtor.com"
+    "Reuters"
    ],
-   "id": "6ea649d4e5fb",
+   "id": "855ad0d95985",
    "cryptos": [],
    "categories": [
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 17.8,
+   "age_heures": 18.5,
    "score": 4.0,
-   "publie_iso": "2026-12-07T17:57:49Z"
+   "publie_iso": "2026-12-07T18:23:49Z"
   },
   {
    "titre": "Americans' inflation and employment outlooks improve",
@@ -2824,7 +3067,7 @@
    "source": "Axios",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796664315.0,
+   "publie": 1796664235.0,
    "sources": [
     "Axios"
    ],
@@ -2834,9 +3077,9 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 18.4,
+   "age_heures": 19.5,
    "score": 4.0,
-   "publie_iso": "2026-12-07T17:25:15Z"
+   "publie_iso": "2026-12-07T17:23:55Z"
   },
   {
    "titre": "CRCL Stock Jumps After ICE Seeks CFTC Approval To Accept USDC For Crypto Futures Collateral",
@@ -2856,7 +3099,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 18.8,
+   "age_heures": 19.9,
    "score": 4.0,
    "publie_iso": "2026-12-07T16:58:54Z"
   },
@@ -2877,7 +3120,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 18.9,
+   "age_heures": 20.0,
    "score": 4.0,
    "publie_iso": "2026-12-07T16:53:00Z"
   },
@@ -2902,30 +3145,9 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 19.0,
+   "age_heures": 20.1,
    "score": 4.0,
    "publie_iso": "2026-12-07T16:46:02Z"
-  },
-  {
-   "titre": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
-   "resume": "Gold forecast: Fed decision and CPI could expose limits to dollar strength FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmFGd1ZYNVd4WG9pWHpobEYzT01jNUpkb081Z0RJTmhkb2EwSnB1cVNGaFJZVG9taXdMRXY0Uzl2cWdhb2pTZ2Q5aHBHZDV5R3RreW9OTjJVcGtabUhsWjlZdXl2ZE05azVnVjd3RVNGU2hyeDlOQlJURDdoMTh0SGxfMkxsY2Fmb1p1THN2MXVPVS1qMm9VcnBqa0hlQ0FCejhqNHBmcHNwT3M5dGJ2Q3lvcTF6YTFDaTJIWdIByAFBVV95cUxOc2lBV2g0S2N4LUg2bndsSjdVRFB4ejBVRFRLNjBqY2loNm41ZDFqMGF1TkZqQTZxTWVxWWRWSGM2N0xqOGc0ZGFNcGl2aXFGZ05mS0xSZzNQNlE4ampkSy1qaTRfVklHSnV0allXUVROdVdEcnBTNk5DSnVlZGYyMFJuazFRajBmWHZnZGhRUndOZUxCUE93U2FpNVpNMmNSTEp0TllsekU1RDFmNWhGQ3Y0OTJpUkx5T0s0NFdkNzBsaHFtWDR6dw?oc=5",
-   "source": "FOREX.com",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796661903.0,
-   "sources": [
-    "FOREX.com"
-   ],
-   "id": "3138a1781c9f",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 19.1,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T16:45:03Z"
   },
   {
    "titre": "Payrolls Stumble as Markets Brace for the Fed",
@@ -2944,31 +3166,9 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 19.1,
+   "age_heures": 20.2,
    "score": 4.0,
    "publie_iso": "2026-12-07T16:40:04Z"
-  },
-  {
-   "titre": "ICE Seeks CFTC Clearance to Let Brokers Post USDC as Futures Margin",
-   "resume": "ICE Seeks CFTC Clearance to Let Brokers Post USDC as Futures Margin BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kc1VIMWtwbDdIeHd3eHFhcGJ0NEx2MkJrWnNPN1Y1NUFkRUtfbVpjeWM5ZzFlMXA5eXZTTG5ram1kOVNZeDkxT1BtQzBtQXF2SWFoazFkSHVYMEFzY1J2c083cFRGV1AtTGtVdWhJdWJIU2xJUVE?oc=5",
-   "source": "BigGo Finance",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796661300.0,
-   "sources": [
-    "BigGo Finance"
-   ],
-   "id": "40fef8478514",
-   "cryptos": [],
-   "categories": [
-    "regulation",
-    "stablecoin"
-   ],
-   "couverture": 1,
-   "age_heures": 19.2,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T16:35:00Z"
   },
   {
    "titre": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
@@ -2987,7 +3187,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 19.4,
+   "age_heures": 20.5,
    "score": 4.0,
    "publie_iso": "2026-12-07T16:22:28Z"
   },
@@ -3008,9 +3208,31 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 20.0,
+   "age_heures": 21.1,
    "score": 4.0,
    "publie_iso": "2026-12-07T15:51:00Z"
+  },
+  {
+   "titre": "ICE Futures US asks CFTC to let brokers accept USDC as collateral",
+   "resume": "ICE Futures US asks CFTC to let brokers accept USDC as collateral Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fT0dTZmRrUWRaU0xpZUo2MWc2SERnSC1MdGdZbWhKQ05Ld0dwS2E4MkN1bm9QR1FPTmh1VVFWcnB5WmN1NkN0a2lNVG9ZNk8wZVVCcm8wTkJPZGV2XzVKOHlsM3VUc3pMN3RTNlp5ZHU?oc=5",
+   "source": "Crypto Briefing",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1796655292.0,
+   "sources": [
+    "Crypto Briefing"
+   ],
+   "id": "897d08bd929a",
+   "cryptos": [],
+   "categories": [
+    "regulation",
+    "stablecoin"
+   ],
+   "couverture": 1,
+   "age_heures": 22.0,
+   "score": 4.0,
+   "publie_iso": "2026-12-07T14:54:52Z"
   },
   {
    "titre": "Fed on the Hot Seat With Likely Interest Rate Hike | National News | U.S. News",
@@ -3029,7 +3251,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 21.7,
+   "age_heures": 22.8,
    "score": 4.0,
    "publie_iso": "2026-12-07T14:09:00Z"
   },
@@ -3053,7 +3275,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 21.9,
+   "age_heures": 23.1,
    "score": 4.0,
    "publie_iso": "2026-12-07T13:51:41Z"
   },
@@ -3074,299 +3296,71 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 22.0,
+   "age_heures": 23.1,
    "score": 4.0,
    "publie_iso": "2026-12-07T13:51:07Z"
   },
   {
-   "titre": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-   "resume": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
-   "source": "Reuters",
-   "flux": "Google News macro",
+   "titre": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
+   "resume": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy. Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEtCTTItbUhWTzI1bmlBd09yTUg4U2NxU0F2OEo4eDNSS3l5UlRzdFZNUmVjMGhDQ2F3ak4wTy1RV1NMVmpXWkRHUko1Ykw0bkRTS2xMOE9IdDhyaF9ybWljeVVFVGNtbHhzN1FKTGdVdHJOZzJVelRVTUlXVWFjclNnaW9LMERHb2ZDbTJQSEQ2XzZ1d21weERR?oc=5",
+   "source": "Nasdaq",
+   "flux": "Google News crypto",
    "type_source": "agregateur",
-   "publie": 1796646389.0,
+   "publie": 1796727900.0,
    "sources": [
-    "Reuters"
+    "Nasdaq",
+    "The Motley Fool"
    ],
-   "id": "9f04f40c71e6",
+   "id": "9c37dbb32539",
    "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 23.4,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T12:26:29Z"
+   "categories": [],
+   "couverture": 2,
+   "age_heures": 1.8,
+   "score": 3.0,
+   "publie_iso": "2026-12-08T11:05:00Z"
   },
   {
-   "titre": "The Fed is set to raise rates this week. Its next move is less clear.",
-   "resume": "The Fed is set to raise rates this week. Its next move is less clear. Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQnR6ZE9LOVAxN1FpWThBSURWdm14Nnh3eVVIV1Q3dENqcHR1Um11RFZDbDZQQS1fa0oxRGIzbUNwUzhNZVIyd3N6VElrUmlmT0ROVnphR0dHLTRraFFlZHNIcFRhWWJaN3FId3pCMmo0ajY1cUE2V2lTNnpiUC1jRjZsallZbVBSd0NudlRZUnY0QUZVZ2Vfc0VqM1duNWx0X2ZzOWdnMi1EVnRCTS1RcWMtbmFrWllLR0hic2ZhOWVlUQ?oc=5",
+   "titre": "Gold Prices Mixed Ahead of Federal Reserve Rate Decision as Investors Assess Monetary Policy Outlook",
+   "resume": "Gold Prices Mixed Ahead of Federal Reserve Rate Decision as Investors Assess Monetary Policy Outlook Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEMxYkRiOExPelhRS1dEemVoQjZ5OXRkTDJSWm0zaUZ2YnU1dDNQU1FYUUkzTGJQelhWaHpCdG1iNF80MjE5RzNxcjNKUTQ4MjhmdWRzLV94RVFxMmpkbkZ5bzB0SVVoZWpPTmlNaE1iV3RkS2ktM1ZLWlpGa1IzejdtcXV0dEJCTDN6ZEpHbmdDLUFHQ3Vzajh5Z0NYVGNmRTNJ?oc=5",
    "source": "Yahoo Finance",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796644800.0,
+   "publie": 1796725109.0,
    "sources": [
     "Yahoo Finance"
    ],
-   "id": "d123a779ad18",
+   "id": "9482f71856a8",
    "cryptos": [],
    "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 23.8,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T12:00:00Z"
-  },
-  {
-   "titre": "Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike",
-   "resume": "Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjM1a0VXbC14YWlFc2xuVHFSb1BXNTRETm4yZ1Z6bkMxRmtRVGJGZk1mUnIwRXVZV2NuenVHcWFiUnBjVUJKOFI4dkhsR2NBWTcwWHlWUHZkVTZWUEN1OXREYXpIRVFZTWJBQWZna29NRE4zVmRhUF9kcmJBYXkxRS10TEZ2bUxTM3VTdnJYT3Z0QQ?oc=5",
-   "source": "Fortune",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796644740.0,
-   "sources": [
-    "Fortune"
-   ],
-   "id": "88d0eeebe620",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 23.8,
-   "score": 4.0,
-   "publie_iso": "2026-12-07T11:59:00Z"
-  },
-  {
-   "titre": "United Bitcoin Fund (UBF) Has a Solana Launch and a Separate Base Listing",
-   "resume": "United Bitcoin Fund (UBF) Has a Solana Launch and a Separate Base Listing Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdU1MdFpRcDJPMU4zRWRfVnlaUzloTDdENVAtei1WSk1fek9vcUFZV1c2WENYY1pfQzA1UHZjZlM2Mk9NUlM2OFMzOFRXaWw0NnhCdnR1T09mNXZVRU1YUF8tQmxKbk1ubEoxTFM1Ym05bEZOOXRod1lKTF82LVRpLVZfTDRmOHl5LWRTMnlsREhHN2owV1VPdy1QMFo0TDVGbkRVajRTX2VGOU1LaEdybURzWXZRMVk?oc=5",
-   "source": "Bitcoin Foundation",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796721030.0,
-   "sources": [
-    "Bitcoin Foundation"
-   ],
-   "id": "40fab70b87ec",
-   "cryptos": [
-    "BTC",
-    "SOL"
-   ],
-   "categories": [
-    "listing"
+    "tresorerie"
    ],
    "couverture": 1,
    "age_heures": 2.6,
    "score": 3.0,
-   "publie_iso": "2026-12-08T09:10:30Z"
+   "publie_iso": "2026-12-08T10:18:29Z"
   },
   {
-   "titre": "Gold is consolidating near $3,770 as the market awaits the dot plot ahead of the Federal Reserve's decision.",
-   "resume": "Gold is consolidating near $3,770 as the market awaits the dot plot ahead of the Federal Reserve's decision. Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSlR1M2FhQlFya1RhLXVoUVNCcjRYOVhIeE1NVXVxczlPbUtwTG9oQkc1bnp1b0psWnFuRzJhWm1HSkFHd29teXlYX1lWdHRIc1JuWDRzdjlPclJvSlFTTzVaS0RPOXBHenJ0c2pYX205TlB3NURNaXJEV3prai00Z3NybVhPcVJlOFRQT3IyeGhka3Z4NGN4LTJTWmFGdmRIX2c?oc=5",
-   "source": "Moomoo",
+   "titre": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
+   "resume": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLU1RYjZ1N0tHNzVTVVhrWlFULTQ3UG1WM1luRlZ0X0V1YUEwTFZLUVlaQkNZa1QxbDd3RXpFVmpQeC1XN0RDREgxektiQmhrOG00M1BwLW5yS1U5MmhELUdyQ1FmbFpPRnBoSF9EcElqUFdZY2R4TWRUOTF5b2RkR3FUMVJjczVsYk1tOEtJSkY4S3JJVndDVUZQblA?oc=5",
+   "source": "Yahoo Finance",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1796720852.0,
+   "publie": 1796724706.0,
    "sources": [
-    "Moomoo"
+    "Yahoo Finance"
    ],
-   "id": "9e47bce0f792",
-   "cryptos": [
-    "DOT"
-   ],
+   "id": "c7666afa951f",
+   "cryptos": [],
    "categories": [
     "tresorerie"
    ],
    "couverture": 1,
    "age_heures": 2.7,
    "score": 3.0,
-   "publie_iso": "2026-12-08T09:07:32Z"
-  },
-  {
-   "titre": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024",
-   "resume": "MicroStrategy Buys Bitcoin at Its Lowest Price Since 2024 BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4za1dGeXVsWWQ1eHkwY2pOOFVFcHJ5elRsMUVncmNHdUlqYTVrRVBDYnJnYUlrVzNzQUI0RndWY0VoRUw1TUFKc3BGdUI3dkE4NVRDZmJFZDR3ZjkzSFpfWUdLMHpDWFZlTDFfc1dqOXVlWFdseDJZZw?oc=5",
-   "source": "BeInCrypto",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796718305.0,
-   "sources": [
-    "BeInCrypto"
-   ],
-   "id": "509f68886fb9",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 3.4,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T08:25:05Z"
-  },
-  {
-   "titre": "Strategy’s new money is going to STRC buybacks, not bitcoin",
-   "resume": "Strategy’s new money is going to STRC buybacks, not bitcoin Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0daSXJZb0FPMVZXTUtRZ1NsaFczcEN5dXFoUEYyYXJveUhhckI3emwtNFM2SDJ5ZXRhaWZ3ZURobnU5cExuWUQ2ZlVMSjJzMlFBUVZlZW0xeFNMYlFydW5IVmdDb3p3RkRzQ2J5M2VzVVNjNzZ4ckpFX1ZSblR4NjBWLWNUT1RYZVJTeEZUN3c1UTdzX1pVckNzUF8ydm9t?oc=5",
-   "source": "Yahoo Finance",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796717727.0,
-   "sources": [
-    "Yahoo Finance"
-   ],
-   "id": "2cc295ff12e9",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 3.6,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T08:15:27Z"
-  },
-  {
-   "titre": "As the Federal Reserve's decision coincides with NVIDIA's rush to file its 10-Q, is the market bracing for a \"Super Wednesday\"?",
-   "resume": "As the Federal Reserve's decision coincides with NVIDIA's rush to file its 10-Q, is the market bracing for a \"Super Wednesday\"? Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUU4cVRBOXBHNG9ETm9OQWtNV3RydjhLRXN3ckMtS0NNUkVhbFlhYVp3ck5zblBCajJlWkhpYVhyc3VzQmtiVHFsN3l0b2o1cVRHQjl1QXFzR3h0Ny1SMGtfbGZOYlpfTFM2QlF0VHY1Nmk4Z1JvU1ZTVnRSRHE3T1Z6UHRoY3lwSlFmYmtWU19LaWY1SVRYYllOSmhLcUxlMXpv?oc=5",
-   "source": "Moomoo",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1796713296.0,
-   "sources": [
-    "Moomoo"
-   ],
-   "id": "d77a17b45bd5",
-   "cryptos": [],
-   "categories": [
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 4.8,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T07:01:36Z"
-  },
-  {
-   "titre": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
-   "resume": "Mainnet nodes running beta builds would split off at the old fork block. Salvador lets anyone trigger the return of native POL from five blocked addresses.",
-   "lien": "https://thedefiant.io/news/blockchains/polygon-moves-salvador-mainnet-fork-target-to-dec-14",
-   "source": "The Defiant",
-   "flux": "The Defiant",
-   "type_source": "media",
-   "publie": 1796709767.0,
-   "sources": [
-    "The Defiant"
-   ],
-   "id": "61d7fc258579",
-   "cryptos": [],
-   "categories": [
-    "listing"
-   ],
-   "couverture": 1,
-   "age_heures": 5.8,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T06:02:47Z"
-  },
-  {
-   "titre": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans",
-   "resume": "Bitcoin crash prompted four firms to sell or hand over 1,100 BTC to repay loans CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVBZRFRrVkdhVFRZZGtEQzl6Yk1Ga190Z0VYd3FKV18zNGhSaXVYTkxsS0tBaHhId2wzNzYxWlBsZnNqdUJGR0NodzRjVWJ6ZTdUZjZYZnN6cURNdXM4Z0FlcGh2N21Pa2h6aVc0OHhRWUYwaUxkeHE4a2ZqZDkxUUdnb3J3UE93bHBZQVNrWGMteWxqMDd5U1NFRW5GbXk1U1RtczIyYUNPTjhwX21Iei1Hc2Etc0U3YXVzdnl2bHA?oc=5",
-   "source": "CoinDesk",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1796708173.0,
-   "sources": [
-    "CoinDesk"
-   ],
-   "id": "31d9f2b0efe9",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "flux_marche"
-   ],
-   "couverture": 1,
-   "age_heures": 6.2,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T05:36:13Z"
-  },
-  {
-   "titre": "XRP’s rebound toward $0.80 masks a weakness in spot market demand",
-   "resume": "Buyer-initiated volume stayed below its usual share on Binance’s XRP/USDT pair, while buyers led on Gate in FMchart’s later reading. Read the full story on CryptoSlate Understand the crypto stories that matter and what to watch next. Get The Catalyst in your inbox",
-   "lien": "https://cryptoslate.com/xrps-rebound-toward-0-80-masks-a-weakness-in-spot-market-demand/",
-   "source": "CryptoSlate",
-   "flux": "CryptoSlate",
-   "type_source": "media",
-   "publie": 1796688627.0,
-   "sources": [
-    "CryptoSlate"
-   ],
-   "id": "c31829494739",
-   "cryptos": [
-    "XRP"
-   ],
-   "categories": [
-    "stablecoin"
-   ],
-   "couverture": 1,
-   "age_heures": 11.6,
-   "score": 3.0,
-   "publie_iso": "2026-12-08T00:10:27Z"
-  },
-  {
-   "titre": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP’s?",
-   "resume": "Fidelity Filed for a HYPE Fund. How Might Its Demand Compare With XRP’s? 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQazZVS2JMV0xZY3g4LXV1Tl9iOS1xU0hubl9JZUhiUFJWUlJUaVA5RTBjUkcwQXFZQjFTaDMzakgzdHh3Z3VaMUV6ZkZQVlhrZFFHbk5LMDJxSVFxbWJNb0RvTnlsa2JHTkRXeFpSV2VURy01Wi1vRktGM0hHdmhjaGdtM0FCaTdnMzRFVkdQdG1TZ0xQYTE4MElHNmNPZ0NMT0tVYS1IWmR5WEFNaTI4RndqcWpJZV9EWmdVZ3NQZnItX1l4YW4w?oc=5",
-   "source": "24/7 Wall St.",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796682660.0,
-   "sources": [
-    "24/7 Wall St."
-   ],
-   "id": "df51f5506347",
-   "cryptos": [
-    "XRP"
-   ],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 13.3,
-   "score": 3.0,
-   "publie_iso": "2026-12-07T22:31:00Z"
-  },
-  {
-   "titre": "Top investors sell Bitcoin as ETFs face $4.7B outflows",
-   "resume": "Top investors sell Bitcoin as ETFs face $4.7B outflows Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vMThVWFBOOVlyRmgtN2VBTkFMalNyeVkzUnVGb3ZzRE9EZXV3SnRDQ2h5S3E2NUlYay1YMl8zcFZVdHF6M3FqQXUwZ1Bsamc2ZjY3SHN4NjUyX0t5ZFRzQzVWQURSZ0tJX2JicWNTZ0hYUW05SkE?oc=5",
-   "source": "Crypto Briefing",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1796682569.0,
-   "sources": [
-    "Crypto Briefing"
-   ],
-   "id": "2fab9ad5d132",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 13.3,
-   "score": 3.0,
-   "publie_iso": "2026-12-07T22:29:29Z"
+   "publie_iso": "2026-12-08T10:11:46Z"
   }
  ]
 }
