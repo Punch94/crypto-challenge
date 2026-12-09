@@ -2,14 +2,14 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-dessus-48800-0912",
+      "id": "BTC-info-dessus-50200-0912b",
       "symbole": "BTC",
       "condition": "au-dessus",
-      "niveau": 48800,
+      "niveau": 50200,
       "type": "info",
-      "message": "BTC sort de son range par le haut (48 800 $) : rien à acheter sans conseil, l'IA réévalue au prochain passage.",
+      "message": "BTC passe 50 200 $ (moyenne 50 périodes 4h) : rien à acheter sans conseil, l'IA réévalue au prochain passage.",
       "active": true,
-      "cree_ts": 1796799125,
+      "cree_ts": 1796816890,
       "expire_utc": "2026-12-10T07:00:00Z"
     },
     {
