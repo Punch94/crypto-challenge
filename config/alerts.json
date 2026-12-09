@@ -2,17 +2,6 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-dessus-50200-0912b",
-      "symbole": "BTC",
-      "condition": "au-dessus",
-      "niveau": 50200,
-      "type": "info",
-      "message": "BTC passe 50 200 $ (moyenne 50 périodes 4h) : rien à acheter sans conseil, l'IA réévalue au prochain passage.",
-      "active": true,
-      "cree_ts": 1796816890,
-      "expire_utc": "2026-12-10T07:00:00Z"
-    },
-    {
       "id": "BTC-info-sous-45500-0912",
       "symbole": "BTC",
       "condition": "sous",
@@ -21,6 +10,28 @@
       "message": "BTC repasse sous 45 500 $ : le range casse par le bas, rien à faire, l'IA réévalue.",
       "active": true,
       "cree_ts": 1796799125,
+      "expire_utc": "2026-12-10T07:00:00Z"
+    },
+    {
+      "id": "BTC-info-sous-48100-0912",
+      "symbole": "BTC",
+      "condition": "sous",
+      "niveau": 48100,
+      "type": "info",
+      "message": "BTC retombe sous 48 100 $ : la sortie au-dessus de 50 000 $ a échoué, rien à faire, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1796838699,
+      "expire_utc": "2026-12-10T07:00:00Z"
+    },
+    {
+      "id": "BTC-info-dessus-55100-0912",
+      "symbole": "BTC",
+      "condition": "au-dessus",
+      "niveau": 55100,
+      "type": "info",
+      "message": "BTC passe 55 100 $ (moyenne 20 jours) : rien à acheter sans conseil, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1796838699,
       "expire_utc": "2026-12-10T07:00:00Z"
     }
   ]
