@@ -2,26 +2,26 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-sous-46900-1012",
+      "id": "BTC-info-sous-45900-1112",
       "symbole": "BTC",
       "condition": "sous",
-      "niveau": 46900,
+      "niveau": 45900,
       "type": "info",
-      "message": "BTC passe sous 46 900 $ : le plus bas du jour (47 458 $) casse, probablement après le CPI. Rien à faire, l'IA réévalue.",
+      "message": "BTC passe sous 45 900 $ : le pivot 4 h de 46 180 $ casse. Rien à faire, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1796903684,
-      "expire_utc": "2026-12-11T07:00:00Z"
+      "cree_ts": 1796972207,
+      "expire_utc": "2026-12-12T07:00:00Z"
     },
     {
-      "id": "BTC-info-dessus-51100-1012",
+      "id": "BTC-info-dessus-48850-1112",
       "symbole": "BTC",
       "condition": "au-dessus",
-      "niveau": 51100,
+      "niveau": 48850,
       "type": "info",
-      "message": "BTC passe 51 100 $ (plus haut d'avant la Fed) : rien à acheter sans conseil, l'IA réévalue.",
+      "message": "BTC repasse 48 850 $ (plus haut 24 h) : rien à acheter sans conseil, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1796885764,
-      "expire_utc": "2026-12-11T07:00:00Z"
+      "cree_ts": 1796972207,
+      "expire_utc": "2026-12-12T07:00:00Z"
     }
   ]
 }
