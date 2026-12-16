@@ -2,26 +2,26 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-sous-43550-1512",
+      "id": "BTC-info-sous-43550-1612",
       "symbole": "BTC",
       "condition": "sous",
       "niveau": 43550,
       "type": "info",
       "message": "BTC casse le plus bas du 15/12 (43 637 $) : rien à faire, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1797371807,
-      "expire_utc": "2026-12-16T07:00:00Z"
+      "cree_ts": 1797404166,
+      "expire_utc": "2026-12-17T07:00:00Z"
     },
     {
-      "id": "BTC-info-dessus-46150-1512",
+      "id": "BTC-info-dessus-46150-1612",
       "symbole": "BTC",
       "condition": "au-dessus",
       "niveau": 46150,
       "type": "info",
       "message": "BTC repasse au-dessus de 46 150 $ : rien à acheter sans conseil, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1797371807,
-      "expire_utc": "2026-12-16T07:00:00Z"
+      "cree_ts": 1797404166,
+      "expire_utc": "2026-12-17T07:00:00Z"
     }
   ]
 }
