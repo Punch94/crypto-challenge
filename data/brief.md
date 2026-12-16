@@ -1,138 +1,137 @@
-# Brief marché — 15/12 22:56 (heure de Bruxelles)
+# Brief marché — 16/12 04:30 (heure de Bruxelles)
 
-Généré le 2026-12-15T21:56:58Z UTC. Prix : Kraken (USD), Coinbase en secours. Le prix de l'app du challenge peut légèrement différer.
+Généré le 2026-12-16T03:30:41Z UTC. Prix : Kraken (USD), Coinbase en secours. Le prix de l'app du challenge peut légèrement différer.
 
 ⚠️ Sources en erreur (1) : news CoinDesk: RuntimeError: https://www.coindesk.com/arc/outboundfeeds/rss/ -> NoneType: None
 
 ## Sentiment
-- Fear & Greed : **5** (Extreme Fear), il y a 7 j : 7, il y a 30 j : 10, série 7 j : [5, 5, 5, 7, 7, 6, 5]
-- Dominance BTC : 53.6 % · ETH : 10.1 % · capitalisation totale 24 h : -4.66 %
+- Fear & Greed : **6** (Extreme Fear), il y a 7 j : 5, il y a 30 j : 12, série 7 j : [5, 5, 7, 7, 6, 5, 6]
+- Dominance BTC : 53.3 % · ETH : 10.1 % · capitalisation totale 24 h : -3.19 %
 
 ## Agenda macro (impact élevé/moyen, 14 jours max)
-- 15/12 14:30 · USD · Core PPI m/m · impact élevé · prévision 0.2% · précédent 0.3% (passé)
-- 15/12 14:30 · USD · PPI m/m · impact élevé · prévision -0.1% · précédent 0.3% (passé)
-- 16/12 14:30 · USD · Core Retail Sales m/m · impact élevé · prévision -0.1% · précédent 0.6% (dans 15.6 h)
-- 16/12 14:30 · USD · Retail Sales m/m · impact élevé · prévision 0.0% · précédent 0.2% (dans 15.6 h)
-- 17/12 14:15 · EUR · Main Refinancing Rate · impact élevé · prévision 2.90% · précédent 2.65% (dans 39.3 h)
-- 17/12 14:15 · EUR · Monetary Policy Statement · impact élevé (dans 39.3 h)
-- 17/12 14:30 · USD · Philly Fed Manufacturing Index · impact moyen · prévision 12.3 · précédent 6.3 (dans 39.6 h)
-- 17/12 14:45 · EUR · ECB Press Conference · impact élevé (dans 39.8 h)
-- 18/12 04:30 · JPY · BOJ Policy Rate · impact élevé · prévision <1.50% · précédent <1.25% (dans 53.6 h)
-- 18/12 04:30 · JPY · Monetary Policy Statement · impact élevé (dans 53.6 h)
-- 18/12 07:30 · JPY · BOJ Press Conference · impact élevé (dans 56.6 h)
-- 18/12 16:00 · USD · Revised UoM Consumer Sentiment · impact moyen · prévision 55.8 · précédent 55.7 (dans 65.1 h)
-- 18/12 16:00 · USD · Revised UoM Inflation Expectations · impact moyen · précédent 3.5% (dans 65.1 h)
+- 16/12 14:30 · USD · Core Retail Sales m/m · impact élevé · prévision -0.1% · précédent 0.6% (dans 10.0 h)
+- 16/12 14:30 · USD · Retail Sales m/m · impact élevé · prévision 0.0% · précédent 0.2% (dans 10.0 h)
+- 17/12 14:15 · EUR · Main Refinancing Rate · impact élevé · prévision 2.90% · précédent 2.65% (dans 33.7 h)
+- 17/12 14:15 · EUR · Monetary Policy Statement · impact élevé (dans 33.7 h)
+- 17/12 14:30 · USD · Philly Fed Manufacturing Index · impact moyen · prévision 12.3 · précédent 6.3 (dans 34.0 h)
+- 17/12 14:45 · EUR · ECB Press Conference · impact élevé (dans 34.2 h)
+- 18/12 04:30 · JPY · BOJ Policy Rate · impact élevé · prévision <1.50% · précédent <1.25% (dans 48.0 h)
+- 18/12 04:30 · JPY · Monetary Policy Statement · impact élevé (dans 48.0 h)
+- 18/12 07:30 · JPY · BOJ Press Conference · impact élevé (dans 51.0 h)
+- 18/12 16:00 · USD · Revised UoM Consumer Sentiment · impact moyen · prévision 55.8 · précédent 55.7 (dans 59.5 h)
+- 18/12 16:00 · USD · Revised UoM Inflation Expectations · impact moyen · précédent 3.5% (dans 59.5 h)
 
 ## Cryptos (tri par volume 24 h)
 
 | Crypto | Prix $ | 1h | 24h | 7j | 30j | Vol 24h M$ | Vol/moy30j | Tend. 4h | Tend. 1j | RSI 4h | RSI 1j | ATR 4h | Spread |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BTC | 45 200 | -0.4 % | -2.5 % | -4.7 % | -30.8 % | 397.9 | 1.07 | baissière | baissière | 39 | 29 | 2.19 % | 0.000 % |
-| ETH | 1 400 | -0.2 % | -1.7 % | -2.3 % | -23.7 % | 61.9 | 0.76923 | baissière | baissière | 41 | 33 | 2.19 % | 0.001 % |
-| XRP | 0.75368 | -0.1 % | -0.7 % | -4.7 % | -22.6 % | 27.7 | 0.72659 | baissière | baissière | 42 | 31 | 1.85 % | 0.001 % |
-| SOL | 55.5600 | -0.4 % | -1.8 % | -7.2 % | -23.7 % | 25.8 | 0.78525 | baissière | baissière | 40 | 30 | 2.14 % | 0.018 % |
-| LTC | 39.9000 | -0.7 % | -0.9 % | +13.3 % | -12.4 % | 7.6 | 1.68 | haussière | neutre | 57 | 48 | 2.57 % | 0.025 % |
-| TAO | 145.2906 | -0.3 % | -0.6 % | -3.4 % | -25.6 % | 4.8 | 1.01 | baissière | baissière | 45 | 31 | 3.01 % | 0.031 % |
-| SUI | 0.5383 | -0.6 % | -3.9 % | -9.2 % | -27.1 % | 4.6 | 0.75881 | baissière | baissière | 33 | 28 | 2.31 % | 0.037 % |
-| LINK | 7.0453 | -0.3 % | +0.5 % | -3.7 % | -24.2 % | 4.2 | 0.90053 | baissière | baissière | 46 | 32 | 2.24 % | 0.031 % |
-| BNB | 436.1500 | -0.3 % | -0.9 % | -2.6 % | -26.9 % | 3.9 | 2.44 | baissière | baissière | 44 | 29 | 1.69 % | 0.025 % |
-| XLM | 0.1185 | -0.6 % | -1.1 % | -3.0 % | -16.4 % | 2.7 | 0.73317 | baissière | baissière | 40 | 42 | 1.82 % | 0.038 % |
-| AAVE | 86.4800 | -0.8 % | -1.1 % | -3.4 % | -21.3 % | 2.6 | 1.47 | baissière | baissière | 42 | 40 | 2.45 % | 0.012 % |
-| ADA | 0.12123 | -0.1 % | +1.7 % | -5.7 % | -22.0 % | 2.4 | 0.55249 | baissière | baissière | 44 | 33 | 1.98 % | 0.063 % |
-| ARB | 0.0969 | -0.9 % | -1.8 % | -7.5 % | -28.1 % | 1.7 | 1.66 | baissière | baissière | 43 | 33 | 2.99 % | 0.206 % |
-| AVAX | 5.5730 | -0.0 % | -0.8 % | -2.2 % | -23.7 % | 1.6 | 0.78551 | baissière | baissière | 43 | 34 | 2.01 % | 0.054 % |
-| INJ | 4.7400 | -0.5 % | +1.8 % | -6.9 % | -32.2 % | 1.2 | 0.5764 | baissière | baissière | 42 | 34 | 2.67 % | 0.042 % |
-| HBAR | 0.04549 | -0.2 % | -0.9 % | -5.7 % | -23.4 % | 1.2 | 0.79548 | baissière | baissière | 37 | 36 | 1.88 % | 0.022 % |
-| DOT | 0.5399 | -0.2 % | +0.6 % | +1.9 % | -26.7 % | 0.99563 | 1.48 | baissière | baissière | 46 | 33 | 2.53 % | 0.019 % |
-| BCH | 181.3400 | -0.1 % | -0.5 % | -3.3 % | -13.9 % | 0.8508 | 0.79453 | baissière | baissière | 44 | 39 | 1.76 % | 0.017 % |
-| OP | 0.05982 | -0.6 % | -1.2 % | -7.6 % | -26.8 % | 0.41102 | 1.50 | baissière | baissière | 43 | 32 | 2.65 % | 0.084 % |
-| APT | 0.3239 | -0.5 % | +0.0 % | -9.6 % | -29.0 % | 0.19226 | 0.88732 | baissière | baissière | 41 | 32 | 2.24 % | 0.123 % |
-| LDO | 0.1836 | -0.5 % | -0.1 % | -4.5 % | -34.4 % | 0.076465 | 0.76028 | baissière | baissière | 44 | 29 | 1.91 % | 0.163 % |
+| BTC | 44 607 | -0.4 % | -1.2 % | -5.9 % | -31.2 % | 375.0 | 1.00 | baissière | baissière | 38 | 29 | 2.34 % | 0.000 % |
+| ETH | 1 396 | -0.0 % | +1.2 % | -1.8 % | -23.3 % | 53.7 | 0.67569 | baissière | baissière | 42 | 33 | 2.28 % | 0.001 % |
+| XRP | 0.74336 | -0.2 % | +0.2 % | -5.5 % | -22.1 % | 22.2 | 0.59269 | baissière | baissière | 38 | 29 | 1.97 % | 0.001 % |
+| SOL | 55.6400 | +0.1 % | +0.8 % | -6.6 % | -22.2 % | 21.9 | 0.67635 | baissière | baissière | 42 | 31 | 2.22 % | 0.018 % |
+| LTC | 42.2700 | +0.5 % | +7.0 % | +22.1 % | -5.0 % | 7.7 | 1.65 | haussière | neutre | 69 | 55 | 2.69 % | 0.024 % |
+| TAO | 150.4226 | +1.8 % | +5.4 % | +1.6 % | -21.6 % | 5.0 | 1.04 | neutre | baissière | 55 | 36 | 3.08 % | 0.059 % |
+| SUI | 0.5352 | -0.1 % | -1.1 % | -8.3 % | -25.5 % | 3.9 | 0.65582 | baissière | baissière | 35 | 29 | 2.43 % | 0.037 % |
+| BNB | 432.8400 | -0.3 % | -0.0 % | -2.5 % | -26.7 % | 3.5 | 2.10 | baissière | baissière | 42 | 29 | 1.77 % | 0.025 % |
+| LINK | 7.0400 | +0.2 % | +2.6 % | -1.9 % | -22.9 % | 3.5 | 0.74923 | baissière | baissière | 47 | 32 | 2.39 % | 0.025 % |
+| XLM | 0.11724 | -0.3 % | -0.9 % | -3.8 % | -14.9 % | 3.0 | 0.82005 | baissière | baissière | 38 | 41 | 1.93 % | 0.018 % |
+| AAVE | 86.7400 | +0.6 % | +2.1 % | -1.2 % | -20.0 % | 2.1 | 1.19 | baissière | baissière | 45 | 41 | 2.47 % | 0.012 % |
+| ADA | 0.12165 | +0.5 % | +3.4 % | -3.9 % | -20.3 % | 2.1 | 0.49459 | neutre | baissière | 48 | 34 | 2.09 % | 0.061 % |
+| ARB | 0.0997 | +0.6 % | +1.9 % | -2.2 % | -24.0 % | 1.6 | 1.59 | neutre | baissière | 51 | 37 | 3.07 % | 0.201 % |
+| AVAX | 5.5690 | -0.1 % | +1.0 % | -1.1 % | -21.7 % | 1.5 | 0.76253 | baissière | baissière | 45 | 35 | 2.13 % | 0.054 % |
+| HBAR | 0.04583 | -0.1 % | +0.5 % | -3.7 % | -20.1 % | 1.2 | 0.84696 | baissière | baissière | 43 | 38 | 2.00 % | 0.022 % |
+| INJ | 4.7930 | +0.4 % | +1.8 % | -5.2 % | -30.5 % | 1.0 | 0.53018 | baissière | baissière | 47 | 36 | 2.81 % | 0.042 % |
+| DOT | 0.5485 | -0.1 % | +1.7 % | +6.2 % | -25.0 % | 0.896 | 1.32 | neutre | baissière | 53 | 36 | 2.67 % | 0.018 % |
+| BCH | 180.5100 | -0.1 % | -0.1 % | -1.8 % | -13.3 % | 0.74488 | 0.68984 | baissière | baissière | 44 | 39 | 1.87 % | 0.055 % |
+| OP | 0.06315 | +1.3 % | +6.2 % | +1.2 % | -20.3 % | 0.37114 | 1.34 | neutre | baissière | 59 | 39 | 2.73 % | 0.111 % |
+| APT | 0.3303 | +0.3 % | +3.1 % | -6.4 % | -26.8 % | 0.12168 | 0.56589 | neutre | baissière | 48 | 34 | 2.29 % | 0.121 % |
+| LDO | 0.1851 | +0.0 % | +2.1 % | -2.9 % | -32.9 % | 0.039124 | 0.39508 | baissière | baissière | 47 | 30 | 1.86 % | 0.108 % |
 
 ## Détail des majeures
 
-**BTC** — 45 200 $ · 24 h : 43 637–46 420 · 90 j : 40 703–87 447
-- 1h : tendance baissière, EMA20 45 308, EMA50 45 934, EMA200 47 584, RSI 46, MACD hist 110.001, ATR 513.41 (1.14 %), vol. relatif 0.97079 · pivots hauts [45812.1, 46121.8, 47300.6, 48232.3] · bas [44600.0, 43636.7, 45038.0, 47108.6]
-- 4h : tendance baissière, EMA20 46 272, EMA50 47 508, EMA200 56 059, RSI 39, MACD hist -176.580, ATR 991.97 (2.19 %), vol. relatif 0.78636 · pivots hauts [48700.0, 48259.4, 51077.8, 48143.7] · bas [43636.7, 45623.8, 46180.0, 40702.6]
-- 1j : tendance baissière, EMA20 51 232, EMA50 60 055, EMA200 70 410, RSI 29, MACD hist 242.632, ATR 3 230 (7.15 %), vol. relatif 0.91278 · pivots hauts [51077.8, 61457.4, 62139.1, 64520.3] · bas [40702.6, 57210.7, 55100.0, 61970.3]
+**BTC** — 44 607 $ · 24 h : 43 637–46 122 · 90 j : 40 703–87 447
+- 1h : tendance baissière, EMA20 44 986, EMA50 45 648, EMA200 47 410, RSI 42, MACD hist 3.195, ATR 512.20 (1.15 %), vol. relatif 0.15181 · pivots hauts [45812.1, 46121.8, 47300.6, 48232.3] · bas [44077.0, 44600.0, 43636.7, 45038.0]
+- 4h : tendance baissière, EMA20 46 030, EMA50 47 358, EMA200 55 936, RSI 38, MACD hist -211.511, ATR 1 046 (2.34 %), vol. relatif 0.6735 · pivots hauts [46121.8, 48700.0, 48259.4, 51077.8] · bas [43636.7, 45623.8, 46180.0, 40702.6]
+- 1j : tendance baissière, EMA20 50 518, EMA50 59 413, EMA200 70 143, RSI 29, MACD hist 213.195, ATR 3 058 (6.86 %), vol. relatif 0.072197 · pivots hauts [51077.8, 61457.4, 62139.1, 64520.3] · bas [40702.6, 57210.7, 55100.0, 61970.3]
 
-**ETH** — 1 400 $ · 24 h : 1 353–1 425 · 90 j : 1 240–2 807
-- 1h : tendance neutre, EMA20 1 396, EMA50 1 415, EMA200 1 455, RSI 50, MACD hist 5.217, ATR 15.28 (1.09 %), vol. relatif 0.57178 · pivots hauts [1421.46, 1410.89, 1393.18, 1473.54] · bas [1370.02, 1352.7, 1364.91, 1456.25]
-- 4h : tendance baissière, EMA20 1 426, EMA50 1 453, EMA200 1 653, RSI 41, MACD hist -5.940, ATR 30.66 (2.19 %), vol. relatif 0.51526 · pivots hauts [1489.37, 1496.21, 1478.71, 1541.45] · bas [1352.7, 1451.19, 1411.0, 1401.45]
-- 1j : tendance baissière, EMA20 1 526, EMA50 1 766, EMA200 2 104, RSI 33, MACD hist 11.666, ATR 99.80 (7.13 %), vol. relatif 0.61114 · pivots hauts [1541.45, 1724.84, 1752.33, 1843.93] · bas [1240.01, 1602.4, 1606.83, 1536.0]
+**ETH** — 1 396 $ · 24 h : 1 353–1 421 · 90 j : 1 240–2 807
+- 1h : tendance neutre, EMA20 1 394, EMA50 1 410, EMA200 1 451, RSI 50, MACD hist 2.335, ATR 15.35 (1.10 %), vol. relatif 0.071647 · pivots hauts [1421.46, 1410.89, 1393.18, 1473.54] · bas [1374.35, 1370.02, 1352.7, 1364.91]
+- 4h : tendance baissière, EMA20 1 421, EMA50 1 450, EMA200 1 650, RSI 42, MACD hist -5.360, ATR 31.82 (2.28 %), vol. relatif 0.84218 · pivots hauts [1489.37, 1496.21, 1478.71, 1541.45] · bas [1352.7, 1451.19, 1411.0, 1401.45]
+- 1j : tendance baissière, EMA20 1 512, EMA50 1 751, EMA200 2 097, RSI 33, MACD hist 11.009, ATR 94.58 (6.77 %), vol. relatif 0.074334 · pivots hauts [1541.45, 1724.84, 1752.33, 1843.93] · bas [1240.01, 1602.4, 1606.83, 1536.0]
 
-**SOL** — 55.56 $ · 24 h : 54.60–56.63 · 90 j : 52.99–124.91
-- 1h : tendance baissière, EMA20 55.77, EMA50 56.30, EMA200 58.52, RSI 46, MACD hist 0.082356, ATR 0.61804 (1.11 %), vol. relatif 1.17 · pivots hauts [56.49, 56.63, 58.14, 58.25] · bas [54.74, 54.62, 54.6, 56.92]
-- 4h : tendance baissière, EMA20 56.65, EMA50 58.43, EMA200 68.32, RSI 40, MACD hist -0.064597, ATR 1.19 (2.14 %), vol. relatif 0.50107 · pivots hauts [58.25, 58.65, 58.32, 66.0] · bas [54.6, 56.82, 55.92, 58.55]
-- 1j : tendance baissière, EMA20 62.55, EMA50 73.45, EMA200 88.44, RSI 30, MACD hist 0.076605, ATR 4.32 (7.79 %), vol. relatif 0.61331 · pivots hauts [66.0, 74.17, 73.83, 78.48] · bas [52.99, 69.05, 65.76, 64.79]
+**SOL** — 55.64 $ · 24 h : 54.62–56.63 · 90 j : 52.99–124.91
+- 1h : tendance neutre, EMA20 55.56, EMA50 56.09, EMA200 58.33, RSI 49, MACD hist 0.041307, ATR 0.60553 (1.09 %), vol. relatif 0.051643 · pivots hauts [56.49, 56.63, 58.14, 58.25] · bas [54.68, 54.74, 54.62, 54.6]
+- 4h : tendance baissière, EMA20 56.49, EMA50 58.29, EMA200 68.18, RSI 42, MACD hist -0.064271, ATR 1.24 (2.22 %), vol. relatif 0.72237 · pivots hauts [56.63, 58.25, 58.65, 58.32] · bas [54.6, 56.82, 55.92, 58.55]
+- 1j : tendance baissière, EMA20 61.83, EMA50 72.73, EMA200 88.10, RSI 31, MACD hist 0.12903, ATR 4.09 (7.36 %), vol. relatif 0.069618 · pivots hauts [66.0, 74.17, 73.83, 78.48] · bas [52.99, 69.05, 65.76, 64.79]
 
-**XRP** — 0.75368 $ · 24 h : 0.73222–0.76426 · 90 j : 0.65–1.66
-- 1h : tendance neutre, EMA20 0.75031, EMA50 0.75869, EMA200 0.78312, RSI 52, MACD hist 0.0022209, ATR 0.0069948 (0.93 %), vol. relatif 0.22182 · pivots hauts [0.76, 0.76, 0.75, 0.78] · bas [0.74, 0.73, 0.74, 0.77]
-- 4h : tendance baissière, EMA20 0.76364, EMA50 0.78189, EMA200 0.89922, RSI 42, MACD hist -0.0018503, ATR 0.013979 (1.85 %), vol. relatif 0.24885 · pivots hauts [0.79, 0.8, 0.79, 0.83] · bas [0.73, 0.78, 0.77, 0.76]
-- 1j : tendance baissière, EMA20 0.82854, EMA50 0.96328, EMA200 1.21, RSI 31, MACD hist 0.0039862, ATR 0.050141 (6.65 %), vol. relatif 0.62694 · pivots hauts [0.83, 0.96, 0.99, 1.03] · bas [0.65, 0.91, 0.89, 0.86]
+**XRP** — 0.74336 $ · 24 h : 0.73222–0.76426 · 90 j : 0.65–1.66
+- 1h : tendance baissière, EMA20 0.747, EMA50 0.75534, EMA200 0.78078, RSI 44, MACD hist 0.00020246, ATR 0.0067833 (0.91 %), vol. relatif 0.046528 · pivots hauts [0.76, 0.76, 0.75, 0.78] · bas [0.73, 0.74, 0.73, 0.74]
+- 4h : tendance baissière, EMA20 0.76057, EMA50 0.77988, EMA200 0.89755, RSI 38, MACD hist -0.0022029, ATR 0.014626 (1.97 %), vol. relatif 0.84333 · pivots hauts [0.76, 0.79, 0.8, 0.79] · bas [0.73, 0.78, 0.77, 0.76]
+- 1j : tendance baissière, EMA20 0.81929, EMA50 0.95416, EMA200 1.21, RSI 29, MACD hist 0.0035344, ATR 0.047437 (6.38 %), vol. relatif 0.071137 · pivots hauts [0.83, 0.96, 0.99, 1.03] · bas [0.65, 0.91, 0.89, 0.86]
 
 ## Dérivés (Kraken Futures, perpétuels)
 
 | Crypto | Funding %/h (est.) | Open interest | OI 24h |
 |---|---|---|---|
-| BTC | +0.0003 % | 3 009 | +2.9 % |
-| ETH | +0.0026 % | 27 649 | +5.4 % |
-| SOL | +0.0018 % | 283 992 | -20.8 % |
-| XRP | +0.0002 % | 10 572 106 | +8.6 % |
-| BNB | +0.0035 % | 3 637 | +9.2 % |
-| LINK | +0.0021 % | 358 264 | +0.7 % |
-| AVAX | +0.0013 % | 343 606 | -4.0 % |
-| ADA | +0.0001 % | 29 036 908 | +4.4 % |
-| DOT | -0.0022 % | 3 791 809 | +2.3 % |
-| BCH | +0.0012 % | 3 724 | -1.1 % |
-| AAVE | +0.0030 % | 20 603 | -0.9 % |
-| LTC | -0.0017 % | 89 942 | -2.7 % |
-| INJ | +0.0005 % | 147 874 | +17.2 % |
-| ARB | +0.0017 % | 9 271 176 | -1.2 % |
-| OP | -0.0007 % | 4 939 421 | +7.1 % |
-| TAO | -0.0019 % | 16 191 | +7.5 % |
-| HBAR | -0.0008 % | 16 717 638 | +2.2 % |
-| XLM | +0.0014 % | 11 363 307 | +9.4 % |
-| APT | +0.0079 % | 866 406 | +7.0 % |
-| SUI | -0.0006 % | 4 594 251 | -1.8 % |
-| LDO | +0.0044 % | 3 763 807 | +1.6 % |
+| BTC | -0.0014 % | 3 027 | +3.5 % |
+| ETH | +0.0016 % | 30 225 | +15.2 % |
+| SOL | +0.0021 % | 346 524 | -3.4 % |
+| XRP | -0.0006 % | 10 630 795 | +9.2 % |
+| BNB | -0.0008 % | 3 620 | +8.7 % |
+| LINK | -0.0006 % | 346 847 | -2.5 % |
+| AVAX | -0.0002 % | 346 976 | -3.0 % |
+| ADA | -0.0018 % | 28 956 973 | +4.1 % |
+| DOT | -0.0002 % | 3 811 402 | +2.9 % |
+| BCH | -0.0011 % | 3 731 | -0.9 % |
+| AAVE | -0.0007 % | 20 675 | -0.5 % |
+| LTC | -0.0003 % | 94 952 | +2.7 % |
+| INJ | -0.0030 % | 144 302 | +14.4 % |
+| ARB | +0.0010 % | 9 258 759 | -1.4 % |
+| OP | -0.0017 % | 4 982 599 | +8.0 % |
+| TAO | -0.0055 % | 15 874 | +5.4 % |
+| HBAR | -0.0030 % | 16 548 462 | +1.2 % |
+| XLM | -0.0023 % | 11 480 312 | +10.6 % |
+| APT | +0.0040 % | 1 151 396 | +42.2 % |
+| SUI | -0.0036 % | 4 793 665 | +2.5 % |
+| LDO | -0.0007 % | 3 789 076 | +2.3 % |
 Funding positif = les acheteurs à levier paient (excès d'optimisme possible) ; négatif = l'inverse. Variation d'OI calculée à partir de l'historique du collecteur.
 
 ## Alertes
 - Actives : 2 · déclenchées à ce passage : 0
+  - 📰 Info urgente : Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation (Bloomberg, The Edge Malaysia)
 
 ## Actualités (72 h, triées par impact probable)
 Score = poids de la catégorie × couverture (nb de médias) × fraîcheur × source officielle.
 
-- [35.0] il y a 0.6 h · securite · BTC · **Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik** (Bitcoin News, unchainedcrypto.com, Crypto Briefing, Decrypt +2) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUdrV3BORlhVR1h0UHlURlI1dUw3MnJ0dGx6b3FiMGw1aDNhbVR4SmlJV2hFT2d5dTVuLTY2dkw4NDV5bVdaZlp4Vl9qakRSWnk0ZDJjbmJSXy00S09OcEc4SWRvc0xibS11SjdXbDVSaURoVFJZcmk5b1dsQnJDbmRIZkIydTAyWXpOSkd2dEg0U3RaMVVvR2FaWmVjbUFlcWljYmx3Sl9ZUQ?oc=5
-- [20.0] il y a 0.2 h · regulation, etf · — · **WisdomTree secures SEC relief for tokenized ETF shares** (Cointelegraph, Crypto News, Cryptonews.net, The Defiant) https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
-- [13.5] il y a 2.9 h · regulation · — · **CFTC and SEC hold exam summit with FINRA and NFA, agree to coordinate examinations** (Crypto Briefing, SEC) https://news.google.com/rss/articles/CBMidEFVX3lxTFB1LVdVWDBqYnV4YnBXdllZMUQ5blFjb3lLc0VIQjZGODBldW1xNEQ2U2tMejFxZnd6UWloSU9YQUloWXdEUWdYY20zTFpDYTc2dVdzNnRGNExHNW5lNHhMWDBhc3Q5cXNMQjNXSEhuSDdJcEk4?oc=5
-- [12.0] il y a 0.7 h · macro · BTC · **Why Is Bitcoin Falling Again? This Time the Dollar May Be the Problem** (Yahoo Finance, 24/7 Wall St.) https://news.google.com/rss/articles/CBMimwFBVV95cUxOanFJLXQ4bzFQcEZyUnVGam5SQ0YwQ2NtaUQ2YU55dGpOTmtMbjNwUkUyVlU2LXBaaVBQZlBuNjhPQWduSXlHd21NdGFUYnA5djlfbU4tNXI2dnNreWJQTGNSZlB5UGJNNDJybTQtZGhkY2VjWThrSUl2RVBYX3lqSnJYbEEydTUycVlZb2hMVk96VElvY05fY2p4Yw?oc=5
-- [10.0] il y a 0.9 h · securite, tresorerie · BTC · **StoneX’s Mark Palmer: MSTR $435 BUY Rating Intact — Sees “Significant Rebound” in 2027** (Bitcoin Magazine) https://bitcoinmagazine.com/videos/stonexs-mark-palmer-mstr-435-buy-rating-intact-sees-significant-rebound-in-2027
-- [10.0] il y a 1.2 h · securite, listing · — · **Zcash Is Preparing to Go Quantum-Resistant: Here's How** (Decrypt) https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet
-- [9.0] il y a 3.7 h · regulation, tresorerie · BTC · **Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying** (Decrypt, Yahoo Finance) https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying
-- [9.0] il y a 4.7 h · macro · BTC · **Bitcoin Is Now Down 64% From Its Peak: What Happens Next?** (Decrypt, Yahoo Finance) https://decrypt.co/385159/bitcoin-price-down-64-percent-from-peak-what-happens-next
-- [8.0] il y a 0.0 h · regulation, macro · — · **DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar** (The Block) https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701
-- [8.0] il y a 0.2 h · macro · BTC · **Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar** (The Motley Fool) https://news.google.com/rss/articles/CBMikAJBVV95cUxQNzFzRnJEZVVvcl84bFFNTEpPSjBzNTRrdmZ1dU84YkRWV0hhUUZqcWtMQ0dDVDZzbS15OC1QNEJYY0p4Mk9EUk1qMEhSb1d6OFp6RFBVczNULWhuRXowZDVrX1lyZHJzaklGSlZUY216TXI3LVhQM2JRdngzU1Brem5SbFFzVjVjNlpLMm5BeFE3RUVOR0VZOEhOZ3ktMU82UjNuY1RNVXNJdTZvRGNDSWV2QWxIV0ozZEtTcHZjSlBMdEh4SmtBVVgxbEVXTkNKUWlRNHdCS0RTYlRfU1hya21Tb2piRFVPVWxXX0lYeXppc0J3SGpoNHYwbkxfV1N3cmQ3V09RNU1KTW1qVlNONw?oc=5
-- [8.0] il y a 0.6 h · regulation · — · **U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action** (CoinDesk) https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmVJR1JQTDRBOWVBRDMwQXpwMzYzVS1tMVEyQUZ5QTVxYzMwUnUxSjRuUnp4MU13bThRZVc4NUxQZEY1a3ktSUdvelhUN0hoVWl3T19FclVPQTBnTzVPanB0WjRwcEs5bWkwbWFfaUxUMmdYQXBVVDM1ZWpjc3BYay1MWHNqSGFCOWYtelJ0dGFSeXVGWlFwX0dTTkN6bHNtWEV6WWVmNkt3RHdOa2Jxb2pLR0JScVBqMm9Wa1Bsbw?oc=5
-- [8.0] il y a 0.9 h · regulation · SOL · **Solana Policy Institute urges CFTC to exempt non-custodial wallets from registration** (Crypto Briefing) https://news.google.com/rss/articles/CBMifkFVX3lxTFBDUzVGVzFNY2s1bkZFbC1GU0FZbXdkeVAxN3dGTUU4eXA2ZU81SW9mQXV1OXpydk1xWG9CSW1wOVFiWHp0RU55Y1Z2OVA2dXpHQ095RzIwZE42cDFUXzk3RVoyTEpvaGZ5WE5UZWFTVFVDUE1DcVZfZ3Q1SVJyUQ?oc=5
-- [8.0] il y a 0.9 h · macro · — · **Fed's Williams says 'some further' policy tightening likely in 2027** (Reuters) https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5
-- [8.0] il y a 1.0 h · macro · BTC · **New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029** (Bitcoin Magazine) https://bitcoinmagazine.com/news/new-york-feds-williams-sees-tightening
-- [8.0] il y a 1.9 h · macro · BTC · **History is on Bitcoin's side if the U.S. dollar slips** (Yahoo Finance) https://news.google.com/rss/articles/CBMimwFBVV95cUxNejZDUW9CTHFmeHd4bVg4MW1va2NoTi04dXRLRkJnMUZnZTNOQVdfZ3YtTTQtNnFFanFxM2hBbDZrTGVlTmNrUVMzNTV4aWtfeDhfaVdDMXp6c2huV25XREpzLWZOc0oyU1BQc3otVkY4V3BPOW9mN0F5T3AwRGdia0JOZzhTeElRVjFiSnpCM0NuY0pXV2hIT0I5dw?oc=5
-- [7.5] il y a 2.1 h · securite · — · **CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft** (CryptoPotato) https://news.google.com/rss/articles/CBMirAFBVV95cUxPbzVFc3c1UnAxSEp3S1RYV0JFM3M2TzFNMUplOUVqQ2hxLUc2TFEyVDd6dndMQlNyaVRkeU9NZGNWbmZxZkRYMUp1TlZOa3laS0xsM3p5Zy1ZVGNFbzcxdmU3MWRRWGlfdGJ2bzRLN1BFMXI1Y29OOVEzeVJKY1RhRng4bU1fSC1uQ1NXVXI5ZTRGOVlMcHJIRkl3THY5TFhPYjdKV2hRckowWVdB?oc=5
-- [7.5] il y a 2.3 h · faillite · — · **Gould Says USD1 Had Enough Reserves During Depeg** (The Defiant) https://thedefiant.io/converge/regulation/gould-says-usd1-had-enough-reserves-during-depeg
-- [7.5] il y a 2.9 h · securite · SOL · **Solana DeFi exploits drain $427K as two protocols race to recover funds** (Crypto News) https://news.google.com/rss/articles/CBMickFVX3lxTE8wVUJoY2pDalZmbzRqRlJ3REdhNU1NUEFJdUdkV190TVdkSlNHeUNnbTF5M055U29SSl9TQ0d6ekdfX0c4UW1yclRvcG9SR2dEQkxpTm5KWktzR05GZUJiV21RNkdGUkNCcmJyNDVDeUdrQQ?oc=5
-- [7.5] il y a 3.2 h · securite · — · **OpenAI says its reasoning model drove a live heap exploit against NGINX** (Crypto Briefing) https://news.google.com/rss/articles/CBMieEFVX3lxTE43azZ1elM3ZmJsREc4anVKNUphbmlYMjNyVXl2SXptWEUwRDc2Q3lyVkJLUVpKZHJFeHJlN3hwd3IyQ29PdkVZSVF4Y3NQdDd2dHc4R3JaVXBucHh2dWstYXc1X3NKU0sweGpYMDE0NzR0Vm83Y05DVQ?oc=5
-- [7.5] il y a 4.3 h · securite, listing · BTC · **Nakamoto and UTXO Report Explains Bitcoin’s Proposed Quantum Upgrade Built on SHRINCS** (Bitcoin Magazine) https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins
-- [7.5] il y a 4.4 h · securite · BTC · **Coinbase Sets Quantum-Resistant Target for Bitcoin Custody** (FinTech Magazine) https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFJvcUNUWHVQT2xXYkFyQUFRZUZXT2JZcnV1aUZqQjR2SUFHSXlpV0RJSGp1VXZLSThjdDZwazl5U1BjbVNwSF9Ya2htUlBvd19kckc2ZHR3UmtPMS1XMHRGak1oRDZvSkR4UWZoODVrbnZIOVJvTHdBd3lxeHd3NzR5SlBtY2taeTlfeTNNTEttVE03MW4tT1NEYVBjWTVCTDdpZQ?oc=5
-- [7.5] il y a 5.3 h · securite, listing · — · **Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’** (The Block) https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628
-- [7.5] il y a 5.4 h · securite · ETH · **Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH** (Crypto News) https://news.google.com/rss/articles/CBMie0FVX3lxTE85TlZ6ZHBlclBFS3dkU1VzTW54cDJRMkxIYlZCVElpTEgycmN0WEVDaGtxRi1RbG1pM2otYjBwNWlDRTFvaXJzMlZpbE1WQmRIZXRLVHlNTXdQbURObDFSMlNCWkgyRWU3N1o1bGVRRjk5SlRtZV9vTGtfSQ?oc=5
-- [7.5] il y a 5.5 h · securite · — · **Chainflip Sets Payout Order for Vault Hack Recovery** (The Defiant) https://thedefiant.io/news/hacks/chainflip-sets-payout-order-for-vault-hack-recovery
-- [7.5] il y a 5.8 h · securite · ETH · **Kreatorhood NFT Drain Traced to Years-Old Approvals** (The Defiant) https://thedefiant.io/news/hacks/kreatorhood-nft-drain-traced-to-years-old-approvals
-- [7.5] il y a 7.9 h · securite · ETH · **RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds** (The Quantum Insider, The Block) https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQXVHbU1KTjBpbUtzOEk3ZU8ydkZ5QkhiSmI4TTZHQ0I1QnFhd0dnRGkyeUk4dk5LUnotWm5yYnQ3blhfMmJNN3lndTk1X2xLYXBwZGhEMEN6TEkzNVJYa2l4bndOVzNPNnFWSktDdEx0OW5yR2xrVUhKWk9IN2VGVjE1dXlGMnpTNjJCR1pXclYtUVdETThid3d6bE5kOUk1V0dOZ3huQXBzUVVyMTZrQ181ZlhtOUFMX1pmUUFaMEN3OWhyWF8xOExjLW1VdHlBZmlFdnhB?oc=5
-- [7.5] il y a 13.9 h · securite · — · **Crypto hack losses reach a record of nearly $9 billion in 2026, with North Korea behind 83%** (PrimeXBT, Crypto News) https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2V6VWd4QVZ5SzJvUFJmcDlSUEZOcVpQR09LU2U0cnBCdHUwLWJ2VDRLeFFDNmVlSFp6RW9COFM4Nk5pbUtwaDczOGNGOGplQTJMX01HZHpZcVRIcjRPUmFIdTdVa0ZoVTBOdkJLQlhqUjQzb01Pb21ucUdLTXFqc1Zfa1lzVnhlYmZNTURlR3B2a2dFYzliNWI3UEtLYWJnSXNKZEVrbm5CYkk?oc=5
-- [6.75] il y a 4.6 h · etf · BTC · **Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed** (Cryptonews.net, CryptoSlate) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfUS0zcVZEUlZuMV9SM01DUWdUZU4tMlBaVUs1Q0VITXR0WDhUTm1TLVdUWnUxSGU3azU1a1dlTUFhTGRDN19BeUc0bHhMUFBLUFVpcVBzWTY?oc=5
-- [6.0] il y a -17.1 h · stablecoin · — · **Mosta Takes Stablecoin Business Cards to 160 Countries With Reap** (The Defiant) https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap
-- [6.0] il y a 0.5 h · listing · BTC, ETH · **Ethereum’s Glamsterdam Upgrade Goes Live on Final Testnet** (Bitcoin Foundation, The Defiant) https://news.google.com/rss/articles/CBMiugFBVV95cUxQY29xV1hxLUh2cFJFQmw4em1ueTdsWXFRckNYR0ZuMzNqcXliTWtMQjV0Wjh4MUdQZTlJR1g1OWFqRjVvWTdBRkxiQ3hMZzNxSzlGNHg2d3dzaEpudGVsb3J2V1JhTk5iRy03MHhhYmtPU2o1ZGlmZzY0VHhqa0xVLUk0dzg1VzQ2OFdPX0VWUXZnZXMzS0E1UU1VVTJ2RVd1NHpuQXJQbU5hR3dhQWl5a0IycVI3amtQZ3c?oc=5
+- [35.0] il y a 1.3 h · securite · BTC · **Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik** (Bitcoin News, unchainedcrypto.com, Crypto Briefing, Decrypt +2) https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUdrV3BORlhVR1h0UHlURlI1dUw3MnJ0dGx6b3FiMGw1aDNhbVR4SmlJV2hFT2d5dTVuLTY2dkw4NDV5bVdaZlp4Vl9qakRSWnk0ZDJjbmJSXy00S09OcEc4SWRvc0xibS11SjdXbDVSaURoVFJZcmk5b1dsQnJDbmRIZkIydTAyWXpOSkd2dEg0U3RaMVVvR2FaWmVjbUFlcWljYmx3Sl9ZUQ?oc=5
+- [12.0] il y a 0.8 h · macro · — · **Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation** (Bloomberg, The Edge Malaysia) https://news.google.com/rss/articles/CBMitgFBVV95cUxQLWFYWERTdVhNaUJNMk5HWkE0VjRhRjhPVjdheE5SdEJqQUtJcE5iWFJpMF9BWFpxYWhCZ0E0YXp6RllaUGZMMDhuQS1UZDJ3c0tnMlpuUnB4MXM4ekJKMURjRV81SUxHNVFJZWo4X3g0Y2tLN1NONllxR3RfeTNjRlhBSlpkZVdjN1I1bHlkWEVIVEVEY1RvRE9xSEFkd0llTjhlVkJ3a3VqTzdVT0FMT25ubmdUQQ?oc=5
+- [12.0] il y a 1.4 h · macro · BTC, ETH, XRP · **Bitcoin, Ethereum, XRP, Dogecoin Slip as Wholesale Inflation Runs Hot: Analyst Says BTC Correction 'Could** (Benzinga, TradingView) https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV0U5Qzh2ZUM5LVNYcXAwZXZDMXdLbVpVSUVwQk1BQVFjcTNnckJDYTFNRGpIbGVXRWxJX1hoZHNid3NDdmVzbEJ3OTM4T3B4UUtBTzlHV0hBNDc4Z3Qwb0RzSTJJLVZmZ3c2S19BazAweVNTWU9QeENkT1dzelF3cHJBTE85ZHVDSE1CY1R2a1EtYzNieDc0RVp5Q0tHd1dlRTk4eUNaUlB1VTg?oc=5
+- [10.0] il y a 0.1 h · securite · BTC · **Bitcoin supply exposed to AI and quantum threats falls by 880,000 BTC — CryptoQuant** (FXStreet) https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZHZ0STJ1Z0FVZFBwQjZnZlhkbTY1bEU0dm5nRGZmaThUMjNYSkxQRFhwOWM0My1FdkhmWUdoRXF5TjZFZkNxQzRWUUl4cm54SmM2X01FbkgzZm91dGxvMUloV2wxQ2pNY0FyTWVKaDFwZXNZRXo5Y3VPRy1yak9mT1MzaTZXLUNDS3VSUDhfT3pwclR6NXlqQXdleEZYUzR4OFlaNHU5VDRXSmoyVVdvZkRWNDd4VG1janc5WGZUbVVSbkdOWkRKcG5RR2djYXhac1NNR2h2NDQ?oc=5
+- [10.0] il y a 1.6 h · securite · ETH · **Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says** (Cointelegraph) https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+- [9.0] il y a 2.8 h · regulation, etf · — · **SEC staff grants relief for WisdomTree tokenised ETF** (grafa.com, The Defiant) https://news.google.com/rss/articles/CBMiigFBVV95cUxPMHlmS01PRGpOemJoVDhmUjhrSXRpeHRmM3dDMXRRdkZDNTZ1bmJ3WU9iMzl5VXJrM3I1Y3hMZE11VjRhaXZ6eGliay1RV2RJSTY5UWdaQmU3R2RZQTFmbm5GaGpFMWM2dUpaYXVhUzNjLWFBX3Fkc0pZdjd1dzBnSUl1NWhNd0w4Mmc?oc=5
+- [9.0] il y a 5.5 h · macro · BTC · **Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar** (Nasdaq, The Motley Fool) https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLThaaHhDUDZaLVIwX1BlWmdwNDdwMUJmZVJGSmk1Umx5SzBEQVhKNk83OUtDYzZENVBVNG13ckl3SE4wYnJ6ZERNZW9fS2FBNEk3cFlrMHBrU0VqWVZRUTlvV0tHeFh2UUhabDIxZkkzQTdNOFhsZXF2NzRLbXVUOEFpbDlqZW9BTXA0bjhUS29iUllSUkRaNXVqQU0xeXZjeU5pN002WXE0WGhHdlF5TzJZSHl6ZWVJYkN3?oc=5
+- [9.0] il y a 5.7 h · regulation, etf · — · **WisdomTree secures SEC relief for tokenized ETF shares** (Cointelegraph, Crypto News) https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+- [8.0] il y a 0.5 h · macro · — · **[Opening Market] KOSPI Sinks Below 4,900 on U.S. Inflation Shock** (Businesskorea) https://news.google.com/rss/articles/CBMidEFVX3lxTE00VFktM01yZHNCZEpfVVVadEx4N2Z5eHBjaVJuSmtSemFtVGN3VUp5TlVScWNUSEVnMjhTQkVpTzZUb2Zta0hXckR3MG5DcXo0T21zc2M4djM5REw3WWs3TXN6alZIM1YzX2J4MlVWa2ZzNTlh?oc=5
+- [8.0] il y a 1.0 h · macro · — · **Fed Is Regaining Credibility As An ‘Inflation Fighter,’ Says Charlie Bilello – But Critics Flag Overcorrection Concerns** (TradingView) https://news.google.com/rss/articles/CBMihgJBVV95cUxPejJTY0NBTXpVam8yXzQydHV3VnZDZVZtRnhQd000OEhXTDVzb085SEhVU0xrQVRNalYzWTNQcmRFT1hjV0x4cEs2R2NhamM4ZnRVY0NvSXlnVGRYY2hhOVpRdUZQMzN5M2dtZVRJbWVvMWNOQmNfZm14OVFWRHl4NE0wWlNIa1VWNlBsaHo2ZXFDOFVRVVNIbVlxQk9RblY0eDZyNnZfc1JZeFc0aW83bGl1WktpcDBpZkR5RkRyLU11ZlZFUzJxTkpsYk0wdFNTdjd5blpkaE9FSGh0Z3RWS2dJTmxxOGZoaTlFUzBwUGc4cjI5VWVmbXhsYjZnQ2FHOC1jNW1B?oc=5
+- [8.0] il y a 1.0 h · macro · — · **United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets** (www.tmgm.com) https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdkg2bW53WHQ2OEpfa2pPZENLX3VuM1pLSmRNbHVERkxQRzBNNGFsQjJxZDJTU2c1RnFDN3BFc1ZEOUFQS3ZWZGFPZTZDVUtkelFPM2QyaE1WUnRyQzVmM0ZaM3FicmRTSGtKM3JuTDdRZW4taGdpbEZBWTk4bzYxYm91N29tcWJpZ1E2blR5NjB3cXMxdzBVTlVCSHZXaG9vdmQzYVUxc1VIay02TWtmNExoVTc5emhNTHlLR0JzdTd2NlA2N2xDTW9rOE1uZnkwU0hxTmUxcDFhWC1LOENLUTZ0c1pLZDlK?oc=5
+- [8.0] il y a 1.2 h · macro · — · **Dollar holds ground as traders brace for more rate rises** (The Economic Times) https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkdIa3Jxb28yMHZWX3o4VE1DNkQ3cFVFSGY4UXluejFQb1JiRXJxazFwbHFvQWYtQnNEdmgwczVWNHN5RUpQM0ZWV3JCNFRkczBOZzJieXZySmhRdXdkVU1UcGhSYTVsRHowRXg3Q0dZU3dzMWRfY282amJBblkxcnRCUVNxNEg0RWs2T2laZUNVMGg5aXlteDgtOHNxdDYtM1FUejJucTBxQ09aQkhkSGxWLTVGaHRZczhmeVhFTzI2Q2t6cFZVMFNuRnFaNWlm0gHWAUFVX3lxTFBtalR6SXdpbVo4RUgtVFJKX1VEeG5xTGUwM0hqb0RJYU1NVXlQYXNSN3FXV1hOX0tyN1JVdVVVOW5YVm14Ykx3V1hhZ0QzZUxMbW9NeUF6QkpiWVZkVDNMWFE1Nmc4VWNFY1pQRGNZbFNWdkR2SkJjSUNqaE5kbEV2UzJtcXJoUzJjV1p4cVNZQU9GT2hxU2IwUjZfT193dk1hRUszR0xwdW1VY05EZC1sc0NXMWxNOUJFRkpETUwxQm5RSnVXdXRub2RPM250U3lRanVORXc?oc=5
+- [8.0] il y a 1.6 h · regulation, etf · BTC · **SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter** (Bitcoin News) https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkNrdEFfUmJJd1RfWkE3MThMMzNFVnpzeDNzVlBodll0OHBYRzhzX24tc2Nickp2Y041LTMxeENhb2lvS0g4WHZvV2VWUFJKZldJN0xfNmthdkhRR1hSSF9iMTZxZkhkTTVGT0U4UzlIV1FYbEVRekJVUVgycGlZRThLdkEzY1EtU05yZ3JIOFFKb0NqTVVqSVl2MlVFV09hZUc4VE9SNm81eUxZVG9yeEZTUTZrZw?oc=5
+- [7.5] il y a 2.1 h · securite, flux_marche · BTC · **The quantum sell-off and what’s next for crypto liquid funds** (The Block) https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072
+- [7.5] il y a 2.8 h · securite, stablecoin · — · **Circle plans quantum-proof wallet registry with no guarantee of USDC recovery** (CryptoSlate) https://cryptoslate.com/circle-plans-quantum-proof-wallet-registry-with-no-guarantee-of-usdc-recovery/
+- [7.5] il y a 4.5 h · securite · — · **STON.fi Restarts Swaps in Suspended Pools After Exploit** (The Defiant) https://thedefiant.io/news/hacks/ston-fi-restarts-swaps-in-suspended-pools-after-exploit
+- [7.5] il y a 4.5 h · securite · BTC · **Yale Cryptographer Reveals New Method to Make Your Bitcoin Quantum-Safe** (Bitcoin Magazine) https://bitcoinmagazine.com/videos/yale-cryptographer-reveals-new-method-to-make-your-bitcoin-quantum-safe
+- [7.5] il y a 5.3 h · securite, listing · — · **Zcash schedules opt-in quantum-resistant payments for its next upgrade** (CryptoSlate) https://cryptoslate.com/zcash-activates-quantum-protection-but-roughly-12-million-zec-may-need-to-move/
+- [7.5] il y a 9.8 h · securite · — · **Crypto's Weakest Link in 2026 Was People. What Will Stop the Next Big Hack?** (Cryptonews.net, BeInCrypto) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vMzVINU55NWlmdEJBMEd2bHpRZXBKc3JsdXlINGtVR2ZKT3hnNWhVeG5iRzZWMUd4SEd5MDdxYVk3eTJRRWtWYTRFYmxaXy1adkRScEltVFF6UQ?oc=5
+- [7.5] il y a 19.5 h · securite · — · **Crypto hack losses reach a record of nearly $9 billion in 2026, with North Korea behind 83%** (PrimeXBT, Crypto News) https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2V6VWd4QVZ5SzJvUFJmcDlSUEZOcVpQR09LU2U0cnBCdHUwLWJ2VDRLeFFDNmVlSFp6RW9COFM4Nk5pbUtwaDczOGNGOGplQTJMX01HZHpZcVRIcjRPUmFIdTdVa0ZoVTBOdkJLQlhqUjQzb01Pb21ucUdLTXFqc1Zfa1lzVnhlYmZNTURlR3B2a2dFYzliNWI3UEtLYWJnSXNKZEVrbm5CYkk?oc=5
+- [6.0] il y a -11.5 h · stablecoin · — · **Mosta Takes Stablecoin Business Cards to 160 Countries With Reap** (The Defiant) https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap
+- [6.0] il y a -0.0 h · stablecoin · — · **Tether has frozen $7.2 billion in USDT but how much has reached victims?** (CryptoSlate) https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/
+- [6.0] il y a 0.3 h · flux_marche · BTC · **Opinion | Bitcoin’s plunge shows why the ‘digital Fort Knox’ was always absurd** (The Washington Post) https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlB6Vy02VzFrcmUzcHpTcFhaU2l3MVFCSENCUkVRblZCX0RGeURMOFZZcDFBeHh1T042bEluYXFhV0VDSlQxdjV3TjR5S25XVjFPU3lKMG9nXzdDWGVWYXZzVTktQkJ1al9Xb1hERGJJSTVSX0lDMUY2Wkk2cGlHbzZPQ1hyX1NPcHFMQlNkTTJhZGVXZUN5ZFNTZjFCMG1qdUlhcU9QWU56Z25CRmFOQ0RESlR2TmM5V2c?oc=5
+- [6.0] il y a 1.7 h · flux_marche · BTC · **Kraken warns liquidation alerts for its new Bitcoin loans may come too late** (CryptoSlate) https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/
+- [6.0] il y a 2.2 h · macro, flux_marche, tresorerie · — · **The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market?** (Yahoo Finance) https://news.google.com/rss/articles/CBMiogFBVV95cUxPXzlLTGx1a0xjOERmV19DV1FfY1NyZnFVSlljX3dsNzhRNFQ3M0xBSndJMWVERkc5c25oM2pvQzdlUFZmdXV5aVN5cF8tX0xSbHFMTVlkZ3JBcUJtMUpaX3RUTjhkV2l0QmVjcjB4TDI3QTBQbkUxTnVma1hzV09oZlQ2Q0VhLXZHYTd4OFp1TktEblNTbTR0YmY2aXJvM2ZiOEE?oc=5
+- [6.0] il y a 2.2 h · macro · — · **Stock Market Today: Gift Nifty, US Inflation To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 16** (NDTV Profit) https://news.google.com/rss/articles/CBMi9gFBVV95cUxPejgxT0JqOEUzbXp2VTJOa2RfTmxtR01TcHRaaVJzYkh6YzBPR1ZJT25UZjZkOU5tTVQtN3ZKcnBKd29fcjBhQkVSazlmeV9oNHd0VEVoX1BmZkZvbU1xVUM3aGM0aktaWkJSTnNiRF9kWmNyYVk4dEFIcGluSXE1czZGdUwtV0hDLVR5bTlycHBrTWlyMV94S2p5MGptOVN6aU9wbF9hR3VLODIzTXEwcFBRaTd0NGRHaF80TmdOZzI1R2xqQTVTTmtTRlo3RmRsa2tzdDYyV09KZHJIaXFYNTBEMEZtN0FYT01zUFh0VTlidm0tdGfSAf4BQVVfeXFMUDBGOWRoQld5amNmR2tpSGhtSV9Uenh5QjR4ZnRjTU5zNmFXaUdXTW8yVkZFdnhKTTFvWEhKanY0SURaSVZrdnBzQzlCT2RvM29HbWVxQ0VfZEdrTjcyMTNCeF9haDdQM2FWX1pyRVlwMU8yWjZxX1N5cXhHcWljNG5oWEtTRlBmWk9zNGg4dXV3N0tqclAyaHlxS1MzZUdDeXVZMjJ2YWtlelgzNDJiTURlZmRFdWlEQ1dWdmFMRjdHMWdTdUpvTlIwMG8wN0dLbUF1OE9SSDJyMkNZVUZDYUFQV2tvLTBoM1BDcDlpbkpLMGRsNm52WEpxejByTlE?oc=5
+- [6.0] il y a 2.7 h · macro · — · **Global Market Today: Asian stocks decline on Fed, AI trade concerns** (The Economic Times) https://news.google.com/rss/articles/CBMi2gFBVV95cUxPclFqT0lkUkVPVF9ObTJleHlydmV5ZG9KRktaM2lUZEVqOUpJeEt3YVdtbHBBV1JRTnQwcmtmbFI2SWEtVW9yRVpqQmxOU1VFM3diMndfMURvMnlldWhuc3dERWZDZEtyaUV5UDRhSEM0NFRhUlg5cGRfMlk3Zklac0g0QWM3TmFLalJoN2h2a3BXY0F0RHpXRjZrZEQzRnhCVUlkczdrNkVtSnRyY1o0TEYwTHhRYV9BN200ZFRxcUM2WERmNEhVbE5LOEsxOTdVU1ZDTVhqVUtnd9IB3wFBVV95cUxOczRkZnBuak9PMFNvOHY2R1VYc1BVcVNiOFFyRlNjYWZpa3ZvelJ5VTBwdXhTY1RvbXNzY09WZDhFS2s0SU1XZHZNSVphUnpVR2hLTTFsU2hBUEE2S0Q0ZXF2bGRJRjV1WERZVElMV1dfYlRpSm41b0Q1S0ZHUVpMTU1DeUNVVUFKM2lfcFl1RU41RS01dWQtUldHN0dBcnVlOEQ4Tkx2ZlRKZHlfSmhkQi1PZ2JqMjhCMmp2RnZISzJpQi0xYzRNMk9EVkZvZmQtandabFNCRlZkY2tnaVZJ?oc=5
+- [6.0] il y a 3.5 h · regulation · — · **CFTC's Selig Warns US Must Lead 24/7 Trading or Fall Behind** (CoinMarketCap) https://news.google.com/rss/articles/CBMijAFBVV95cUxOMUtrTDR5Q3VneDc3UmdPVDZGMmhoRWNiZDByN2F6S2Y4RUNCN2kteFB5ZFIteEtBc28tNE01cUhFWktkT2JLal9CUXFsWEJLRGF2V21RTldZWGRyZ1BMUF9tUXU4bHRfMDd1MldyUmdFaE9SVlllM3dSNENCYTZHUFFrOFgtZHUtcV9Ecw?oc=5
+- [6.0] il y a 5.0 h · regulation · BTC · **Here’s what happened in crypto today** (Cointelegraph) https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound
+- [6.0] il y a 5.3 h · macro, flux_marche · BTC · **Bitcoin Plunges Below $45,000 As Interest Rate Concerns Roil Tech Stocks** (Forbes) https://news.google.com/rss/articles/CBMixAFBVV95cUxPZFZMUFRfWVBfVl9wQWc0SXhnS1JSdFNtaDVYRGx2NFVsbGhOc3QxV1BsZXJ6Q2tTaXg2bjVjVFRicUotZzRFaDhsa3ZjLWs2aUJxYXJtckVPNGtESFR3Y091Q2JYb1RseTdVUElMdWhBV1ZQUzlDTFpuaGhDSDhUMjhudUp6c2JjMnB4TFBuek12b1hnb2htdkpGODhiTzl1dk0zZktLcXBGa0pkMTVyTXBlVHB4UkItQlI3TVJGN0M4ZENa?oc=5
 
 Détails complets : data/latest.json, data/news.json, data/candles/<CRYPTO>.json
