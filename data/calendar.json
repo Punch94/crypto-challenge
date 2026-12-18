@@ -1,30 +1,10 @@
 {
- "genere_le": "2026-12-18T12:07:59Z",
+ "genere_le": "2026-12-18T17:48:46Z",
  "evenements": [
-  {
-   "quand_utc": "2026-12-18T02:53:00Z",
-   "quand_bruxelles": "18/12 03:53",
-   "dans_heures": -9.2,
-   "pays": "JPY",
-   "evenement": "BOJ Policy Rate",
-   "impact": "élevé",
-   "prevision": "<1.50%",
-   "precedent": "<1.25%"
-  },
-  {
-   "quand_utc": "2026-12-18T02:53:00Z",
-   "quand_bruxelles": "18/12 03:53",
-   "dans_heures": -9.2,
-   "pays": "JPY",
-   "evenement": "Monetary Policy Statement",
-   "impact": "élevé",
-   "prevision": null,
-   "precedent": null
-  },
   {
    "quand_utc": "2026-12-18T06:30:00Z",
    "quand_bruxelles": "18/12 07:30",
-   "dans_heures": -5.6,
+   "dans_heures": -11.3,
    "pays": "JPY",
    "evenement": "BOJ Press Conference",
    "impact": "élevé",
@@ -34,7 +14,7 @@
   {
    "quand_utc": "2026-12-18T15:00:00Z",
    "quand_bruxelles": "18/12 16:00",
-   "dans_heures": 2.9,
+   "dans_heures": -2.8,
    "pays": "USD",
    "evenement": "Revised UoM Consumer Sentiment",
    "impact": "moyen",
@@ -44,7 +24,7 @@
   {
    "quand_utc": "2026-12-18T15:00:00Z",
    "quand_bruxelles": "18/12 16:00",
-   "dans_heures": 2.9,
+   "dans_heures": -2.8,
    "pays": "USD",
    "evenement": "Revised UoM Inflation Expectations",
    "impact": "moyen",
