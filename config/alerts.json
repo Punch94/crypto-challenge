@@ -2,26 +2,26 @@
   "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-sous-42400-1812",
-      "symbole": "BTC",
-      "condition": "sous",
-      "niveau": 42400,
-      "type": "info",
-      "message": "BTC casse son plus bas de capitulation (42 451 $) : rien à faire, l'IA réévalue.",
-      "active": true,
-      "cree_ts": 1797576817,
-      "expire_utc": "2026-12-19T07:00:00Z"
-    },
-    {
-      "id": "BTC-info-dessus-46500-1812",
+      "id": "BTC-info-dessus-48800-1912",
       "symbole": "BTC",
       "condition": "au-dessus",
-      "niveau": 46500,
+      "niveau": 48800,
       "type": "info",
-      "message": "BTC casse 46 455 $ : rien à acheter sans conseil, l'IA réévalue.",
+      "message": "BTC casse 48 700 $ : rien à acheter sans conseil, l'IA réévalue.",
       "active": true,
-      "cree_ts": 1797576817,
-      "expire_utc": "2026-12-19T07:00:00Z"
+      "cree_ts": 1797663446,
+      "expire_utc": "2026-12-20T07:00:00Z"
+    },
+    {
+      "id": "ETH-info-sous-1505-1912",
+      "symbole": "ETH",
+      "condition": "sous",
+      "niveau": 1505,
+      "type": "info",
+      "message": "ETH revient sur son ancienne résistance (1 509 $) : rien à faire, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1797663446,
+      "expire_utc": "2026-12-20T07:00:00Z"
     }
   ]
 }
