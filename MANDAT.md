@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1.1 — 6 décembre 2026 (app : ordres au marché uniquement). Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.2 — 19 décembre 2026 (rapport gain/risque minimum abaissé à 2,0, validé par Quentin). Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -30,7 +30,7 @@ Règles :
    Exception : jusqu'à 1/2 si la confiance est « élevée » **et** le rapport gain/risque ≥ 4.
 1 bis. **Règle du choc (prioritaire)** : la somme, sur toutes les positions ouvertes, de montant × choc doit rester ≤ solde − P − M, avec choc = 10 % pour BTC, 12 % pour ETH, 15 % pour les autres cryptos. Autrement dit, une chute brutale non surveillée (la nuit par exemple) ne doit jamais pouvoir faire passer le solde sous 970 $. Au départ : au plus 250 $ en BTC, 208 $ en ETH ou 166 $ sur une autre crypto, au total.
 2. **Stop obligatoire** (niveau surveillé par alarme, vente au marché par Quentin). Placé derrière un niveau technique (pivot, plus bas récent, moyenne mobile) et à au moins **1,5 × ATR 4h** de l'entrée. Jamais un pourcentage arbitraire.
-3. **Objectif obligatoire** (niveau surveillé par alarme, vente au marché). Rapport gain/risque ≥ **2,5**, frais inclus.
+3. **Objectif obligatoire** (niveau surveillé par alarme, vente au marché). Rapport gain/risque ≥ **2,0**, frais inclus (2,5 jusqu'au 19/12 : trop strict, aucun trade en 13 jours).
 4. Un stop **ne s'élargit jamais**. Il se resserre : au prix d'entrée quand le gain latent atteint 1 R, puis sous les derniers pivots.
 5. Au plus **2 positions** ouvertes, au plus **50 % du solde** sur une même crypto. Les altcoins suivent souvent BTC : le risque total compte, pas le nombre de lignes.
 6. **Événements macro à impact élevé** (Fed/FOMC, CPI, emploi US) : pas de nouvelle entrée dans les **6 h** qui précèdent ; envisager de resserrer les stops avant.

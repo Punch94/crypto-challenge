@@ -95,7 +95,9 @@ def main() -> None:
     pairs = load(ROOT / "data/paires_kraken.json", {})
     prox = load(ROOT / "config/ntfy.json", {}).get("proximite_pct", 1.0)
     since = state.get("veille_dernier_controle") or state.get("dernier_controle") or NOW - 900
-    since = max(since, NOW - 3600) - 60
+    # GitHub lance souvent la veille toutes les 3 à 6 h : on relit jusqu'à 12 h de bougies 1 min
+    # (720 bougies, le maximum renvoyé par Kraken) pour ne manquer aucun niveau touché entre deux passages.
+    since = max(since, NOW - 43200) - 60
     changed = False
     cache: dict[str, tuple[float, float, float]] = {}
 

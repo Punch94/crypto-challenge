@@ -1,5 +1,5 @@
 {
-  "_note": "Niveaux surveillés toutes les 30 min. Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
+  "_note": "Niveaux surveillés par la veille (intervalle réel 5 min à plusieurs heures, relecture des 12 dernières heures). Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
       "id": "BTC-info-dessus-48800-1912",
@@ -13,15 +13,37 @@
       "expire_utc": "2026-12-20T07:00:00Z"
     },
     {
-      "id": "ETH-info-sous-1505-1912",
+      "id": "ETH-entree-sous-1520-1912",
       "symbole": "ETH",
       "condition": "sous",
-      "niveau": 1505,
-      "type": "info",
-      "message": "ETH revient sur son ancienne résistance (1 509 $) : rien à faire, l'IA réévalue.",
+      "niveau": 1520,
+      "type": "entree",
+      "message": "Achète 130 $ d'ETH au marché SEULEMENT si le prix de l'app est entre 1 506 et 1 525 $. Sinon ne fais rien.",
       "active": true,
-      "cree_ts": 1797663446,
-      "expire_utc": "2026-12-20T07:00:00Z"
+      "cree_ts": 1797681726,
+      "expire_utc": "2026-12-20T12:00:00Z"
+    },
+    {
+      "id": "ETH-stop-sous-1445-1912",
+      "symbole": "ETH",
+      "condition": "sous",
+      "niveau": 1445,
+      "type": "stop",
+      "message": "Si tu as acheté l'ETH du conseil : vends-le au marché maintenant. Sinon ignore.",
+      "active": true,
+      "cree_ts": 1797681726,
+      "expire_utc": "2026-12-21T12:00:00Z"
+    },
+    {
+      "id": "ETH-objectif-dessus-1720-1912",
+      "symbole": "ETH",
+      "condition": "au-dessus",
+      "niveau": 1720,
+      "type": "objectif",
+      "message": "Si tu as acheté l'ETH du conseil : vends-le au marché maintenant, objectif atteint. Sinon ignore.",
+      "active": true,
+      "cree_ts": 1797681726,
+      "expire_utc": "2026-12-21T12:00:00Z"
     }
   ]
 }
