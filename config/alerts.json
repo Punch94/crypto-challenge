@@ -2,14 +2,14 @@
   "_note": "Niveaux surveillés par la veille (intervalle réel 5 min à plusieurs heures, relecture des 12 dernières heures). Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "ETH-entree-sous-1520-2012b",
+      "id": "ETH-entree-sous-1520-2012c",
       "symbole": "ETH",
       "condition": "sous",
       "niveau": 1520,
       "type": "entree",
       "message": "ETH repasse sous 1 520 $ : achète 130 $ d'ETH au marché SEULEMENT si le prix de l'app est entre 1 506 et 1 525 $. Sinon ne fais rien.",
       "active": true,
-      "cree_ts": 1797789201,
+      "cree_ts": 1797798441,
       "expire_utc": "2026-12-21T12:00:00Z"
     },
     {

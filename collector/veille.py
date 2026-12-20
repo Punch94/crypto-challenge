@@ -99,7 +99,7 @@ def main() -> None:
     # (720 bougies, le maximum renvoyé par Kraken) pour ne manquer aucun niveau touché entre deux passages.
     since = max(since, NOW - 43200) - 60
     changed = False
-    cache: dict[str, tuple[float, float, float]] = {}
+    cache: dict[str, list] = {}
 
     for a in alive:
         sym = a["symbole"]
@@ -113,16 +113,20 @@ def main() -> None:
                 rows = next(v for k, v in res["result"].items() if k != "last")
                 if not rows:
                     continue
-                lo = min(float(r[3]) for r in rows)
-                hi = max(float(r[2]) for r in rows)
-                cache[sym] = (lo, hi, float(rows[-1][4]))
+                cache[sym] = rows
             except Exception as exc:
                 print(f"{sym} : erreur Kraken {exc}")
                 continue
             time.sleep(1)
         if sym not in cache:
             continue
-        lo, hi, last = cache[sym]
+        # Ne relire que les bougies postérieures à la création de l'alarme (moins 1 min) :
+        # sinon une alarme réarmée se redéclenche sur un mouvement déjà passé.
+        rows = cache[sym]
+        last = float(rows[-1][4])
+        recent = [r for r in rows if float(r[0]) >= a.get("cree_ts", 0) - 60] or rows[-1:]
+        lo = min(float(r[3]) for r in recent)
+        hi = max(float(r[2]) for r in recent)
         lvl = float(a["niveau"])
         hit = lo <= lvl if a["condition"] == "sous" else hi >= lvl
         kind = a.get("type", "info")
