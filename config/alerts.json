@@ -2,48 +2,48 @@
   "_note": "Niveaux surveillés par la veille (intervalle réel 5 min à plusieurs heures, relecture des 12 dernières heures). Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "BTC-info-dessus-48800-1912",
-      "symbole": "BTC",
-      "condition": "au-dessus",
-      "niveau": 48800,
-      "type": "info",
-      "message": "BTC casse 48 700 $ : rien à acheter sans conseil, l'IA réévalue.",
-      "active": true,
-      "cree_ts": 1797663446,
-      "expire_utc": "2026-12-20T07:00:00Z"
-    },
-    {
-      "id": "ETH-entree-sous-1520-1912",
+      "id": "ETH-entree-sous-1520-2012",
       "symbole": "ETH",
       "condition": "sous",
       "niveau": 1520,
       "type": "entree",
       "message": "Achète 130 $ d'ETH au marché SEULEMENT si le prix de l'app est entre 1 506 et 1 525 $. Sinon ne fais rien.",
       "active": true,
-      "cree_ts": 1797681726,
-      "expire_utc": "2026-12-20T12:00:00Z"
+      "cree_ts": 1797749699,
+      "expire_utc": "2026-12-21T12:00:00Z"
     },
     {
-      "id": "ETH-stop-sous-1445-1912",
+      "id": "ETH-stop-sous-1445-2012",
       "symbole": "ETH",
       "condition": "sous",
       "niveau": 1445,
       "type": "stop",
       "message": "Si tu as acheté l'ETH du conseil : vends-le au marché maintenant. Sinon ignore.",
       "active": true,
-      "cree_ts": 1797681726,
-      "expire_utc": "2026-12-21T12:00:00Z"
+      "cree_ts": 1797749699,
+      "expire_utc": "2026-12-22T12:00:00Z"
     },
     {
-      "id": "ETH-objectif-dessus-1720-1912",
+      "id": "ETH-objectif-dessus-1720-2012",
       "symbole": "ETH",
       "condition": "au-dessus",
       "niveau": 1720,
       "type": "objectif",
       "message": "Si tu as acheté l'ETH du conseil : vends-le au marché maintenant, objectif atteint. Sinon ignore.",
       "active": true,
-      "cree_ts": 1797681726,
-      "expire_utc": "2026-12-21T12:00:00Z"
+      "cree_ts": 1797749699,
+      "expire_utc": "2026-12-22T12:00:00Z"
+    },
+    {
+      "id": "BTC-info-dessus-47500-2012",
+      "symbole": "BTC",
+      "condition": "au-dessus",
+      "niveau": 47500,
+      "type": "info",
+      "message": "BTC casse 47 500 $ : rien à acheter sans conseil, l'IA réévalue.",
+      "active": true,
+      "cree_ts": 1797749699,
+      "expire_utc": "2026-12-21T07:00:00Z"
     }
   ]
 }
