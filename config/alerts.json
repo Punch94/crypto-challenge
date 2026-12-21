@@ -2,26 +2,15 @@
   "_note": "Niveaux surveillés par la veille (intervalle réel 5 min à plusieurs heures, relecture des 12 dernières heures). Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "ETH-entree-sous-1520-2112",
-      "symbole": "ETH",
-      "condition": "sous",
-      "niveau": 1520,
-      "type": "entree",
-      "message": "ETH sous 1 520 $ : si tu n'as pas encore acheté, achète 130 $ d'ETH au marché SEULEMENT si le prix de l'app est entre 1 506 et 1 525 $. Sinon ne fais rien.",
-      "active": true,
-      "cree_ts": 1797836256,
-      "expire_utc": "2026-12-22T07:00:00Z"
-    },
-    {
       "id": "ETH-stop-sous-1445-2112",
       "symbole": "ETH",
       "condition": "sous",
       "niveau": 1445,
       "type": "stop",
-      "message": "Si tu as l'ETH du conseil : vends-le au marché maintenant (stop). Sinon ignore.",
+      "message": "ETH sous 1 445 $ (stop) : si la clôture automatique de l'app n'a pas déjà vendu, vends ta position ETH au marché maintenant.",
       "active": true,
       "cree_ts": 1797836256,
-      "expire_utc": "2026-12-24T12:00:00Z"
+      "expire_utc": "2026-12-28T12:00:00Z"
     },
     {
       "id": "ETH-objectif-dessus-1720-2112",
@@ -29,10 +18,10 @@
       "condition": "au-dessus",
       "niveau": 1720,
       "type": "objectif",
-      "message": "Si tu as l'ETH du conseil : vends-le au marché maintenant, objectif atteint. Sinon ignore.",
+      "message": "ETH au-dessus de 1 720 $ (objectif) : si l'app n'a pas déjà vendu, vends ta position ETH au marché maintenant.",
       "active": true,
       "cree_ts": 1797836256,
-      "expire_utc": "2026-12-24T12:00:00Z"
+      "expire_utc": "2026-12-28T12:00:00Z"
     },
     {
       "id": "BTC-info-sous-45000-2112",
@@ -40,7 +29,7 @@
       "condition": "sous",
       "niveau": 45000,
       "type": "info",
-      "message": "BTC casse 45 000 $ : n'ouvre rien de nouveau. Si tu as l'ETH, garde-le, le stop reste 1 445 $.",
+      "message": "BTC casse 45 000 $ : garde ta position ETH, le stop reste 1 445 $. N'ouvre rien de nouveau.",
       "active": true,
       "cree_ts": 1797836256,
       "expire_utc": "2026-12-22T07:00:00Z"
