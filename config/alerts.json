@@ -7,7 +7,7 @@
       "condition": "sous",
       "niveau": 1445,
       "type": "stop",
-      "message": "ETH sous 1 445 $ (stop) : si la clôture automatique de l'app n'a pas déjà vendu, vends ta position ETH au marché maintenant.",
+      "message": "ETH sous 1 445 $ (stop) : si tu ne l'as pas déjà fait, vends ta position ETH au marché maintenant.",
       "active": true,
       "cree_ts": 1797836256,
       "expire_utc": "2026-12-28T12:00:00Z"
@@ -18,21 +18,10 @@
       "condition": "au-dessus",
       "niveau": 1720,
       "type": "objectif",
-      "message": "ETH au-dessus de 1 720 $ (objectif) : si l'app n'a pas déjà vendu, vends ta position ETH au marché maintenant.",
+      "message": "ETH au-dessus de 1 720 $ (objectif) : vends ta position ETH au marché maintenant.",
       "active": true,
       "cree_ts": 1797836256,
       "expire_utc": "2026-12-28T12:00:00Z"
-    },
-    {
-      "id": "BTC-info-sous-45000-2112",
-      "symbole": "BTC",
-      "condition": "sous",
-      "niveau": 45000,
-      "type": "info",
-      "message": "BTC casse 45 000 $ : garde ta position ETH, le stop reste 1 445 $. N'ouvre rien de nouveau.",
-      "active": true,
-      "cree_ts": 1797836256,
-      "expire_utc": "2026-12-22T07:00:00Z"
     }
   ]
 }
