@@ -22,6 +22,17 @@
       "active": true,
       "cree_ts": 1797836256,
       "expire_utc": "2026-12-28T12:00:00Z"
+    },
+    {
+      "id": "ETH-info-dessus-1611-2212",
+      "symbole": "ETH",
+      "condition": "au-dessus",
+      "niveau": 1611,
+      "type": "info",
+      "message": "ETH au-dessus de 1 611 $ (gain = 1 R) : garde ta position ETH, le stop remonte au prix d'entrée 1 519 $ (l'IA mettra l'alarme à jour à son prochain passage).",
+      "active": true,
+      "cree_ts": 1797976413,
+      "expire_utc": "2026-12-28T12:00:00Z"
     }
   ]
 }
