@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-24T17:52:45Z",
+ "genere_le": "2026-12-24T17:56:21Z",
  "articles": [
   {
    "titre": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -20,7 +20,7 @@
     "securite"
    ],
    "couverture": 3,
-   "age_heures": 0.1,
+   "age_heures": 0.2,
    "score": 20.0,
    "publie_iso": "2026-12-24T17:45:12Z"
   },
@@ -67,9 +67,31 @@
     "securite"
    ],
    "couverture": 2,
-   "age_heures": 0.7,
+   "age_heures": 0.8,
    "score": 15.0,
    "publie_iso": "2026-12-24T17:10:03Z"
+  },
+  {
+   "titre": "Algorand Tests More Quantum-Resistant Transaction Signatures",
+   "resume": "FNet supports nine native signing methods for single-signer accounts, compared with two on mainnet. An upgrade would let holders switch without moving funds.",
+   "lien": "https://thedefiant.io/news/blockchains/algorand-tests-more-quantum-resistant-transaction-signatures",
+   "source": "The Defiant",
+   "flux": "The Defiant",
+   "type_source": "media",
+   "publie": 1798134960.0,
+   "sources": [
+    "The Defiant"
+   ],
+   "id": "d190c904ef72",
+   "cryptos": [],
+   "categories": [
+    "securite",
+    "listing"
+   ],
+   "couverture": 1,
+   "age_heures": 0.0,
+   "score": 10.0,
+   "publie_iso": "2026-12-24T17:56:00Z"
   },
   {
    "titre": "Quantum Fears Push Bitcoin Below $41K; Anthropic Lift",
@@ -136,7 +158,7 @@
     "securite"
    ],
    "couverture": 3,
-   "age_heures": 22.1,
+   "age_heures": 22.2,
    "score": 10.0,
    "publie_iso": "2026-12-23T19:45:00Z"
   },
@@ -161,7 +183,7 @@
     "flux_marche"
    ],
    "couverture": 2,
-   "age_heures": 1.4,
+   "age_heures": 1.5,
    "score": 9.0,
    "publie_iso": "2026-12-24T16:26:00Z"
   },
@@ -206,7 +228,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 2.0,
+   "age_heures": 2.1,
    "score": 7.5,
    "publie_iso": "2026-12-24T15:50:09Z"
   },
@@ -248,7 +270,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 3.1,
+   "age_heures": 3.2,
    "score": 7.5,
    "publie_iso": "2026-12-24T14:46:17Z"
   },
@@ -269,7 +291,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 3.8,
+   "age_heures": 3.9,
    "score": 7.5,
    "publie_iso": "2026-12-24T14:02:18Z"
   },
@@ -357,7 +379,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 4.7,
+   "age_heures": 4.8,
    "score": 7.5,
    "publie_iso": "2026-12-24T13:10:18Z"
   },
@@ -381,7 +403,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 5.7,
+   "age_heures": 5.8,
    "score": 7.5,
    "publie_iso": "2026-12-24T12:10:29Z"
   },
@@ -404,33 +426,9 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.8,
-   "score": 7.5,
-   "publie_iso": "2026-12-24T12:02:18Z"
-  },
-  {
-   "titre": "Key facts: XRP ETF date may shift; Q4 lost $39 million; Ripple tested quantum signatures",
-   "resume": "Key facts: XRP ETF date may shift; Q4 lost $39 million; Ripple tested quantum signatures TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVVpIT205a1NhaGE2bTh1em5EdVd4Q2QyQTJqYXhOTFUzNXBlYjhISDJTaldvUTQ0RFhYaW85SEdsVkZLS0YxMmMzc0c5bl9wQ3gzdlZxMEcyNFRKNUo3RlEyVHB0OVkzLWI3NVlqOVBINnI3cnowRWlCTDB4WGdBSy1FMzZyTHo5X1VaUTRkRXp1QzNfUVkxMFlvOWVNcHFxRVBMUWF6UU1HdkVPTE5UYUdQc3RLMUZfRmp6bk5WLWJHNy1zcHdTcWY1TFlySDVRTTYyNEJEQ2JHRlRvRjUw?oc=5",
-   "source": "TradingView",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1798113600.0,
-   "sources": [
-    "TradingView"
-   ],
-   "id": "28600f62089c",
-   "cryptos": [
-    "XRP"
-   ],
-   "categories": [
-    "securite",
-    "etf"
-   ],
-   "couverture": 1,
    "age_heures": 5.9,
    "score": 7.5,
-   "publie_iso": "2026-12-24T12:00:00Z"
+   "publie_iso": "2026-12-24T12:02:18Z"
   },
   {
    "titre": "Paribu to Cover All Losses After $13.6M Hot Wallet Hack",
@@ -450,7 +448,7 @@
     "securite"
    ],
    "couverture": 2,
-   "age_heures": 8.3,
+   "age_heures": 8.4,
    "score": 7.5,
    "publie_iso": "2026-12-24T09:32:19Z"
   },
@@ -472,7 +470,7 @@
     "etf"
    ],
    "couverture": 2,
-   "age_heures": 5.0,
+   "age_heures": 5.1,
    "score": 6.75,
    "publie_iso": "2026-12-24T12:51:32Z"
   },
@@ -495,7 +493,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 0.7,
+   "age_heures": 0.8,
    "score": 6.0,
    "publie_iso": "2026-12-24T17:08:33Z"
   },
@@ -566,7 +564,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 1.2,
+   "age_heures": 1.3,
    "score": 6.0,
    "publie_iso": "2026-12-24T16:38:28Z"
   },
@@ -589,7 +587,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 1.8,
+   "age_heures": 1.9,
    "score": 6.0,
    "publie_iso": "2026-12-24T16:02:25Z"
   },
@@ -634,7 +632,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 3.2,
+   "age_heures": 3.3,
    "score": 6.0,
    "publie_iso": "2026-12-24T14:40:34Z"
   },
@@ -656,7 +654,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 3.5,
+   "age_heures": 3.6,
    "score": 6.0,
    "publie_iso": "2026-12-24T14:20:00Z"
   },
@@ -678,7 +676,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 3.6,
+   "age_heures": 3.7,
    "score": 6.0,
    "publie_iso": "2026-12-24T14:14:00Z"
   },
@@ -765,7 +763,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 4.7,
+   "age_heures": 4.8,
    "score": 6.0,
    "publie_iso": "2026-12-24T13:09:41Z"
   },
@@ -790,7 +788,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 5.4,
+   "age_heures": 5.5,
    "score": 6.0,
    "publie_iso": "2026-12-24T12:29:18Z"
   },
@@ -811,7 +809,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 5.7,
+   "age_heures": 5.8,
    "score": 6.0,
    "publie_iso": "2026-12-24T12:10:34Z"
   },
@@ -833,7 +831,7 @@
     "macro"
    ],
    "couverture": 2,
-   "age_heures": 12.8,
+   "age_heures": 12.9,
    "score": 6.0,
    "publie_iso": "2026-12-24T05:04:47Z"
   },
@@ -855,7 +853,7 @@
     "macro"
    ],
    "couverture": 2,
-   "age_heures": 17.3,
+   "age_heures": 17.4,
    "score": 6.0,
    "publie_iso": "2026-12-24T00:33:24Z"
   },
@@ -901,7 +899,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 6.2,
+   "age_heures": 6.3,
    "score": 5.0,
    "publie_iso": "2026-12-24T11:39:57Z"
   },
@@ -924,7 +922,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 6.5,
+   "age_heures": 6.6,
    "score": 5.0,
    "publie_iso": "2026-12-24T11:21:49Z"
   },
@@ -990,7 +988,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 8.1,
+   "age_heures": 8.2,
    "score": 5.0,
    "publie_iso": "2026-12-24T09:44:11Z"
   },
@@ -1013,7 +1011,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 11.8,
+   "age_heures": 11.9,
    "score": 5.0,
    "publie_iso": "2026-12-24T06:03:32Z"
   },
@@ -1077,7 +1075,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 15.0,
+   "age_heures": 15.1,
    "score": 5.0,
    "publie_iso": "2026-12-24T02:53:07Z"
   },
@@ -1098,7 +1096,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 16.1,
+   "age_heures": 16.2,
    "score": 5.0,
    "publie_iso": "2026-12-24T01:46:00Z"
   },
@@ -1120,7 +1118,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 16.6,
+   "age_heures": 16.7,
    "score": 5.0,
    "publie_iso": "2026-12-24T01:16:28Z"
   },
@@ -1285,7 +1283,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 2.5,
+   "age_heures": 2.6,
    "score": 4.5,
    "publie_iso": "2026-12-24T15:20:29Z"
   },
@@ -1308,7 +1306,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 2.8,
+   "age_heures": 2.9,
    "score": 4.5,
    "publie_iso": "2026-12-24T15:02:27Z"
   },
@@ -1335,6 +1333,28 @@
    "age_heures": 2.9,
    "score": 4.5,
    "publie_iso": "2026-12-24T15:00:07Z"
+  },
+  {
+   "titre": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT)",
+   "resume": "Coinbase sees tokenization, stablecoins, onchain trading driving crypto growth in 2027 (IBIT) Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2RiR1pOSUpndlFBZmlzVWdrWDF5X2JnTV91RlctOFZkUXFWdk14LThSdExKeUMzNWltQU9KM05LaG1GRUNMbUdsQVBDQUN6TE5pMHVOZkpIOWVUUFVyRWNlMllWaGNOQV95bl9TMGNzVF94dTFwVGpBMlR1Y1BTYTFlaFZ4UnhacTdVRE9qR2dOX21ud2pKYUNVVHpaWFFkWWR5X2hQQTNKYjdud1pTdmJ5SUFuWmFaQ3RheHBLYkNsRmNU?oc=5",
+   "source": "Seeking Alpha",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1798124124.0,
+   "sources": [
+    "Seeking Alpha"
+   ],
+   "id": "61b5b78e5795",
+   "cryptos": [],
+   "categories": [
+    "etf",
+    "stablecoin"
+   ],
+   "couverture": 1,
+   "age_heures": 3.0,
+   "score": 4.5,
+   "publie_iso": "2026-12-24T14:55:24Z"
   },
   {
    "titre": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
@@ -1399,7 +1419,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 4.2,
+   "age_heures": 4.3,
    "score": 4.5,
    "publie_iso": "2026-12-24T13:40:16Z"
   },
@@ -1420,7 +1440,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 4.7,
+   "age_heures": 4.8,
    "score": 4.5,
    "publie_iso": "2026-12-24T13:09:18Z"
   },
@@ -1441,9 +1461,31 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 5.2,
+   "age_heures": 5.3,
    "score": 4.5,
    "publie_iso": "2026-12-24T12:41:06Z"
+  },
+  {
+   "titre": "21Shares, ProShares to Delist 8 US Crypto ETFs in January as Profitability Pressures Bite",
+   "resume": "21Shares, ProShares to Delist 8 US Crypto ETFs in January as Profitability Pressures Bite BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIRXhxRXFtbDRWQ2tuY28zUVBVbkgzeVJqT0h6ejlFU3NQRmdRWDcwTTRtTmZvbERZbFB4V0ExU2RMdkJ2N2ota05IMWZaMGFtRFd3WmdpWThQYldvZU1TaXRFaW9EYzNEX1RnZ1M0MWFKVnFhYnc?oc=5",
+   "source": "BigGo Finance",
+   "flux": "Google News régulation",
+   "type_source": "agregateur",
+   "publie": 1798115700.0,
+   "sources": [
+    "BigGo Finance"
+   ],
+   "id": "ad8ab0369952",
+   "cryptos": [],
+   "categories": [
+    "etf",
+    "listing"
+   ],
+   "couverture": 1,
+   "age_heures": 5.4,
+   "score": 4.5,
+   "publie_iso": "2026-12-24T12:35:00Z"
   },
   {
    "titre": "‘The Most Insanely Bullish News Ever’—Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
@@ -1464,7 +1506,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 5.6,
+   "age_heures": 5.7,
    "score": 4.5,
    "publie_iso": "2026-12-24T12:14:00Z"
   },
@@ -1486,7 +1528,7 @@
     "etf"
    ],
    "couverture": 2,
-   "age_heures": 14.1,
+   "age_heures": 14.2,
    "score": 4.5,
    "publie_iso": "2026-12-24T03:45:46Z"
   },
@@ -1508,7 +1550,7 @@
     "securite"
    ],
    "couverture": 2,
-   "age_heures": 33.9,
+   "age_heures": 34.0,
    "score": 4.5,
    "publie_iso": "2026-12-23T07:58:39Z"
   },
@@ -1531,7 +1573,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 1.0,
+   "age_heures": 1.1,
    "score": 4.0,
    "publie_iso": "2026-12-24T16:50:00Z"
   },
@@ -1554,7 +1596,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 1.9,
+   "age_heures": 2.0,
    "score": 4.0,
    "publie_iso": "2026-12-24T15:57:08Z"
   },
@@ -1576,30 +1618,9 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 6.9,
+   "age_heures": 7.0,
    "score": 4.0,
    "publie_iso": "2026-12-24T10:56:22Z"
-  },
-  {
-   "titre": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist",
-   "resume": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRG9JTFNVSVdtM3VLdDdTVE1HeW4zX2ZVdVk1SVNxZzkyV2hSN3NWY3BZc0FGT2g4QnltbE9vaVZ6UFYzWllMMC1WZ3dtQVY2c2pXaTRrSUNaTEFyV1BLUkRvS09ScHJEdlIwd1V1b1dNbjAxZTRla0xwMDZic2sxejRtQ0lVdjNJUThkbmVad3JZWmdJU3hrdW04N1dnZVVtQ3Rpc09aZkFtNkt5dGJSRG1YU3Bpc2FNdHI0NFVjajdka0MwUFVOSzVjd1VZbGdHc2dsQWpzZWpXaWlOVXdmWEdXbjdZczNFZE9RYTdWRE93VnFTUlFPdzhOOXNUU2tqMm1seGQ5b05XU1hpdTJJR2NDVQ?oc=5",
-   "source": "ANI News",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1798107780.0,
-   "sources": [
-    "ANI News"
-   ],
-   "id": "23a4d5cc679d",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 7.5,
-   "score": 4.0,
-   "publie_iso": "2026-12-24T10:23:00Z"
   },
   {
    "titre": "Market has choppy Wednesday as inflation data spurs caution",
@@ -1639,7 +1660,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 8.4,
+   "age_heures": 8.5,
    "score": 4.0,
    "publie_iso": "2026-12-24T09:28:46Z"
   },
@@ -1662,7 +1683,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 8.7,
+   "age_heures": 8.8,
    "score": 4.0,
    "publie_iso": "2026-12-24T09:08:08Z"
   },
@@ -1704,7 +1725,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 9.3,
+   "age_heures": 9.4,
    "score": 4.0,
    "publie_iso": "2026-12-24T08:34:09Z"
   },
@@ -1746,9 +1767,30 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 10.6,
+   "age_heures": 10.7,
    "score": 4.0,
    "publie_iso": "2026-12-24T07:14:00Z"
+  },
+  {
+   "titre": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist",
+   "resume": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmZoZkR4bGs0RDFGckZQNXRONDlaeV9LMXdSWG1KaTFlaGVGcGhMVndXN0pXRWZteXNRTVFtZFlxN0ZDaTBnX2V3S1Z2SzJXNXZDeC1iN1Fpal9zbHVWZTN1eDB2Y192TWVITDZwejVOZ0NMOW5GVEQySXVmdTgxdThvR0FDTzZKRHo4WVNVeEM5aWduNG1yOGdTcG1NbjJCRVRLS3VrNzM2dGtDR0dyXzdnZEhuRmk4UkR6c0RkbVJabklvZWtwQkVtOXJsN1ctaDZBNnVZSE53VnNpRzRIbFZJZDVWQVhtV3FZVlpxS0pKRkVaTEU3R0RDRWhFd1FSdXlRVTFuTU8?oc=5",
+   "source": "https://www.indiagazette.com/",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1798096200.0,
+   "sources": [
+    "https://www.indiagazette.com/"
+   ],
+   "id": "23a4d5cc679d",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 10.8,
+   "score": 4.0,
+   "publie_iso": "2026-12-24T07:10:00Z"
   },
   {
    "titre": "Senate Fills Four Vacant SEC, CFTC Seats as Crypto Jurisdiction Fight Looms",
@@ -1767,7 +1809,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 10.8,
+   "age_heures": 10.9,
    "score": 4.0,
    "publie_iso": "2026-12-24T07:05:00Z"
   },
@@ -1788,7 +1830,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 11.0,
+   "age_heures": 11.1,
    "score": 4.0,
    "publie_iso": "2026-12-24T06:50:54Z"
   },
@@ -1853,7 +1895,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 13.3,
+   "age_heures": 13.4,
    "score": 4.0,
    "publie_iso": "2026-12-24T04:33:39Z"
   },
@@ -1874,7 +1916,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 13.4,
+   "age_heures": 13.5,
    "score": 4.0,
    "publie_iso": "2026-12-24T04:29:00Z"
   },
@@ -1895,7 +1937,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 14.2,
+   "age_heures": 14.3,
    "score": 4.0,
    "publie_iso": "2026-12-24T03:41:12Z"
   },
@@ -1916,7 +1958,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 14.3,
+   "age_heures": 14.4,
    "score": 4.0,
    "publie_iso": "2026-12-24T03:35:00Z"
   },
@@ -1937,7 +1979,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 15.0,
+   "age_heures": 15.1,
    "score": 4.0,
    "publie_iso": "2026-12-24T02:50:43Z"
   },
@@ -1979,7 +2021,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 15.7,
+   "age_heures": 15.8,
    "score": 4.0,
    "publie_iso": "2026-12-24T02:09:37Z"
   },
@@ -2000,7 +2042,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 17.3,
+   "age_heures": 17.4,
    "score": 4.0,
    "publie_iso": "2026-12-24T00:32:47Z"
   },
@@ -2043,7 +2085,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 17.7,
+   "age_heures": 17.8,
    "score": 4.0,
    "publie_iso": "2026-12-24T00:09:06Z"
   },
@@ -2085,7 +2127,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 18.2,
+   "age_heures": 18.3,
    "score": 4.0,
    "publie_iso": "2026-12-23T23:39:48Z"
   },
@@ -2109,7 +2151,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 18.6,
+   "age_heures": 18.7,
    "score": 4.0,
    "publie_iso": "2026-12-23T23:15:20Z"
   },
@@ -2155,7 +2197,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 19.4,
+   "age_heures": 19.5,
    "score": 4.0,
    "publie_iso": "2026-12-23T22:29:01Z"
   },
@@ -2177,7 +2219,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 19.6,
+   "age_heures": 19.7,
    "score": 4.0,
    "publie_iso": "2026-12-23T22:14:00Z"
   },
@@ -2219,7 +2261,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 20.2,
+   "age_heures": 20.3,
    "score": 4.0,
    "publie_iso": "2026-12-23T21:38:00Z"
   },
@@ -2346,7 +2388,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 22.1,
+   "age_heures": 22.2,
    "score": 4.0,
    "publie_iso": "2026-12-23T19:44:43Z"
   },
@@ -2431,7 +2473,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 23.0,
+   "age_heures": 23.1,
    "score": 4.0,
    "publie_iso": "2026-12-23T18:50:03Z"
   },
@@ -2452,9 +2494,31 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 23.7,
+   "age_heures": 23.8,
    "score": 4.0,
    "publie_iso": "2026-12-23T18:08:28Z"
+  },
+  {
+   "titre": "Will bitcoin make the Christmas push back to $50K?",
+   "resume": "Will bitcoin make the Christmas push back to $50K? CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWjVwbFNOUG5CTU4taTRjZV9DZHBrdVphWUxxUmJDODU5UExoemFLSUt4S1BPTlh4UkpjTFV6TWJiNmdQRUc5dEw2cUxxWE1wXzE3U01EYTVUMmstY2k5VFRYUEFPa29qeXZuZHEyTGprRDh3MXlpZHRwa0Uya2xtZWNlYWNhUQ?oc=5",
+   "source": "CoinDesk",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1798131213.0,
+   "sources": [
+    "CoinDesk",
+    "Yahoo! Finance Canada"
+   ],
+   "id": "7450f018f1a8",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [],
+   "couverture": 2,
+   "age_heures": 1.0,
+   "score": 3.0,
+   "publie_iso": "2026-12-24T16:53:33Z"
   },
   {
    "titre": "Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction?",
@@ -2477,29 +2541,6 @@
    "age_heures": 1.2,
    "score": 3.0,
    "publie_iso": "2026-12-24T16:41:39Z"
-  },
-  {
-   "titre": "Michael Saylor predicts Bitcoin’s future after 2140",
-   "resume": "Michael Saylor predicts Bitcoin’s future after 2140 Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wMDFHdGtEekNUcGtzeDFXUktMSXRaanRDZHZ0c05LcVhMeFdEOGpsODIwRTFMYUVsWWtfS3gxX1llb2tWWU5hbVNyd2hYeWJMdDVaQ081MF9CYXNLSUVEWEJlTTc2VnhFYXc?oc=5",
-   "source": "Crypto News",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1798126200.0,
-   "sources": [
-    "Crypto News"
-   ],
-   "id": "7f20bf442f64",
-   "cryptos": [
-    "BTC"
-   ],
-   "categories": [
-    "tresorerie"
-   ],
-   "couverture": 1,
-   "age_heures": 2.4,
-   "score": 3.0,
-   "publie_iso": "2026-12-24T15:30:00Z"
   },
   {
    "titre": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
@@ -2566,7 +2607,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 4.7,
+   "age_heures": 4.8,
    "score": 3.0,
    "publie_iso": "2026-12-24T13:11:15Z"
   },
@@ -2587,7 +2628,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 6.4,
+   "age_heures": 6.5,
    "score": 3.0,
    "publie_iso": "2026-12-24T11:28:49Z"
   },
@@ -2610,7 +2651,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 6.5,
+   "age_heures": 6.6,
    "score": 3.0,
    "publie_iso": "2026-12-24T11:20:56Z"
   },
@@ -2635,7 +2676,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 7.4,
+   "age_heures": 7.5,
    "score": 3.0,
    "publie_iso": "2026-12-24T10:28:20Z"
   },
@@ -2656,7 +2697,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 7.5,
+   "age_heures": 7.6,
    "score": 3.0,
    "publie_iso": "2026-12-24T10:20:20Z"
   },
@@ -2700,7 +2741,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 7.9,
+   "age_heures": 8.0,
    "score": 3.0,
    "publie_iso": "2026-12-24T09:56:50Z"
   },
@@ -2744,7 +2785,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 9.0,
+   "age_heures": 9.1,
    "score": 3.0,
    "publie_iso": "2026-12-24T08:50:50Z"
   },
@@ -2788,7 +2829,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 10.8,
+   "age_heures": 10.9,
    "score": 3.0,
    "publie_iso": "2026-12-24T07:02:32Z"
   },
@@ -2809,32 +2850,9 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 10.8,
+   "age_heures": 10.9,
    "score": 3.0,
    "publie_iso": "2026-12-24T07:02:31Z"
-  },
-  {
-   "titre": "Litecoin (LTC) ETF Among Two-Thirds of Crypto ETFs Under $300K",
-   "resume": "Litecoin (LTC) ETF Among Two-Thirds of Crypto ETFs Under $300K Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05czRWeFNsOE5YVDZUaWEtVW8zQTYwYXNUQlpCQmZFem1LVFUweVdkLXdSeVlEY0ZzWjM5aXJNOFVRRkgyX0RQaTNGOXhCQXNLQkQ1U1psYXVhQQ?oc=5",
-   "source": "Cryptonews.net",
-   "flux": "Google News régulation",
-   "type_source": "agregateur",
-   "publie": 1798094651.0,
-   "sources": [
-    "Cryptonews.net"
-   ],
-   "id": "b1fdeb695090",
-   "cryptos": [
-    "LTC"
-   ],
-   "categories": [
-    "etf"
-   ],
-   "couverture": 1,
-   "age_heures": 11.1,
-   "score": 3.0,
-   "publie_iso": "2026-12-24T06:44:11Z"
   },
   {
    "titre": "Grayscale’s Zcash ETF draws $20.5 million after two days of zero flows",
@@ -2876,7 +2894,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 12.6,
+   "age_heures": 12.7,
    "score": 3.0,
    "publie_iso": "2026-12-24T05:14:00Z"
   },
@@ -2897,7 +2915,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 13.4,
+   "age_heures": 13.5,
    "score": 3.0,
    "publie_iso": "2026-12-24T04:27:05Z"
   },
@@ -2920,7 +2938,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 16.1,
+   "age_heures": 16.2,
    "score": 3.0,
    "publie_iso": "2026-12-24T01:45:43Z"
   },
@@ -2968,7 +2986,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 19.6,
+   "age_heures": 19.7,
    "score": 3.0,
    "publie_iso": "2026-12-23T22:15:30Z"
   },
@@ -2989,7 +3007,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 20.0,
+   "age_heures": 20.1,
    "score": 3.0,
    "publie_iso": "2026-12-23T21:51:36Z"
   },
@@ -3031,7 +3049,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 21.6,
+   "age_heures": 21.7,
    "score": 3.0,
    "publie_iso": "2026-12-23T20:16:00Z"
   },
@@ -3055,7 +3073,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 22.0,
+   "age_heures": 22.1,
    "score": 3.0,
    "publie_iso": "2026-12-23T19:50:15Z"
   },
@@ -3103,7 +3121,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 24.6,
+   "age_heures": 24.7,
    "score": 3.0,
    "publie_iso": "2026-12-23T17:15:00Z"
   },
@@ -3126,7 +3144,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 25.2,
+   "age_heures": 25.3,
    "score": 3.0,
    "publie_iso": "2026-12-23T16:38:08Z"
   },
@@ -3149,7 +3167,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 25.9,
+   "age_heures": 26.0,
    "score": 3.0,
    "publie_iso": "2026-12-23T15:59:00Z"
   },
@@ -3170,7 +3188,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 27.2,
+   "age_heures": 27.3,
    "score": 3.0,
    "publie_iso": "2026-12-23T14:40:28Z"
   },
@@ -3283,7 +3301,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 31.1,
+   "age_heures": 31.2,
    "score": 3.0,
    "publie_iso": "2026-12-23T10:43:50Z"
   },
@@ -3306,30 +3324,9 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 32.2,
+   "age_heures": 32.3,
    "score": 3.0,
    "publie_iso": "2026-12-23T09:38:14Z"
-  },
-  {
-   "titre": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
-   "resume": "US House leaders warned of heightened risks facing financial institutions amid accelerating AI development.",
-   "lien": "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632",
-   "source": "The Block",
-   "flux": "The Block",
-   "type_source": "media",
-   "publie": 1798011107.0,
-   "sources": [
-    "The Block"
-   ],
-   "id": "b9ee21940c91",
-   "cryptos": [],
-   "categories": [
-    "securite"
-   ],
-   "couverture": 1,
-   "age_heures": 34.3,
-   "score": 3.0,
-   "publie_iso": "2026-12-23T07:31:47Z"
   }
  ]
 }
