@@ -2,14 +2,14 @@
   "_note": "Niveaux surveillés par la veille (intervalle réel 5 min à plusieurs heures, relecture des 12 dernières heures). Écrit par l'IA à chaque conseil. condition: 'sous' ou 'au-dessus'. type: stop | objectif | entree | info.",
   "alertes": [
     {
-      "id": "ETH-stop-sous-1445-2112",
+      "id": "ETH-stop-sous-1476-2512",
       "symbole": "ETH",
       "condition": "sous",
-      "niveau": 1445,
+      "niveau": 1476,
       "type": "stop",
-      "message": "ETH sous 1 445 $ (stop) : si tu ne l'as pas déjà fait, vends ta position ETH au marché maintenant.",
+      "message": "ETH sous 1 476 $ (stop) : si tu ne l'as pas déjà fait, vends ta position ETH au marché maintenant.",
       "active": true,
-      "cree_ts": 1797836256,
+      "cree_ts": 1798181837,
       "expire_utc": "2026-12-28T12:00:00Z"
     },
     {
