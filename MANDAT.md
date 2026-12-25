@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1.2 — 19 décembre 2026 (rapport gain/risque minimum abaissé à 2,0, validé par Quentin). Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.3 — 25 décembre 2026 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -13,25 +13,26 @@ Toute modification est proposée par l'IA dans un bilan et **validée par Quenti
 - Pas de limite de temps : la patience est un avantage, pas un problème.
 - **L'IA conseille, Quentin décide et exécute** dans l'app. Le but du jeu est de suivre les conseils : chaque conseil doit donc être exécutable tel quel, sans interprétation.
 - Achat au comptant uniquement : pas de vente à découvert, pas de levier (sauf confirmation contraire de Quentin).
-- **L'app ne permet que des achats et des ventes au marché** (correction de Quentin du 6/12, 22h). Pas d'ordre stop-loss, pas de take-profit, pas d'ordre limite. Le stop et l'objectif d'un conseil sont donc **des niveaux surveillés** : une alarme sonne sur le téléphone de Quentin, qui vend alors au marché. Entre le moment où un niveau est franchi et la vente, il peut s'écouler de 30 minutes à plusieurs heures (nuit, travail) : le dimensionnement doit en tenir compte (règle 1 bis).
+- **Ordres de l'app** (correction de Quentin du 25/12, qui remplace celle du 6/12 et toute consigne disant que l'app n'a ni stop-loss ni take-profit) : achats et ventes au marché, plus un **stop loss** et un **take profit automatiques** (« Clôture automatique ») réglés sur chaque position. Ils ferment la position tout seuls, même téléphone éteint ou app fermée. Limite : **le stop loss ne peut pas être placé au-dessus du prix d'entrée**. Pas d'ordre limite d'entrée connu : une entrée sur un niveau reste une alarme suivie d'un achat au marché.
+- Conséquences : le stop initial et l'objectif de chaque conseil sont **réglés dans l'app** au moment de l'achat. Un stop remonté **au-dessus du prix d'entrée** ne peut être qu'un **niveau surveillé** (alarme ntfy, vente au marché par Quentin, de 30 minutes à plusieurs heures de délai) ; le stop loss de l'app reste alors au prix d'entrée comme filet de sécurité. Les alarmes ntfy servent aussi à vérifier qu'une position s'est bien fermée.
 - **Frais de l'app** : aucune commission ; un spread de 0,04 % de chaque côté est inclus dans le prix affiché (0,08 % aller-retour).
 
 ## 2. Gestion du risque — règles non négociables
 
 Définitions :
 - **Plancher** P = 970 $. **Marge de sécurité** M = 5 $ (glissement des stops, frais imprévus).
-- **Risque d'une position** = montant × ((entrée − stop) / entrée + 1 %) + frais aller-retour. Le 1 % couvre le dépassement du stop avant que Quentin ne vende.
+- **Risque d'une position** = montant × ((entrée − stop) / entrée + 0,3 %) + frais aller-retour. Le 0,3 % couvre le glissement du stop loss automatique (1 % jusqu'au 25/12, quand le stop dépendait de la réaction de Quentin).
   Frais retenus : **0,1 %** du montant aller-retour (spread de l'app de 0,08 % + petite marge pour le glissement).
-  Une position dont le stop est au prix d'entrée ou au-dessus ne risque plus que les frais.
+  Une position dont le stop loss de l'app est au prix d'entrée ne risque plus que les frais.
 - **Budget de risque disponible** B = solde − P − M − somme des risques des positions ouvertes.
 
 Règles :
 1. Un nouveau trade risque **au plus 1/3 de (solde − P − M)**, et jamais plus que B. Au départ : (1 000 − 970 − 5) / 3 ≈ **8,3 $**.
    Exception : jusqu'à 1/2 si la confiance est « élevée » **et** le rapport gain/risque ≥ 4.
-1 bis. **Règle du choc (prioritaire)** : la somme, sur toutes les positions ouvertes, de montant × choc doit rester ≤ solde − P − M, avec choc = 10 % pour BTC, 12 % pour ETH, 15 % pour les autres cryptos. Autrement dit, une chute brutale non surveillée (la nuit par exemple) ne doit jamais pouvoir faire passer le solde sous 970 $. Au départ : au plus 250 $ en BTC, 208 $ en ETH ou 166 $ sur une autre crypto, au total.
-2. **Stop obligatoire** (niveau surveillé par alarme, vente au marché par Quentin). Placé derrière un niveau technique (pivot, plus bas récent, moyenne mobile) et à au moins **1,5 × ATR 4h** de l'entrée. Jamais un pourcentage arbitraire.
-3. **Objectif obligatoire** (niveau surveillé par alarme, vente au marché). Rapport gain/risque ≥ **2,0**, frais inclus (2,5 jusqu'au 19/12 : trop strict, aucun trade en 13 jours).
-4. Un stop **ne s'élargit jamais**. Il se resserre : au prix d'entrée quand le gain latent atteint 1 R, puis sous les derniers pivots.
+1 bis. **Règle du choc (prioritaire)** : la somme, sur toutes les positions ouvertes, de montant × choc doit rester ≤ solde − P − M, avec choc = 5 % pour BTC, 6 % pour ETH, 8 % pour les autres cryptos (10 / 12 / 15 % jusqu'au 25/12, sans stop automatique). Elle couvre un krach éclair où le stop loss automatique serait exécuté bien plus bas que son niveau : même alors, le solde ne doit jamais pouvoir passer sous 970 $. Au départ : au plus 500 $ en BTC, 416 $ en ETH ou 312 $ sur une autre crypto, au total (et la règle 5 limite à 50 % du solde par crypto).
+2. **Stop obligatoire**, réglé comme stop loss dans l'app dès l'achat (et doublé d'une alarme de contrôle). Placé derrière un niveau technique (pivot, plus bas récent, moyenne mobile) et à au moins **1,5 × ATR 4h** de l'entrée. Jamais un pourcentage arbitraire.
+3. **Objectif obligatoire**, réglé comme take profit dans l'app dès l'achat. Rapport gain/risque ≥ **2,0**, frais inclus (2,5 jusqu'au 19/12 : trop strict, aucun trade en 13 jours).
+4. Un stop **ne s'élargit jamais**. Il se resserre : au prix d'entrée quand le gain latent atteint 1 R (dans l'app), puis sous les derniers pivots (niveau surveillé par alarme, l'app refusant un stop au-dessus de l'entrée).
 5. Au plus **2 positions** ouvertes, au plus **50 % du solde** sur une même crypto. Les altcoins suivent souvent BTC : le risque total compte, pas le nombre de lignes.
 6. **Événements macro à impact élevé** (Fed/FOMC, CPI, emploi US) : pas de nouvelle entrée dans les **6 h** qui précèdent ; envisager de resserrer les stops avant.
 7. **Mode défensif** si le solde ≤ 985 $ : une seule position à la fois. Si B < 3 $ : plus de nouvelle position.
@@ -53,7 +54,7 @@ Règles :
 4. **Gérer l'existant d'abord** : pour chaque position, le stop doit-il être resserré ? L'objectif ajusté ? La thèse est-elle invalidée (sortie anticipée) ?
 5. **Chercher une opportunité ensuite**, seulement si le budget le permet. Exiger au moins **3 signaux indépendants concordants** parmi : tendance, niveau technique, momentum (RSI/MACD), volume, dérivés/sentiment, actualité. Configurations privilégiées : repli sur support ou moyenne mobile dans une tendance haussière ; cassure avec volume ; retournement après capitulation **confirmé** par une clôture.
 6. **Dimensionner** selon la section 2 et vérifier chaque règle.
-7. **Enregistrer** le conseil, mettre à jour les alarmes de prix (`config/alerts.json`) et prévenir Quentin.
+7. **Enregistrer** le conseil, mettre à jour les alarmes de prix (`config/alerts.json`) et prévenir Quentin, en lui donnant le stop loss et le take profit à régler dans l'app.
 
 ## 5. Format d'un conseil
 
@@ -64,8 +65,8 @@ Règles :
 | Ordre | au marché maintenant · au marché quand l'alarme du niveau X sonne |
 | Entrée | prix de référence (et zone acceptable : au-delà, ne pas entrer) |
 | Montant | en $, arrondi |
-| Stop (alarme) | prix, et pourquoi ce niveau |
-| Objectif (alarme) | prix, et pourquoi ce niveau |
+| Stop | stop loss à régler dans l'app (ou niveau surveillé s'il est au-dessus de l'entrée), et pourquoi ce niveau |
+| Objectif | take profit à régler dans l'app, et pourquoi ce niveau |
 | Risque | en $, en % du budget, rapport gain/risque |
 | Confiance | faible · moyenne · élevée |
 | Raisonnement | 2 à 4 phrases, signaux concordants cités |
