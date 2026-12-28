@@ -1,10 +1,20 @@
 {
- "genere_le": "2026-12-28T11:52:40Z",
+ "genere_le": "2026-12-28T17:52:40Z",
  "evenements": [
+  {
+   "quand_utc": "2026-12-28T14:30:00Z",
+   "quand_bruxelles": "28/12 15:30",
+   "dans_heures": -3.4,
+   "pays": "USD",
+   "evenement": "President Trump Speaks",
+   "impact": "moyen",
+   "prevision": null,
+   "precedent": null
+  },
   {
    "quand_utc": "2026-12-30T19:00:00Z",
    "quand_bruxelles": "30/12 20:00",
-   "dans_heures": 55.1,
+   "dans_heures": 49.1,
    "pays": "USD",
    "evenement": "FOMC Meeting Minutes",
    "impact": "élevé",
