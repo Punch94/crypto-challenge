@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-29T06:52:52Z",
+ "genere_le": "2026-12-29T06:57:10Z",
  "articles": [
   {
    "titre": "Aave DAO Approves Up to 39,639 ETH to Clear Remaining Kelp Exploit Debt",
@@ -23,7 +23,7 @@
     "securite"
    ],
    "couverture": 3,
-   "age_heures": 5.3,
+   "age_heures": 5.4,
    "score": 15.0,
    "publie_iso": "2026-12-29T01:34:00Z"
   },
@@ -45,18 +45,18 @@
     "regulation"
    ],
    "couverture": 2,
-   "age_heures": 0.7,
+   "age_heures": 0.8,
    "score": 12.0,
    "publie_iso": "2026-12-29T06:09:06Z"
   },
   {
    "titre": "Japanese Yen trades vulnerable against US Dollar, FOMC minutes in focus",
    "resume": "Japanese Yen trades vulnerable against US Dollar, FOMC minutes in focus www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVXZOWG1PRVV1dHBwLVV1MkozdEdtTU9Vci1ZYURWZVVmR25IMTRWdTVGalhNeElmdTZZWXJheTd3dTV6N0FKckw4MHhIbGZDbmtFVXRGc08wajZsbWtVOTNnaHBmZjdmS3lhSzNIV0xEOWNleHlRbFZSWVdBdDFPcFZWcjNtT3pBZHpTYlYtSEkta2FTMlhzU3pBQTlWTmFFMF9rWkl5T1NXQWM2QVl5UFBkTk5HOU9neHJzOEk4SUtzbUUyMDhMb2xIN1F0QkZoSkE?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWklETmkteklPUzhHLURkbWtNcXc5T2F1X3BkWTBNZm9GdjhRc0gzSjVITTZuelp0QUVqWjNFc3JSWFNENlFnWnlWV25tNy1WTW1jSVBsWVVsZEE5b2pmcUlJb3k1cFRDU1ltNjNmdjJvNkxZQXhSLTJWZlRmX3ZpOWtvTjFfQmQwNE5BTlR5THdxVjBGVWk4RkpDS2syMy1HQ2F2a1NHR3RiU1RMV293TFBxU3Z0Szg5WU93MXFQMmpyUTlrWUZrc2hleGhsWUNLVGxXN293?oc=5",
    "source": "www.tmgm.com",
    "flux": "Google News macro",
    "type_source": "agregateur",
-   "publie": 1798527252.0,
+   "publie": 1798527379.0,
    "sources": [
     "www.tmgm.com"
    ],
@@ -67,9 +67,9 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": -0.0,
+   "age_heures": 0.0,
    "score": 10.0,
-   "publie_iso": "2026-12-29T06:54:12Z"
+   "publie_iso": "2026-12-29T06:56:19Z"
   },
   {
    "titre": "BitOK Says Coinbase Hacker Tested Exchanges for 19 Months Before Exploit: 7 outlets compared",
@@ -88,7 +88,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 0.5,
+   "age_heures": 0.6,
    "score": 10.0,
    "publie_iso": "2026-12-29T06:20:04Z"
   },
@@ -109,7 +109,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 0.6,
+   "age_heures": 0.7,
    "score": 10.0,
    "publie_iso": "2026-12-29T06:14:00Z"
   },
@@ -130,7 +130,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 0.8,
+   "age_heures": 0.9,
    "score": 10.0,
    "publie_iso": "2026-12-29T06:02:07Z"
   },
@@ -194,9 +194,30 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 1.9,
+   "age_heures": 2.0,
    "score": 10.0,
    "publie_iso": "2026-12-29T04:57:30Z"
+  },
+  {
+   "titre": "U.S. 10-year yield is on track to end the year above 5% for the first time since 2001",
+   "resume": "U.S. 10-year yield is on track to end the year above 5% for the first time since 2001 CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcTY2YmwtaUl6WXZhZHhOOFhjOHR5VlVhaEt6Yk5nMzdQMXBlTnEzaFQwMzhTWS11SzdsX2RtTjBIcnJIVFFWb1A3UmtsUThyTzBaTzBhTW8tdVZJUWlLUGVBMFo1RVJXVkdhSXV5SFpLWFZMcEFpLVFEUV80OG9zMGF2NFBEbmNBLTBJTTloM0Z6STBETGpaYlg4UkFZR0FYcUI2cXVSTHZsMnJyaG1lRFNJT1kzZlBEek9xU3VjdmNkRldvUlE?oc=5",
+   "source": "CoinDesk",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1798527328.0,
+   "sources": [
+    "CoinDesk"
+   ],
+   "id": "3c4212fd5362",
+   "cryptos": [],
+   "categories": [
+    "macro"
+   ],
+   "couverture": 1,
+   "age_heures": 0.0,
+   "score": 8.0,
+   "publie_iso": "2026-12-29T06:55:28Z"
   },
   {
    "titre": "South Korea’s Blockchain Waiver Plan Excludes Stablecoins",
@@ -216,7 +237,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 0.5,
+   "age_heures": 0.6,
    "score": 8.0,
    "publie_iso": "2026-12-29T06:22:49Z"
   },
@@ -238,7 +259,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 1.8,
+   "age_heures": 1.9,
    "score": 8.0,
    "publie_iso": "2026-12-29T05:03:02Z"
   },
@@ -262,7 +283,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 2.0,
+   "age_heures": 2.1,
    "score": 7.5,
    "publie_iso": "2026-12-29T04:52:00Z"
   },
@@ -285,7 +306,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.4,
+   "age_heures": 5.5,
    "score": 7.5,
    "publie_iso": "2026-12-29T01:30:00Z"
   },
@@ -306,7 +327,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.4,
+   "age_heures": 5.5,
    "score": 7.5,
    "publie_iso": "2026-12-29T01:26:05Z"
   },
@@ -327,7 +348,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 5.7,
+   "age_heures": 5.8,
    "score": 7.5,
    "publie_iso": "2026-12-29T01:08:53Z"
   },
@@ -352,7 +373,7 @@
     "securite"
    ],
    "couverture": 2,
-   "age_heures": 8.4,
+   "age_heures": 8.5,
    "score": 7.5,
    "publie_iso": "2026-12-28T22:27:00Z"
   },
@@ -374,20 +395,20 @@
     "securite"
    ],
    "couverture": 2,
-   "age_heures": 16.7,
+   "age_heures": 16.8,
    "score": 7.5,
    "publie_iso": "2026-12-28T14:10:44Z"
   },
   {
    "titre": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On?",
-   "resume": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWUdOSmR4ZzJwYWhvQmdOQ3JtT1huZnJveFliTUhjREt2UUNPb1ZUa0lORlFJUXVLekV1QURjN3BJc3I3aENFaGlLRno2UE4xWmFSd1JuWUE2SGQzdGhiMnk1V1Ztc0l1WWVrRy14aVQ5cVk4M3FscGRaWjUxWFkzdnZlRW1sRXY3VzdjbFZaSmZyVW9yLW5SY2hvR0pEQ2gtWmZFWHBwbU4yX3ZtdjlnU0dCaE4wY0tLQ0dfYk96YUQyNGI0NTYyQllvNnZmcEc3dkZlMzZ6TmJpVllKZUVJU1dkOA?oc=5",
-   "source": "TradingView",
+   "resume": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On? Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
+   "source": "Yahoo Finance",
    "flux": "Google News crypto",
    "type_source": "agregateur",
-   "publie": 1798526460.0,
+   "publie": 1798526496.0,
    "sources": [
-    "TradingView"
+    "Yahoo Finance"
    ],
    "id": "03b570363826",
    "cryptos": [
@@ -397,9 +418,9 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 0.2,
+   "age_heures": 0.3,
    "score": 6.0,
-   "publie_iso": "2026-12-29T06:41:00Z"
+   "publie_iso": "2026-12-29T06:41:36Z"
   },
   {
    "titre": "21Shares announces staking rewards for five crypto ETFs",
@@ -418,7 +439,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 0.3,
+   "age_heures": 0.4,
    "score": 6.0,
    "publie_iso": "2026-12-29T06:33:45Z"
   },
@@ -441,7 +462,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 0.5,
+   "age_heures": 0.6,
    "score": 6.0,
    "publie_iso": "2026-12-29T06:22:00Z"
   },
@@ -462,7 +483,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 0.7,
+   "age_heures": 0.8,
    "score": 6.0,
    "publie_iso": "2026-12-29T06:10:25Z"
   },
@@ -485,7 +506,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 0.9,
+   "age_heures": 1.0,
    "score": 6.0,
    "publie_iso": "2026-12-29T05:57:34Z"
   },
@@ -508,7 +529,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 1.8,
+   "age_heures": 1.9,
    "score": 6.0,
    "publie_iso": "2026-12-29T05:06:01Z"
   },
@@ -529,7 +550,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 2.2,
+   "age_heures": 2.3,
    "score": 6.0,
    "publie_iso": "2026-12-29T04:40:54Z"
   },
@@ -550,7 +571,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 2.2,
+   "age_heures": 2.3,
    "score": 6.0,
    "publie_iso": "2026-12-29T04:40:33Z"
   },
@@ -571,7 +592,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 2.2,
+   "age_heures": 2.3,
    "score": 6.0,
    "publie_iso": "2026-12-29T04:39:19Z"
   },
@@ -592,7 +613,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 2.8,
+   "age_heures": 2.9,
    "score": 6.0,
    "publie_iso": "2026-12-29T04:03:00Z"
   },
@@ -636,7 +657,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 3.3,
+   "age_heures": 3.4,
    "score": 6.0,
    "publie_iso": "2026-12-29T03:33:20Z"
   },
@@ -678,7 +699,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 4.5,
+   "age_heures": 4.6,
    "score": 6.0,
    "publie_iso": "2026-12-29T02:20:00Z"
   },
@@ -699,7 +720,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 4.6,
+   "age_heures": 4.7,
    "score": 6.0,
    "publie_iso": "2026-12-29T02:14:00Z"
   },
@@ -741,7 +762,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 5.3,
+   "age_heures": 5.4,
    "score": 6.0,
    "publie_iso": "2026-12-29T01:35:00Z"
   },
@@ -763,7 +784,7 @@
     "regulation"
    ],
    "couverture": 2,
-   "age_heures": 12.1,
+   "age_heures": 12.2,
    "score": 6.0,
    "publie_iso": "2026-12-28T18:45:16Z"
   },
@@ -785,7 +806,7 @@
     "regulation"
    ],
    "couverture": 2,
-   "age_heures": 18.6,
+   "age_heures": 18.7,
    "score": 6.0,
    "publie_iso": "2026-12-28T12:18:04Z"
   },
@@ -809,7 +830,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 6.5,
+   "age_heures": 6.6,
    "score": 5.0,
    "publie_iso": "2026-12-29T00:20:45Z"
   },
@@ -830,7 +851,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 8.4,
+   "age_heures": 8.5,
    "score": 5.0,
    "publie_iso": "2026-12-28T22:30:00Z"
   },
@@ -851,7 +872,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 9.6,
+   "age_heures": 9.7,
    "score": 5.0,
    "publie_iso": "2026-12-28T21:14:45Z"
   },
@@ -872,7 +893,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 10.1,
+   "age_heures": 10.2,
    "score": 5.0,
    "publie_iso": "2026-12-28T20:46:02Z"
   },
@@ -895,7 +916,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 11.1,
+   "age_heures": 11.2,
    "score": 5.0,
    "publie_iso": "2026-12-28T19:45:00Z"
   },
@@ -917,7 +938,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 11.7,
+   "age_heures": 11.8,
    "score": 5.0,
    "publie_iso": "2026-12-28T19:11:33Z"
   },
@@ -938,7 +959,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 11.8,
+   "age_heures": 11.9,
    "score": 5.0,
    "publie_iso": "2026-12-28T19:05:00Z"
   },
@@ -959,7 +980,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 12.2,
+   "age_heures": 12.3,
    "score": 5.0,
    "publie_iso": "2026-12-28T18:40:05Z"
   },
@@ -1047,7 +1068,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 14.8,
+   "age_heures": 14.9,
    "score": 5.0,
    "publie_iso": "2026-12-28T16:03:41Z"
   },
@@ -1070,7 +1091,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 14.9,
+   "age_heures": 15.0,
    "score": 5.0,
    "publie_iso": "2026-12-28T15:58:29Z"
   },
@@ -1093,7 +1114,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 15.1,
+   "age_heures": 15.2,
    "score": 5.0,
    "publie_iso": "2026-12-28T15:44:00Z"
   },
@@ -1135,7 +1156,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 17.8,
+   "age_heures": 17.9,
    "score": 5.0,
    "publie_iso": "2026-12-28T13:02:24Z"
   },
@@ -1156,7 +1177,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 18.0,
+   "age_heures": 18.1,
    "score": 5.0,
    "publie_iso": "2026-12-28T12:53:28Z"
   },
@@ -1177,7 +1198,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 18.3,
+   "age_heures": 18.4,
    "score": 5.0,
    "publie_iso": "2026-12-28T12:33:09Z"
   },
@@ -1198,7 +1219,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 18.6,
+   "age_heures": 18.7,
    "score": 5.0,
    "publie_iso": "2026-12-28T12:16:09Z"
   },
@@ -1219,7 +1240,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 20.1,
+   "age_heures": 20.2,
    "score": 5.0,
    "publie_iso": "2026-12-28T10:48:00Z"
   },
@@ -1240,7 +1261,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 21.0,
+   "age_heures": 21.1,
    "score": 5.0,
    "publie_iso": "2026-12-28T09:51:23Z"
   },
@@ -1261,7 +1282,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 21.1,
+   "age_heures": 21.2,
    "score": 5.0,
    "publie_iso": "2026-12-28T09:45:52Z"
   },
@@ -1282,7 +1303,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 22.8,
+   "age_heures": 22.9,
    "score": 5.0,
    "publie_iso": "2026-12-28T08:05:24Z"
   },
@@ -1305,7 +1326,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 3.1,
+   "age_heures": 3.2,
    "score": 4.5,
    "publie_iso": "2026-12-29T03:45:00Z"
   },
@@ -1328,7 +1349,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 3.6,
+   "age_heures": 3.7,
    "score": 4.5,
    "publie_iso": "2026-12-29T03:16:11Z"
   },
@@ -1351,7 +1372,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 4.3,
+   "age_heures": 4.4,
    "score": 4.5,
    "publie_iso": "2026-12-29T02:34:10Z"
   },
@@ -1397,7 +1418,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 5.9,
+   "age_heures": 6.0,
    "score": 4.5,
    "publie_iso": "2026-12-29T01:00:01Z"
   },
@@ -1418,7 +1439,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 6.1,
+   "age_heures": 6.2,
    "score": 4.0,
    "publie_iso": "2026-12-29T00:44:06Z"
   },
@@ -1439,7 +1460,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 7.7,
+   "age_heures": 7.8,
    "score": 4.0,
    "publie_iso": "2026-12-28T23:11:41Z"
   },
@@ -1481,7 +1502,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 8.0,
+   "age_heures": 8.1,
    "score": 4.0,
    "publie_iso": "2026-12-28T22:50:33Z"
   },
@@ -1502,30 +1523,9 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 8.2,
+   "age_heures": 8.3,
    "score": 4.0,
    "publie_iso": "2026-12-28T22:37:54Z"
-  },
-  {
-   "titre": "Silver forecast ahead of FOMC and CPI: XAG/USD tests key resistance",
-   "resume": "Silver forecast ahead of FOMC and CPI: XAG/USD tests key resistance Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR280RzFCbHJGOGlITEdWUWE5cmpQYUstcWVOQkJDRHFoVktOalhIVjF1d25UbVNkSWpYVEdiTlpOSnV2VXlWdVJJUDdWY2NaQ1ZQei1XRGdlNTNtTzlybjNtd0xGS0ZrMFBocTAtcGxzRDBHYV9MR1VYMDRZLWtlZmJVZmkzVTZvdFU2alNWZ1JWZVE1T3VBaDJlSDRkVUMwVlk0Qy1oWnhfUUVqOUlZNGo0VQ?oc=5",
-   "source": "Forex.com",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1798496560.0,
-   "sources": [
-    "Forex.com"
-   ],
-   "id": "82bfc7b565c7",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 8.5,
-   "score": 4.0,
-   "publie_iso": "2026-12-28T22:22:40Z"
   },
   {
    "titre": "Here’s what happened in crypto today",
@@ -1546,7 +1546,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 8.9,
+   "age_heures": 9.0,
    "score": 4.0,
    "publie_iso": "2026-12-28T21:59:07Z"
   },
@@ -1568,7 +1568,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 9.9,
+   "age_heures": 10.0,
    "score": 4.0,
    "publie_iso": "2026-12-28T20:58:37Z"
   },
@@ -1589,7 +1589,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 10.0,
+   "age_heures": 10.1,
    "score": 4.0,
    "publie_iso": "2026-12-28T20:52:32Z"
   },
@@ -1613,7 +1613,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 10.3,
+   "age_heures": 10.4,
    "score": 4.0,
    "publie_iso": "2026-12-28T20:34:24Z"
   },
@@ -1634,7 +1634,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 10.4,
+   "age_heures": 10.5,
    "score": 4.0,
    "publie_iso": "2026-12-28T20:29:52Z"
   },
@@ -1658,7 +1658,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 11.7,
+   "age_heures": 11.8,
    "score": 4.0,
    "publie_iso": "2026-12-28T19:11:19Z"
   },
@@ -1681,7 +1681,7 @@
     "tresorerie"
    ],
    "couverture": 3,
-   "age_heures": 12.3,
+   "age_heures": 12.4,
    "score": 4.0,
    "publie_iso": "2026-12-28T18:33:20Z"
   },
@@ -1703,7 +1703,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 12.7,
+   "age_heures": 12.8,
    "score": 4.0,
    "publie_iso": "2026-12-28T18:11:41Z"
   },
@@ -1724,7 +1724,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 13.1,
+   "age_heures": 13.2,
    "score": 4.0,
    "publie_iso": "2026-12-28T17:44:53Z"
   },
@@ -1745,7 +1745,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 13.7,
+   "age_heures": 13.8,
    "score": 4.0,
    "publie_iso": "2026-12-28T17:10:58Z"
   },
@@ -1790,30 +1790,9 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 14.2,
+   "age_heures": 14.3,
    "score": 4.0,
    "publie_iso": "2026-12-28T16:39:33Z"
-  },
-  {
-   "titre": "US Dollar Rises as Yen Hits 5-Month Low",
-   "resume": "US Dollar Rises as Yen Hits 5-Month Low Markets.com",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KQmo1Y3F0eUZIRTc5WmJGQmFyejlzSmNQVFVGemVuTXc0eWc3OC1IRmFFVDhSWnRjWl9fSXpyTWlsNDZvZVY3bnNZdlhLREE5RGx6WHFBd0xTQ2xYUE9QeERkeDhHaUtOQ2gxdmhwZTM1N3NXeU1zNg?oc=5",
-   "source": "Markets.com",
-   "flux": "Google News macro",
-   "type_source": "agregateur",
-   "publie": 1798473660.0,
-   "sources": [
-    "Markets.com"
-   ],
-   "id": "5d543d4a1a5b",
-   "cryptos": [],
-   "categories": [
-    "macro"
-   ],
-   "couverture": 1,
-   "age_heures": 14.9,
-   "score": 4.0,
-   "publie_iso": "2026-12-28T16:01:00Z"
   },
   {
    "titre": "FOMC meeting schedule 2027: When is the next Fed interest rate decision?",
@@ -1853,7 +1832,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 17.0,
+   "age_heures": 17.1,
    "score": 4.0,
    "publie_iso": "2026-12-28T13:54:03Z"
   },
@@ -1874,7 +1853,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 18.0,
+   "age_heures": 18.1,
    "score": 4.0,
    "publie_iso": "2026-12-28T12:51:00Z"
   },
@@ -1916,7 +1895,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 18.4,
+   "age_heures": 18.5,
    "score": 4.0,
    "publie_iso": "2026-12-28T12:29:52Z"
   },
@@ -1959,7 +1938,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 19.1,
+   "age_heures": 19.2,
    "score": 4.0,
    "publie_iso": "2026-12-28T11:45:40Z"
   },
@@ -1980,7 +1959,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 21.1,
+   "age_heures": 21.2,
    "score": 4.0,
    "publie_iso": "2026-12-28T09:47:46Z"
   },
@@ -2001,7 +1980,7 @@
     "macro"
    ],
    "couverture": 1,
-   "age_heures": 21.8,
+   "age_heures": 21.9,
    "score": 4.0,
    "publie_iso": "2026-12-28T09:06:02Z"
   },
@@ -2067,7 +2046,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 4.8,
+   "age_heures": 4.9,
    "score": 3.0,
    "publie_iso": "2026-12-29T02:02:34Z"
   },
@@ -2090,7 +2069,7 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 5.5,
+   "age_heures": 5.6,
    "score": 3.0,
    "publie_iso": "2026-12-29T01:20:51Z"
   },
@@ -2114,7 +2093,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 7.2,
+   "age_heures": 7.3,
    "score": 3.0,
    "publie_iso": "2026-12-28T23:38:57Z"
   },
@@ -2160,7 +2139,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 8.6,
+   "age_heures": 8.7,
    "score": 3.0,
    "publie_iso": "2026-12-28T22:16:02Z"
   },
@@ -2228,7 +2207,7 @@
     "listing"
    ],
    "couverture": 2,
-   "age_heures": 11.2,
+   "age_heures": 11.3,
    "score": 3.0,
    "publie_iso": "2026-12-28T19:40:06Z"
   },
@@ -2251,7 +2230,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 11.6,
+   "age_heures": 11.7,
    "score": 3.0,
    "publie_iso": "2026-12-28T19:17:10Z"
   },
@@ -2274,7 +2253,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 14.6,
+   "age_heures": 14.7,
    "score": 3.0,
    "publie_iso": "2026-12-28T16:17:17Z"
   },
@@ -2295,7 +2274,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 17.3,
+   "age_heures": 17.4,
    "score": 3.0,
    "publie_iso": "2026-12-28T13:33:40Z"
   },
@@ -2318,7 +2297,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 18.1,
+   "age_heures": 18.2,
    "score": 3.0,
    "publie_iso": "2026-12-28T12:45:42Z"
   },
@@ -2339,7 +2318,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 18.6,
+   "age_heures": 18.7,
    "score": 3.0,
    "publie_iso": "2026-12-28T12:14:26Z"
   },
@@ -2360,7 +2339,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 19.7,
+   "age_heures": 19.8,
    "score": 3.0,
    "publie_iso": "2026-12-28T11:10:07Z"
   },
@@ -2382,7 +2361,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 19.7,
+   "age_heures": 19.8,
    "score": 3.0,
    "publie_iso": "2026-12-28T11:08:48Z"
   },
@@ -2428,7 +2407,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 23.1,
+   "age_heures": 23.2,
    "score": 3.0,
    "publie_iso": "2026-12-28T07:43:56Z"
   },
@@ -2451,7 +2430,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 23.5,
+   "age_heures": 23.6,
    "score": 3.0,
    "publie_iso": "2026-12-28T07:19:57Z"
   },
@@ -2472,7 +2451,7 @@
     "etf"
    ],
    "couverture": 1,
-   "age_heures": 23.7,
+   "age_heures": 23.8,
    "score": 3.0,
    "publie_iso": "2026-12-28T07:11:35Z"
   },
@@ -2493,7 +2472,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 25.8,
+   "age_heures": 25.9,
    "score": 3.0,
    "publie_iso": "2026-12-28T05:05:01Z"
   },
@@ -2518,7 +2497,7 @@
     "flux_marche"
    ],
    "couverture": 1,
-   "age_heures": 29.2,
+   "age_heures": 29.3,
    "score": 3.0,
    "publie_iso": "2026-12-28T01:41:23Z"
   },
@@ -2539,7 +2518,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 30.6,
+   "age_heures": 30.7,
    "score": 3.0,
    "publie_iso": "2026-12-28T00:17:37Z"
   },
@@ -2581,7 +2560,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 32.6,
+   "age_heures": 32.7,
    "score": 3.0,
    "publie_iso": "2026-12-27T22:15:00Z"
   },
@@ -2602,7 +2581,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 33.4,
+   "age_heures": 33.5,
    "score": 3.0,
    "publie_iso": "2026-12-27T21:27:22Z"
   },
@@ -2624,7 +2603,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 34.5,
+   "age_heures": 34.6,
    "score": 3.0,
    "publie_iso": "2026-12-27T20:23:47Z"
   },
@@ -2645,7 +2624,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 36.4,
+   "age_heures": 36.5,
    "score": 3.0,
    "publie_iso": "2026-12-27T18:29:35Z"
   },
@@ -2666,7 +2645,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 36.9,
+   "age_heures": 37.0,
    "score": 3.0,
    "publie_iso": "2026-12-27T18:00:00Z"
   },
@@ -2687,7 +2666,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 42.5,
+   "age_heures": 42.6,
    "score": 3.0,
    "publie_iso": "2026-12-27T12:21:12Z"
   },
@@ -2708,7 +2687,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 45.1,
+   "age_heures": 45.2,
    "score": 3.0,
    "publie_iso": "2026-12-27T09:45:14Z"
   },
@@ -2729,7 +2708,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 46.5,
+   "age_heures": 46.6,
    "score": 3.0,
    "publie_iso": "2026-12-27T08:22:26Z"
   },
@@ -2750,7 +2729,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 46.7,
+   "age_heures": 46.8,
    "score": 3.0,
    "publie_iso": "2026-12-27T08:08:59Z"
   },
@@ -2771,7 +2750,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 46.8,
+   "age_heures": 46.9,
    "score": 3.0,
    "publie_iso": "2026-12-27T08:03:43Z"
   },
@@ -2792,7 +2771,7 @@
     "securite"
    ],
    "couverture": 1,
-   "age_heures": 47.7,
+   "age_heures": 47.8,
    "score": 3.0,
    "publie_iso": "2026-12-27T07:10:00Z"
   },
@@ -2897,7 +2876,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 47.7,
+   "age_heures": 47.8,
    "score": 2.4,
    "publie_iso": "2026-12-27T07:08:53Z"
   },
@@ -2918,7 +2897,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 57.5,
+   "age_heures": 57.6,
    "score": 2.4,
    "publie_iso": "2026-12-26T21:23:08Z"
   },
@@ -2940,7 +2919,7 @@
     "stablecoin"
    ],
    "couverture": 1,
-   "age_heures": 60.9,
+   "age_heures": 61.0,
    "score": 2.4,
    "publie_iso": "2026-12-26T18:00:00Z"
   },
@@ -2961,7 +2940,7 @@
     "regulation"
    ],
    "couverture": 1,
-   "age_heures": 66.9,
+   "age_heures": 67.0,
    "score": 2.4,
    "publie_iso": "2026-12-26T12:00:00Z"
   },
@@ -2981,7 +2960,7 @@
    "cryptos": [],
    "categories": [],
    "couverture": 2,
-   "age_heures": 3.9,
+   "age_heures": 4.0,
    "score": 2.25,
    "publie_iso": "2026-12-29T02:59:51Z"
   },
@@ -3003,7 +2982,7 @@
    ],
    "categories": [],
    "couverture": 2,
-   "age_heures": 5.1,
+   "age_heures": 5.2,
    "score": 2.25,
    "publie_iso": "2026-12-29T01:44:27Z"
   },
@@ -3024,9 +3003,28 @@
    ],
    "categories": [],
    "couverture": 1,
-   "age_heures": 0.7,
+   "age_heures": 0.8,
    "score": 2.0,
    "publie_iso": "2026-12-29T06:10:35Z"
+  },
+  {
+   "titre": "GBP/USD Price Forecast: Technical setup points to bearish continuation",
+   "resume": "GBP/USD Price Forecast: Technical setup points to bearish continuation www.tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbXpxeEhmMFVBdzZXZWJTOWhhQjQ1LWxkcDhEa3dlNmc0VHVwMC1aSEpZQWhzUEJKRkFqZkdwdTItaUhNM1htRjhFRTZOZU1KeU9FMDZJU3AzM05RV01vaENIc2xZQm5nZ2ZGcVRCbGdIYlAxQ0hGNXNQS082OEY0X2dkcmE3NzhRNDVzZzhrZmNfWlVyRi1HX2dRbzNnRWp5Um16cGlEeFNKbFJMTk1PU2hlcTdqWkppSXVrTDJmdFJwbEJDN0lTaFZsVjh3cEtndG9ENg?oc=5",
+   "source": "www.tmgm.com",
+   "flux": "Google News macro",
+   "type_source": "agregateur",
+   "publie": 1798524614.0,
+   "sources": [
+    "www.tmgm.com"
+   ],
+   "id": "c6e79fe65953",
+   "cryptos": [],
+   "categories": [],
+   "couverture": 1,
+   "age_heures": 0.8,
+   "score": 2.0,
+   "publie_iso": "2026-12-29T06:10:14Z"
   },
   {
    "titre": "Bitcoin climbs above $49,000 as Asia stocks rebound, but spot demand lags",
@@ -3045,7 +3043,7 @@
    ],
    "categories": [],
    "couverture": 1,
-   "age_heures": 0.8,
+   "age_heures": 0.9,
    "score": 2.0,
    "publie_iso": "2026-12-29T06:05:07Z"
   },
@@ -3066,7 +3064,7 @@
    ],
    "categories": [],
    "couverture": 1,
-   "age_heures": 0.9,
+   "age_heures": 1.0,
    "score": 2.0,
    "publie_iso": "2026-12-29T05:58:00Z"
   },
@@ -3087,7 +3085,7 @@
    ],
    "categories": [],
    "couverture": 1,
-   "age_heures": 1.0,
+   "age_heures": 1.1,
    "score": 2.0,
    "publie_iso": "2026-12-29T05:52:00Z"
   },
@@ -3110,7 +3108,7 @@
    ],
    "categories": [],
    "couverture": 1,
-   "age_heures": 1.7,
+   "age_heures": 1.8,
    "score": 2.0,
    "publie_iso": "2026-12-29T05:10:02Z"
   },
@@ -3152,33 +3150,9 @@
     "listing"
    ],
    "couverture": 1,
-   "age_heures": 7.5,
+   "age_heures": 7.6,
    "score": 2.0,
    "publie_iso": "2026-12-28T23:21:32Z"
-  },
-  {
-   "titre": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
-   "resume": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2d6S24zSkFneW1Rek1HWlBjUjdZZ1BNZTVlbzFDeU0wTVNZcjR4b2RPTzZFRzhuU2wxM1huSmgzVklkUjBuZU9pNTdZNHlGT0ZXb2YyTVI2S1RpUi1wVmJOU2JQX1hpRW1WczVEdmd2cWlici1rTVc4cDJ3YThDSTZ6ZWtIRGN6a3ljV1dfNjcxN3hjQWc?oc=5",
-   "source": "Yahoo Finance",
-   "flux": "Google News crypto",
-   "type_source": "agregateur",
-   "publie": 1798497998.0,
-   "sources": [
-    "Yahoo Finance",
-    "Nasdaq",
-    "The Motley Fool"
-   ],
-   "id": "e11b2ba92946",
-   "cryptos": [
-    "BTC",
-    "ETH"
-   ],
-   "categories": [],
-   "couverture": 3,
-   "age_heures": 8.1,
-   "score": 2.0,
-   "publie_iso": "2026-12-28T22:46:38Z"
   },
   {
    "titre": "Michael Saylor’s Strategy Pauses Bitcoin Buying",
@@ -3199,7 +3173,7 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 8.2,
+   "age_heures": 8.3,
    "score": 2.0,
    "publie_iso": "2026-12-28T22:39:00Z"
   },
@@ -3266,9 +3240,32 @@
     "tresorerie"
    ],
    "couverture": 1,
-   "age_heures": 11.0,
+   "age_heures": 11.1,
    "score": 2.0,
    "publie_iso": "2026-12-28T19:51:53Z"
+  },
+  {
+   "titre": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”",
+   "resume": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin” Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRjFWbm90eDVLUWZaUXoxVHhEY1F1U09rY0k5ZmZEUHl2V1dWUURpU3FMbm11dWYwS0VyR2ZGc0RJT21rOFpwV0ExWHM0Q0RoQ0ZwY0Q4ZHhuQzV4VWlycWhyMm1WSVBSNERNUk1nWHBpU0IxTm9tRXVZTldybi00R2RpOTRjQ0VFUl9mMU1pRnpZVEljTVV0UHVCMHY?oc=5",
+   "source": "Yahoo Finance",
+   "flux": "Google News crypto",
+   "type_source": "agregateur",
+   "publie": 1798479219.0,
+   "sources": [
+    "Yahoo Finance"
+   ],
+   "id": "f9fd0b67e044",
+   "cryptos": [
+    "BTC"
+   ],
+   "categories": [
+    "tresorerie"
+   ],
+   "couverture": 1,
+   "age_heures": 13.4,
+   "score": 2.0,
+   "publie_iso": "2026-12-28T17:33:39Z"
   }
  ]
 }
