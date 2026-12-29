@@ -35,26 +35,26 @@
       "expire_utc": "2027-01-03T12:00:00Z"
     },
     {
-      "id": "BTC-info-sous-47100-2812",
+      "id": "BTC-info-sous-47600-2912",
       "symbole": "BTC",
       "condition": "sous",
-      "niveau": 47100,
+      "niveau": 47600,
       "type": "info",
-      "message": "BTC sous 47 100 $ (zone de support) : rien à faire, l'IA réévalue un éventuel achat au prochain passage.",
+      "message": "BTC sous 47 600 $ (cassure du plus bas de lundi) : rien à faire, ta position ETH reste protégée par son stop loss ; l'IA réévalue au prochain passage.",
       "active": true,
-      "cree_ts": 1798441109,
-      "expire_utc": "2026-12-29T12:00:00Z"
+      "cree_ts": 1798527413,
+      "expire_utc": "2026-12-31T07:00:00Z"
     },
     {
-      "id": "BTC-info-dessus-50400-2812",
+      "id": "BTC-info-dessus-50400-2912",
       "symbole": "BTC",
       "condition": "au-dessus",
       "niveau": 50400,
       "type": "info",
       "message": "BTC au-dessus de 50 400 $ (au-delà du sommet du 27/12) : rien à faire, l'IA réévalue au prochain passage.",
       "active": true,
-      "cree_ts": 1798441109,
-      "expire_utc": "2026-12-29T12:00:00Z"
+      "cree_ts": 1798527413,
+      "expire_utc": "2026-12-31T07:00:00Z"
     }
   ]
 }
