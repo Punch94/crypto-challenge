@@ -24,36 +24,36 @@
       "expire_utc": "2027-01-03T12:00:00Z"
     },
     {
-      "id": "ETH-info-dessus-1650-2512",
+      "id": "ETH-stop-sous-1590-3112",
       "symbole": "ETH",
-      "condition": "au-dessus",
-      "niveau": 1650,
-      "type": "info",
-      "message": "ETH au-dessus de 1 650 $ : garde ta position, l'IA resserrera le stop sous le dernier pivot à son prochain passage.",
+      "condition": "sous",
+      "niveau": 1590,
+      "type": "stop",
+      "message": "ETH sous 1 590 $ (stop surveillé) : vends ta position ETH au marché maintenant, puis clique « Fermée » dans le tableau de bord.",
       "active": true,
-      "cree_ts": 1798199779,
-      "expire_utc": "2027-01-03T12:00:00Z"
+      "cree_ts": 1798700220,
+      "expire_utc": "2027-01-07T12:00:00Z"
     },
     {
-      "id": "BTC-info-sous-47600-2912",
+      "id": "BTC-entree-sous-49750-3112",
       "symbole": "BTC",
       "condition": "sous",
-      "niveau": 47600,
-      "type": "info",
-      "message": "BTC sous 47 600 $ (cassure du plus bas de lundi) : rien à faire, ta position ETH reste protégée par son stop loss ; l'IA réévalue au prochain passage.",
+      "niveau": 49750,
+      "type": "entree",
+      "message": "BTC sous 49 750 $ : si le prix de l'app est entre 49 400 et 49 800 $, achète 215 $ de BTC au marché, stop loss 48 100 $ et take profit 54 000 $ dans l'app. Hors zone : n'achète pas.",
       "active": true,
-      "cree_ts": 1798527413,
+      "cree_ts": 1798700220,
       "expire_utc": "2027-01-01T07:00:00Z"
     },
     {
-      "id": "BTC-info-dessus-50400-2912",
+      "id": "BTC-info-sous-49400-3112",
       "symbole": "BTC",
-      "condition": "au-dessus",
-      "niveau": 50400,
+      "condition": "sous",
+      "niveau": 49400,
       "type": "info",
-      "message": "BTC au-dessus de 50 400 $ (au-delà du sommet du 27/12) : rien à faire, l'IA réévalue au prochain passage.",
+      "message": "BTC sous 49 400 $ : n'achète pas de BTC (conseil caduc, stop trop proche). Ta position ETH garde son stop loss.",
       "active": true,
-      "cree_ts": 1798527413,
+      "cree_ts": 1798700220,
       "expire_utc": "2027-01-01T07:00:00Z"
     }
   ]
