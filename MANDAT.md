@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1.3 — 25 décembre 2026 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.4 — 31 décembre 2026 (shorts autorisés sans levier, validé par Quentin). Version 1.3 du 25/12 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -12,7 +12,7 @@ Toute modification est proposée par l'IA dans un bilan et **validée par Quenti
 - **Réussite : solde ≥ 1 120 $** (+12 %). La partie s'arrête.
 - Pas de limite de temps : la patience est un avantage, pas un problème.
 - **L'IA conseille, Quentin décide et exécute** dans l'app. Le but du jeu est de suivre les conseils : chaque conseil doit donc être exécutable tel quel, sans interprétation.
-- Achat au comptant uniquement : pas de vente à découvert, pas de levier (sauf confirmation contraire de Quentin).
+- **Longs et shorts autorisés, sans levier** (confirmation de Quentin du 31/12 ; achats uniquement jusque-là). Règles propres aux shorts : section 2 bis.
 - **Ordres de l'app** (correction de Quentin du 25/12, qui remplace celle du 6/12 et toute consigne disant que l'app n'a ni stop-loss ni take-profit) : achats et ventes au marché, plus un **stop loss** et un **take profit automatiques** (« Clôture automatique ») réglés sur chaque position. Ils ferment la position tout seuls, même téléphone éteint ou app fermée. Limite : **le stop loss ne peut pas être placé au-dessus du prix d'entrée**. Pas d'ordre limite d'entrée connu : une entrée sur un niveau reste une alarme suivie d'un achat au marché.
 - Conséquences : le stop initial et l'objectif de chaque conseil sont **réglés dans l'app** au moment de l'achat. Un stop remonté **au-dessus du prix d'entrée** ne peut être qu'un **niveau surveillé** (alarme ntfy, vente au marché par Quentin, de 30 minutes à plusieurs heures de délai) ; le stop loss de l'app reste alors au prix d'entrée comme filet de sécurité. Les alarmes ntfy servent aussi à vérifier qu'une position s'est bien fermée.
 - **Frais de l'app** : aucune commission ; un spread de 0,04 % de chaque côté est inclus dans le prix affiché (0,08 % aller-retour).
@@ -39,6 +39,17 @@ Règles :
 8. **Approche de l'objectif** (solde ≥ 1 090 $) : sécuriser (stops au prix d'entrée), préférer des trades dont l'objectif suffit à franchir 1 120 $.
 9. **« Attendre » est un conseil valable**, souvent le meilleur. Aucun trade si les critères ne sont pas tous réunis.
 
+## 2 bis. Règles propres aux shorts
+
+Un short gagne quand le prix baisse et perd quand il monte. Toutes les règles de la section 2 s'appliquent, en miroir :
+- **Préalable** : aucun short n'est conseillé tant que Quentin n'a pas confirmé, capture à l'appui, que l'app propose pour les shorts un stop loss et un take profit automatiques, sans levier imposé, et quels sont les frais de maintien éventuels. Ces frais s'ajoutent ensuite au risque.
+- **Mêmes exigences que pour un achat** : 3 signaux indépendants concordants, rapport gain/risque ≥ 2,0, au plus 1/3 de (solde − P − M) par trade.
+- **Stop loss automatique obligatoire au-dessus de l'entrée**, derrière une résistance et à au moins 1,5 × ATR 4h ; objectif sous l'entrée. Risque = montant × ((stop − entrée) / entrée + 0,3 %) + frais.
+- **Règle du choc** : mêmes pourcentages, appliqués à une hausse brutale. Longs et shorts **s'additionnent**, sans compensation.
+- **Pas de short après une forte chute ni en peur extrême** (Fear & Greed < 25), sauf rebond déjà rejeté sous une résistance.
+- Un stop de short ne se déplace que **vers le bas**. L'interdiction de l'app de dépasser le prix d'entrée est supposée symétrique, à vérifier.
+- Format : action « Shorter ». Dans `config/alerts.json`, ajouter `"sens": "short"` ; stop en condition « au-dessus », objectif en condition « sous », et message « Clôture ton short ».
+
 ## 3. Univers autorisé
 
 - Les cryptos de `config/universe.json`, si elles existent dans l'app (liste de l'app incomplète : Quentin signale celles qui manquent).
@@ -60,7 +71,7 @@ Règles :
 
 | Champ | Contenu |
 |---|---|
-| Action | Acheter · Ajuster le stop · Ajuster l'objectif · Fermer · Attendre |
+| Action | Acheter · Shorter · Ajuster le stop · Ajuster l'objectif · Fermer · Attendre |
 | Crypto | symbole |
 | Ordre | au marché maintenant · au marché quand l'alarme du niveau X sonne |
 | Entrée | prix de référence (et zone acceptable : au-delà, ne pas entrer) |

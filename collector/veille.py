@@ -51,6 +51,10 @@ def alert_text(a: dict, sym: str, lvl: float, last: float) -> tuple[str, str]:
     kind = a.get("type", "info")
     sens = "sous" if a.get("condition") == "sous" else "au-dessus de"
     extra = (" " + a["message"]) if a.get("message") else ""
+    if a.get("sens") == "short" and kind in ("stop", "objectif"):
+        titre = f"🚨 STOP {sym}" if kind == "stop" else f"🎯 OBJECTIF {sym} atteint"
+        return (f"{titre} : clôture ton short",
+                f"{sym} est passé {sens} {lvl:g} $ (prix actuel {last:g} $). Clôture ton short {sym} au marché maintenant (s'il n'est pas déjà fermé), puis clique « Fermée » dans le tableau de bord.{extra}")
     if kind == "stop":
         return (f"🚨 STOP {sym} : vends ton {sym}",
                 f"{sym} est passé {sens} ton stop de {lvl:g} $ (prix actuel {last:g} $). Vends ton {sym} au marché maintenant, puis clique « Fermée » dans le tableau de bord.{extra}")
