@@ -97,6 +97,7 @@ def main() -> None:
         return
 
     pairs = load(ROOT / "data/paires_kraken.json", {})
+    actions = {u["symbole"] for u in load(ROOT / "config/universe.json", {}).get("cryptos", []) if u.get("type") == "action"}
     prox = load(ROOT / "config/ntfy.json", {}).get("proximite_pct", 1.0)
     since = state.get("veille_dernier_controle") or state.get("dernier_controle") or NOW - 900
     # GitHub lance souvent la veille toutes les 3 à 6 h : on relit jusqu'à 12 h de bougies 1 min
@@ -113,7 +114,8 @@ def main() -> None:
                 print(f"{sym} : paire Kraken inconnue, vérifiée par le collecteur complet seulement.")
                 continue
             try:
-                res = get_json(f"{KRAKEN}/OHLC", {"pair": pair, "interval": 1, "since": int(since)})
+                res = get_json(f"{KRAKEN}/OHLC", {"pair": pair, "interval": 1, "since": int(since),
+                                                    **({"asset_class": "tokenized_asset"} if sym in actions else {})})
                 rows = next(v for k, v in res["result"].items() if k != "last")
                 if not rows:
                     continue

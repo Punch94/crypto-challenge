@@ -1,5 +1,5 @@
 {
-  "_note": "Cryptos suivies. 'kraken' = nom de la base chez Kraken si différent. Les memecoins sont exclus volontairement (mandat).",
+  "_note": "Cryptos et actions suivies (type 'action' = action tokenisée xStocks de Kraken). 'kraken' = nom de la base chez Kraken si différent. Les memecoins sont exclus volontairement (mandat).",
   "devise": "USD",
   "cryptos": [
     {"symbole": "BTC", "kraken": "XBT"},
@@ -52,6 +52,21 @@
     {"symbole": "ONDO"},
     {"symbole": "ALGO"},
     {"symbole": "WLD"},
-    {"symbole": "MON"}
+    {"symbole": "MON"},
+    {"symbole": "MSTR", "kraken": "MSTRx", "type": "action"},
+    {"symbole": "TSLA", "kraken": "TSLAx", "type": "action"},
+    {"symbole": "COIN", "kraken": "COINx", "type": "action"},
+    {"symbole": "CRCL", "kraken": "CRCLx", "type": "action"},
+    {"symbole": "AAPL", "kraken": "AAPLx", "type": "action"},
+    {"symbole": "GOOGL", "kraken": "GOOGLx", "type": "action"},
+    {"symbole": "TSM", "kraken": "TSMx", "type": "action"},
+    {"symbole": "HOOD", "kraken": "HOODx", "type": "action"},
+    {"symbole": "META", "kraken": "METAx", "type": "action"},
+    {"symbole": "AMZN", "kraken": "AMZNx", "type": "action"},
+    {"symbole": "NVDA", "kraken": "NVDAx", "type": "action"},
+    {"symbole": "INTC", "kraken": "INTCx", "type": "action"},
+    {"symbole": "SNDK", "kraken": "SNDKx", "type": "action"},
+    {"symbole": "AMD", "kraken": "AMDx", "type": "action"},
+    {"symbole": "SPCX", "kraken": "SPCXx", "type": "action"}
   ]
 }

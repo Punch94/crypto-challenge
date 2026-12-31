@@ -77,9 +77,12 @@ def bxl(ts: float) -> str:
 KRAKEN = "https://api.kraken.com/0/public"
 
 
-def kraken_pairs() -> dict[str, str]:
+TOKENISE = {"asset_class": "tokenized_asset"}  # actions xStocks
+
+
+def kraken_pairs(actions: bool = False) -> dict[str, str]:
     """base Kraken (XBT, ETH...) -> nom de paire USD utilisable dans l'API."""
-    res = http_get(f"{KRAKEN}/AssetPairs", as_json=True)
+    res = http_get(f"{KRAKEN}/AssetPairs", params={"aclass_base": "tokenized_asset"} if actions else None, as_json=True)
     if res.get("error"):
         raise RuntimeError(res["error"])
     out = {}
@@ -90,8 +93,8 @@ def kraken_pairs() -> dict[str, str]:
     return out
 
 
-def kraken_ohlc(pair: str, interval: int) -> list[dict]:
-    res = http_get(f"{KRAKEN}/OHLC", params={"pair": pair, "interval": interval}, as_json=True)
+def kraken_ohlc(pair: str, interval: int, extra: dict | None = None) -> list[dict]:
+    res = http_get(f"{KRAKEN}/OHLC", params={"pair": pair, "interval": interval, **(extra or {})}, as_json=True)
     if res.get("error"):
         raise RuntimeError(res["error"])
     rows = next(v for k, v in res["result"].items() if k != "last")
@@ -100,8 +103,8 @@ def kraken_ohlc(pair: str, interval: int) -> list[dict]:
     return candles
 
 
-def kraken_tickers(pairs: list[str]) -> dict:
-    res = http_get(f"{KRAKEN}/Ticker", params={"pair": ",".join(pairs)}, as_json=True)
+def kraken_tickers(pairs: list[str], extra: dict | None = None) -> dict:
+    res = http_get(f"{KRAKEN}/Ticker", params={"pair": ",".join(pairs), **(extra or {})}, as_json=True)
     if res.get("error"):
         raise RuntimeError(res["error"])
     return res["result"]
@@ -129,32 +132,45 @@ def collect_market(universe: list[dict], alert_symbols: set[str]) -> tuple[dict,
         ERRORS.append(f"kraken AssetPairs: {exc}")
         pairs = {}
 
-    wanted = {a["symbole"]: pairs.get(a.get("kraken", a["symbole"])) for a in universe}
+    actions = {a["symbole"] for a in universe if a.get("type") == "action"}
+    pairs_x: dict[str, str] = {}
+    if actions:
+        try:
+            pairs_x = kraken_pairs(actions=True)
+        except Exception as exc:
+            ERRORS.append(f"kraken AssetPairs actions: {exc}")
+    wanted = {a["symbole"]: (pairs_x if a["symbole"] in actions else pairs).get(a.get("kraken", a["symbole"])) for a in universe}
     if pairs:
         save(DATA / "paires_kraken.json", {k: v for k, v in wanted.items() if v})
     tick = {}
-    kp = [p for p in wanted.values() if p]
-    for i in range(0, len(kp), 10):
-        try:
-            tick.update(kraken_tickers(kp[i:i + 10]))
-        except Exception as exc:
-            ERRORS.append(f"kraken Ticker: {exc}")
+    for groupe, extra in (([p for s, p in wanted.items() if p and s not in actions], None),
+                          ([p for s, p in wanted.items() if p and s in actions], TOKENISE)):
+        for i in range(0, len(groupe), 10):
+            try:
+                tick.update(kraken_tickers(groupe[i:i + 10], extra))
+            except Exception as exc:
+                ERRORS.append(f"kraken Ticker: {exc}")
 
     for a in universe:
         sym = a["symbole"]
         pair = wanted.get(sym)
         source = "Kraken"
+        extra = TOKENISE if sym in actions else None
+        if extra and not pair:  # pas de secours Coinbase pour une action (autre actif possible)
+            ERRORS.append(f"action {sym}: absente de Kraken")
+            assets[sym] = {"disponible": False, "source": source, "type": "action"}
+            continue
         tf: dict[str, list[dict]] = {}
         try:
             if pair:
-                tf["1h"] = kraken_ohlc(pair, 60)
+                tf["1h"] = kraken_ohlc(pair, 60, extra)
                 time.sleep(1.1)
-                tf["4h"] = kraken_ohlc(pair, 240)
+                tf["4h"] = kraken_ohlc(pair, 240, extra)
                 time.sleep(1.1)
-                tf["1j"] = kraken_ohlc(pair, 1440)
+                tf["1j"] = kraken_ohlc(pair, 1440, extra)
                 time.sleep(1.1)
                 if sym in alert_symbols or sym in ("BTC", "ETH"):
-                    tf["15m"] = kraken_ohlc(pair, 15)
+                    tf["15m"] = kraken_ohlc(pair, 15, extra)
                     time.sleep(1.1)
             else:
                 source = "Coinbase"
@@ -188,6 +204,7 @@ def collect_market(universe: list[dict], alert_symbols: set[str]) -> tuple[dict,
         assets[sym] = {
             "disponible": True,
             "source": source,
+            "type": "action" if sym in actions else "crypto",
             "prix": last,
             "achat_vente": [bid, ask],
             "spread_pct": ((ask - bid) / last * 100) if bid and ask and last else None,
@@ -460,9 +477,10 @@ def build_brief(snapshot: dict, news_items: list[dict]) -> str:
           "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"]
     rows = sorted(((k, v) for k, v in s["cryptos"].items() if v.get("disponible")),
                   key=lambda kv: kv[1].get("volume_24h_usd") or 0, reverse=True)
+    lignes_actions = []
     for sym, a in rows:
         h4, j1 = a.get("h4", {}), a.get("j1", {})
-        L.append(
+        (lignes_actions if a.get("type") == "action" else L).append(
             f"| {sym} | {fmt(a['prix'], 4)} | {fmt(a['var_1h_pct'], 1, True, True)} | {fmt(a['var_24h_pct'], 1, True, True)} | "
             f"{fmt(a['var_7j_pct'], 1, True, True)} | {fmt(a['var_30j_pct'], 1, True, True)} | "
             f"{fmt((a['volume_24h_usd'] or 0) / 1e6, 1)} | {fmt(a['volume_24h_vs_moy30j'], 2)} | "
@@ -471,6 +489,12 @@ def build_brief(snapshot: dict, news_items: list[dict]) -> str:
     missing = [k for k, v in s["cryptos"].items() if not v.get("disponible")]
     if missing:
         L.append(f"\nIndisponibles : {', '.join(missing)}")
+
+    if lignes_actions:
+        L += ["", "## Actions (tokenisées, Kraken xStocks)",
+              "Prix proches de l'action réelle, à vérifier dans l'app. Volume = Kraken seulement. Bourse US : 15h30-22h (Bruxelles).", "",
+              "| Action | Prix $ | 1h | 24h | 7j | 30j | Vol 24h M$ | Vol/moy30j | Tend. 4h | Tend. 1j | RSI 4h | RSI 1j | ATR 4h | Spread |",
+              "|---|---|---|---|---|---|---|---|---|---|---|---|---|---|"] + lignes_actions
 
     L += ["", "## Détail des majeures"]
     for sym in ("BTC", "ETH", "SOL", "XRP"):
@@ -533,7 +557,7 @@ def main() -> None:
 
     active_syms = {a["symbole"] for a in alerts if a.get("active", True)}
     assets, candles = collect_market(universe, active_syms)
-    derivs = collect_derivatives([u["symbole"] for u in universe])
+    derivs = collect_derivatives([u["symbole"] for u in universe if u.get("type") != "action"])
     senti = collect_sentiment()
     cal = collect_calendar()
 

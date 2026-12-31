@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1.4 — 31 décembre 2026 (shorts autorisés sans levier, validé par Quentin). Version 1.3 du 25/12 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.5 — 31 décembre 2026 (grandes actions autorisées à l'achat, validé par Quentin). Version 1.4 du 31/12 (shorts autorisés sans levier). Version 1.3 du 25/12 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -55,7 +55,17 @@ Un short gagne quand le prix baisse et perd quand il monte. Toutes les règles d
 - Les cryptos de `config/universe.json`, si elles existent dans l'app (liste de l'app incomplète : Quentin signale celles qui manquent).
 - Exclus : memecoins (DOGE, SHIB, PEPE, BONK, FLOKI, FARTCOIN, POPCAT, MOODENG…), cryptos dont le spread Kraken > 0,3 % ou le volume 24 h Kraken < 2 M$ (le brief ne montre que le volume Kraken, bien inférieur au volume mondial).
 - Les prix du brief (Kraken) se sont révélés très proches de ceux de l'app (BTC 46 742 $ contre 46 747 $ le 6/12). Pour un ordre au marché, Quentin vérifie quand même le prix affiché dans l'app.
-- Pas d'actions, même si l'app en propose.
+- **Actions** : seulement celles de `config/universe.json` marquées `"type": "action"` (section 3 bis). Les autres restent exclues.
+
+## 3 bis. Règles propres aux actions
+
+Une action peut sauter bien au-delà du stop entre la fermeture et l'ouverture de la bourse. Les règles de la section 2 s'appliquent, avec en plus :
+- **Choix** : grandes actions très échangées, dont le prix Kraken (action tokenisée) est à 0,5 % près celui de l'app et le spread Kraken ≤ 0,3 % au moment du conseil. Le filtre de volume Kraken de 2 M$ ne s'applique pas : l'action s'échange surtout en bourse.
+- **Achat uniquement pendant la séance américaine** (15h30-22h, heure de Bruxelles), hors jours fériés US. Un conseil préparé le matin est donc valable pour la séance.
+- **Aucune position ouverte lors de la publication des résultats** de l'entreprise : vérifier la date par recherche web avant tout conseil, et à chaque passage tant qu'une position est ouverte.
+- **Règle du choc : 15 %** par action, additionnée aux autres positions.
+- **Pas de short sur les actions** pour l'instant.
+- À confirmer par Quentin avant le premier achat : le stop loss de l'app fonctionne-t-il sur les actions, y compris hors séance ?
 
 ## 4. Méthode à chaque passage
 
