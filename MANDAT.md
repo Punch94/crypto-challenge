@@ -49,7 +49,7 @@ Un short gagne quand le prix baisse et perd quand il monte. Toutes les règles d
 - **Règle du choc** : mêmes pourcentages, appliqués à une hausse brutale. Longs et shorts **s'additionnent**, sans compensation.
 - **Pas de short après une forte chute ni en peur extrême** (Fear & Greed < 25), sauf rebond déjà rejeté sous une résistance.
 - Un stop de short ne se déplace que **vers le bas**. L'interdiction de l'app de dépasser le prix d'entrée est supposée symétrique, à vérifier.
-- Format : action « Shorter ». Dans `config/alerts.json`, ajouter `"sens": "short"` ; stop en condition « au-dessus », objectif en condition « sous », et message « Clôture ton short ».
+- Format : action « Shorter » (exactement ce mot : le tableau de bord crée alors une position avec `sens: "short"`) ; `zoneMax` est ici le prix **sous** lequel ne plus entrer. Dans `config/alerts.json`, ajouter `"sens": "short"` ; stop en condition « au-dessus », objectif en condition « sous », et message « Clôture ton short ».
 
 ## 3. Univers autorisé
 
