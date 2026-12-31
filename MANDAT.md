@@ -1,6 +1,6 @@
 # Mandat de l'IA conseillère — Challenge crypto 1 000 $
 
-Version 1.5 — 31 décembre 2026 (grandes actions autorisées à l'achat, validé par Quentin). Version 1.4 du 31/12 (shorts autorisés sans levier). Version 1.3 du 25/12 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
+Version 1.6 — 31 décembre 2026 (préalable de capture levé : shorts crypto autorisés, validé par Quentin). Version 1.5 du 31/12 (grandes actions autorisées à l'achat). Version 1.4 du 31/12 (shorts autorisés sans levier). Version 1.3 du 25/12 (stop loss et take profit automatiques de l'app, règle du choc et dépassement du stop allégés, validé par Quentin). Version 1.2 du 19/12 : rapport gain/risque minimum abaissé à 2,0. Ce document fait foi. L'IA le relit à chaque passage.
 Toute modification est proposée par l'IA dans un bilan et **validée par Quentin** avant d'être appliquée.
 
 > Exercice sur capital fictif. Les conseils sont des propositions d'une IA, pas des conseils financiers professionnels.
@@ -42,7 +42,8 @@ Règles :
 ## 2 bis. Règles propres aux shorts
 
 Un short gagne quand le prix baisse et perd quand il monte. Toutes les règles de la section 2 s'appliquent, en miroir :
-- **Préalable** : aucun short n'est conseillé tant que Quentin n'a pas confirmé, capture à l'appui, que l'app propose pour les shorts un stop loss et un take profit automatiques, sans levier imposé, et quels sont les frais de maintien éventuels. Ces frais s'ajoutent ensuite au risque.
+- **App** (réponses de Quentin du 31/12) : stop loss automatique comme pour un long, aucun frais de maintien, pas de levier par défaut. Un levier facultatif existe : **ne jamais l'activer**, et le rappeler dans chaque conseil de short.
+- **Premier short** : demander à Quentin une capture juste après l'ouverture, pour vérifier le stop loss, le take profit et l'absence de levier. Si le stop loss ne peut pas être réglé, clôturer aussitôt.
 - **Mêmes exigences que pour un achat** : 3 signaux indépendants concordants, rapport gain/risque ≥ 2,0, au plus 1/3 de (solde − P − M) par trade.
 - **Stop loss automatique obligatoire au-dessus de l'entrée**, derrière une résistance et à au moins 1,5 × ATR 4h ; objectif sous l'entrée. Risque = montant × ((stop − entrée) / entrée + 0,3 %) + frais.
 - **Règle du choc** : mêmes pourcentages, appliqués à une hausse brutale. Longs et shorts **s'additionnent**, sans compensation.
